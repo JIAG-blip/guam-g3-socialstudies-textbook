@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies Worksheets — Guam Edition (English + Japanese)</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans', 'Noto Sans CJK JP', 'DejaVu Sans', Arial, sans-serif;
+  color: #0f172a;
+  background: #e2e8f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.sheet {
+  width: 210mm;
+  height: 297mm;
+  padding: 10mm 12mm 9mm 12mm;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  page-break-after: always;
+  break-after: page;
+  overflow: hidden;
+  position: relative;
+}
+.sheet:last-child { page-break-after: auto; break-after: auto; }
+
+/* Header */
+.ws-header { margin-bottom: 3.5mm; }
+.ws-meta-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+}
+.unit-badge {
+  background: #0d9488;
+  color: #fff;
+  font-size: 7.8pt;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 10px;
+}
+.u2 .unit-badge { background: #0284c7; }
+.tb-ref { font-size: 8pt; font-weight: 700; color: #475569; }
+
+.ws-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2.4px solid #0d9488;
+  padding-bottom: 2.5mm;
+  margin-bottom: 2.5mm;
+}
+.u2 .ws-title-row { border-bottom-color: #0284c7; }
+.ws-num-box {
+  width: 34px;
+  height: 36px;
+  background: #0d9488;
+  color: #fff;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 7pt;
+  font-weight: 800;
+  line-height: 1.1;
+  padding-top: 3px;
+  flex-shrink: 0;
+}
+.u2 .ws-num-box { background: #0284c7; }
+.ws-num-box span { font-size: 13pt; display: block; }
+.ws-titles { flex: 1; }
+.ws-titles h1 { font-size: 13.5pt; font-weight: 800; color: #0f172a; line-height: 1.15; }
+.ws-title-jp { font-size: 8.5pt; color: #475569; font-weight: 700; margin-top: 1px; }
+
+.student-info { width: 52mm; flex-shrink: 0; font-size: 8pt; }
+.si-row { display: flex; align-items: flex-end; gap: 4px; margin-bottom: 3px; }
+.si-row span:first-child { font-weight: 700; color: #334155; width: 32px; }
+.si-line { flex: 1; border-bottom: 1.2px solid #475569; height: 11px; }
+
+.goal-strip {
+  background: #f0fdfa;
+  border-left: 4px solid #0d9488;
+  padding: 4.5px 9px;
+  border-radius: 0 6px 6px 0;
+  font-size: 8.6pt;
+  line-height: 1.3;
+}
+.u2 .goal-strip { background: #f0f9ff; border-left-color: #0284c7; }
+.goal-jp { color: #475569; font-size: 7.8pt; }
+
+/* Body */
+.ws-body { flex: 1; display: flex; flex-direction: column; gap: 2.8mm; }
+
+.q-hdr {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 1mm;
+}
+.q-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #0f172a;
+  color: #fff;
+  font-size: 9pt;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.q-en { font-size: 9.2pt; font-weight: 800; color: #0f172a; line-height: 1.22; }
+.q-jp { font-size: 7.5pt; color: #475569; line-height: 1.2; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+.flex-row { display: flex; gap: 3.5mm; align-items: stretch; }
+.flex-1 { flex: 1; }
+.mt-4 { margin-top: 1.8mm; }
+.mt-6 { margin-top: 2.5mm; }
+.mt-8 { margin-top: 3.5mm; }
+
+.panel-box {
+  border: 1.2px solid #94a3b8;
+  border-radius: 7px;
+  padding: 6px 9px;
+  background: #ffffff;
+}
+.p-lbl {
+  font-size: 8.2pt;
+  font-weight: 800;
+  color: #0f172a;
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+.draw-box {
+  border: 1.5px dashed #64748b;
+  border-radius: 8px;
+  background: #fafafa;
+  padding: 5px 8px;
+  position: relative;
+}
+.box-hint { font-size: 7.5pt; color: #64748b; font-weight: 700; }
+
+.sent-frame { font-size: 8.8pt; line-height: 1.55; color: #0f172a; }
+.jp-sub { font-size: 7.3pt; color: #64748b; margin-top: -1px; }
+.jp-xs { font-size: 7pt; color: #64748b; font-weight: 400; }
+.jp-sm { font-size: 7.3pt; color: #475569; margin-top: 1px; }
+.jp-inline { font-size: 7.4pt; color: #475569; font-weight: 400; }
+
+.blank {
+  display: inline-block;
+  border-bottom: 1.4px solid #334155;
+  height: 11px;
+  vertical-align: baseline;
+}
+.w-sm { width: 18mm; }
+.w-md { width: 28mm; }
+.w-lg { width: 42mm; }
+.w-xl { width: 68mm; }
+
+.w-line {
+  width: 100%;
+  border-bottom: 1.2px solid #64748b;
+}
+
+.wb-box {
+  background: #f8fafc;
+  border: 1.2px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 4.5px 8px;
+}
+.wb-lbl {
+  font-size: 7.5pt;
+  font-weight: 800;
+  color: #0369a1;
+  display: block;
+  margin-bottom: 3px;
+}
+.wb-list { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.wb-pill {
+  background: #fff;
+  border: 1px solid #94a3b8;
+  border-radius: 12px;
+  padding: 1.5px 7px;
+  font-size: 7.8pt;
+}
+.wb-jp { color: #475569; font-size: 7pt; }
+
+.five-check { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; }
+.fc-item {
+  border: 1.2px solid #94a3b8;
+  border-radius: 6px;
+  padding: 5px 4px;
+  text-align: center;
+  font-size: 8pt;
+  background: #fff;
+}
+.chk {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid #0f172a;
+  border-radius: 2px;
+  margin-right: 4px;
+  vertical-align: -2px;
+  background: #fff;
+}
+.chk-line { font-size: 8.3pt; line-height: 1.4; }
+
+.tip-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fffbeb;
+  border: 1.3px solid #f59e0b;
+  border-radius: 8px;
+  padding: 4.5px 8px;
+}
+.tip-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  flex-shrink: 0;
+}
+.tip-txt { font-size: 8.2pt; line-height: 1.28; flex: 1; }
+
+.compass-fill {
+  width: 54mm;
+  border: 1.2px solid #94a3b8;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 3px;
+}
+.map-box-lg {
+  border: 1.4px solid #475569;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+.guam-ws-map {
+  border: 1.4px solid #475569;
+  border-radius: 8px;
+  background: #e0f2fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.guam-ws-map img { max-width: 96%; max-height: 96%; object-fit: contain; }
+.svg-ws-frame svg { width: 100%; height: 100%; display: block; }
+
+.ws-table { width: 100%; border-collapse: collapse; font-size: 8.3pt; }
+.ws-table th, .ws-table td {
+  border: 1.2px solid #64748b;
+  padding: 4px 7px;
+  text-align: left;
+  vertical-align: top;
+}
+.ws-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+.sym-tb td { padding: 2.5px 6px; vertical-align: middle; height: 14.5mm; }
+
+.quiz-pill {
+  border: 1.2px solid #64748b;
+  border-radius: 6px;
+  padding: 5px 7px;
+  font-size: 8pt;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+}
+.q-box {
+  width: 24px;
+  height: 24px;
+  border: 1.5px solid #0f172a;
+  border-radius: 4px;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.match-grid { display: flex; align-items: stretch; }
+.m-col { flex: 1; display: flex; flex-direction: column; gap: 5px; }
+.m-gap { width: 28mm; }
+.m-item {
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  padding: 4px 7px;
+  font-size: 8.1pt;
+  background: #f8fafc;
+}
+.thin-hr { border: none; border-top: 1px dashed #cbd5e1; margin: 5px 0; }
+
+.tl-ws { display: flex; flex-direction: column; gap: 2.5mm; }
+.tl-card {
+  border: 1.2px solid #94a3b8;
+  border-left: 4px solid #d97706;
+  border-radius: 0 7px 7px 0;
+  padding: 5px 8px;
+  background: #fffdf7;
+}
+.tl-era { font-size: 8.2pt; font-weight: 800; color: #92400e; margin-bottom: 2px; }
+
+.poster-draft {
+  border: 2px solid #0284c7;
+  border-radius: 9px;
+  padding: 6px 8px;
+  background: #f8fafc;
+}
+.pd-title-bar {
+  font-size: 8.5pt;
+  font-weight: 800;
+  padding-bottom: 4px;
+  border-bottom: 1.2px dashed #0284c7;
+  margin-bottom: 5px;
+}
+.pd-body { display: flex; gap: 4mm; height: 64mm; }
+.pd-art {
+  flex: 1;
+  border: 1.4px dashed #64748b;
+  border-radius: 6px;
+  background: #fff;
+  padding: 6px;
+  font-size: 8pt;
+  color: #64748b;
+}
+.pd-map {
+  width: 48mm;
+  border: 1.2px solid #94a3b8;
+  border-radius: 6px;
+  background: #f0f9ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+.pd-map img { max-height: 52mm; max-width: 92%; object-fit: contain; }
+
+/* Footer */
+.ws-footer { margin-top: auto; padding-top: 2.5mm; }
+.refl-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.4px solid #475569;
+  border-radius: 8px;
+  padding: 5px 8px;
+  background: #f8fafc;
+}
+.refl-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  flex-shrink: 0;
+}
+.refl-main { flex: 1; }
+.refl-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8pt;
+  margin-bottom: 2px;
+}
+.stars { font-weight: 800; color: #d97706; white-space: nowrap; }
+.foot-note {
+  text-align: right;
+  font-size: 7pt;
+  color: #64748b;
+  margin-top: 2mm;
+}
+
+/* Screen toolbar for standalone HTML download */
+@media screen {
+  body { background: #cbd5e1; padding: 54px 0 32px 0; }
+  .sheet { margin: 0 auto 22px auto; box-shadow: 0 8px 24px rgba(15,23,42,0.2); border-radius: 4px; }
+  .viewer-bar {
+    position: fixed; top: 0; left: 0; right: 0; height: 44px;
+    background: #0f172a; color: #f8fafc; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 16px; z-index: 9999; font-size: 12.5px;
+  }
+  .viewer-bar .v-nav { display: flex; gap: 4px; overflow-x: auto; padding: 0 8px; }
+  .viewer-bar .v-nav a {
+    color: #e2e8f0; text-decoration: none; background: #1e293b; padding: 3px 7px;
+    border-radius: 4px; font-size: 11px; font-weight: 700;
+  }
+  .viewer-bar .v-nav a:hover { background: #0284c7; color: #fff; }
+  .viewer-bar .v-btn {
+    background: #0ea5e9; color: #fff; border: none; border-radius: 5px;
+    padding: 5px 12px; font-weight: 700; font-size: 12px; cursor: pointer;
+  }
+}
+@media print {
+  .viewer-bar { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; }
+  .sheet { margin: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+}
+</style>
+</head>
+<body>
+<div class="viewer-bar">
+      <div><b>Grade 3 Social Studies Worksheets — Guam Edition (EN + JP)</b></div>
+      <div class="v-nav"><a href="#ws-1">WS1</a><a href="#ws-2">WS2</a><a href="#ws-3">WS3</a><a href="#ws-4">WS4</a><a href="#ws-5">WS5</a><a href="#ws-6">WS6</a><a href="#ws-7">WS7</a><a href="#ws-8">WS8</a><a href="#ws-9">WS9</a><a href="#ws-10">WS10</a><a href="#ws-11">WS11</a><a href="#ws-12">WS12</a><a href="#ws-13">WS13</a><a href="#ws-14">WS14</a></div>
+      <button class="v-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+<section id="ws-1" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.3–4</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>1</span></div>
+      <div class="ws-titles">
+        <h1>Our Favorite Places</h1>
+        <div class="ws-title-jp">私たちのお気に入りの場所</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Share your favorite place in Guam in simple English. <span class="goal-jp">（グアムのお気に入りの場所を簡単な英語で紹介しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Draw or write about YOUR favorite place in Guam!</div><div class="q-jp">グアムにある「自分のお気に入りの場所」を絵やことばでかきましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="draw-box" style="height:68mm;">
+          <div class="box-hint">Draw your favorite place here! / お気に入りの場所の絵</div>
+        </div>
+        <div class="panel-box">
+          <div class="p-lbl">Write in English! / 英語で書いてみよう</div>
+          <div class="sent-frame">1. My favorite place is <span class="blank w-lg"></span>.</div>
+          <div class="jp-sub">わたしのお気に入りの場所は＿＿＿＿＿です。</div>
+          <div class="sent-frame mt-8">2. It is in <span class="blank w-lg"></span> (village).</div>
+          <div class="jp-sub">それは＿＿＿＿＿（村）にあります。</div>
+          <div class="sent-frame mt-8">3. I like it because <span class="blank w-xl"></span></div>
+          <div class="w-line" style="height:8.5mm;"></div>
+          <div class="jp-sub">好きな理由は＿＿＿＿＿だからです。</div>
+        </div>
+      </div>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>beach</b> <span class="wb-jp">(ビーチ)</span></span><span class="wb-pill"><b>ocean</b> <span class="wb-jp">(海)</span></span><span class="wb-pill"><b>cliff</b> <span class="wb-jp">(がけ)</span></span><span class="wb-pill"><b>museum</b> <span class="wb-jp">(博物館)</span></span><span class="wb-pill"><b>park</b> <span class="wb-jp">(公園)</span></span><span class="wb-pill"><b>shops</b> <span class="wb-jp">(お店)</span></span><span class="wb-pill"><b>beautiful</b> <span class="wb-jp">(美しい)</span></span><span class="wb-pill"><b>fun</b> <span class="wb-jp">(楽しい)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Check the 5 things we will study in Grade 3! Which one do you want to learn most?</div><div class="q-jp">3年生の社会で調べる「5つの視点」を確認し、いちばん知りたいものに ✓ をつけましょう。</div></div></div>
+      <div class="five-check">
+        <div class="fc-item"><span class="chk"></span><b>1. Land</b><br/><span class="jp-xs">土地・高さ</span></div>
+        <div class="fc-item"><span class="chk"></span><b>2. Land Use</b><br/><span class="jp-xs">土地の使われ方</span></div>
+        <div class="fc-item"><span class="chk"></span><b>3. Traffic</b><br/><span class="jp-xs">交通の様子</span></div>
+        <div class="fc-item"><span class="chk"></span><b>4. Public Places</b><br/><span class="jp-xs">公共施設</span></div>
+        <div class="fc-item"><span class="chk"></span><b>5. Old Buildings</b><br/><span class="jp-xs">古い建物</span></div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Ask a friend: 'What is your favorite place in Guam?' Write their answer below!<div class="jp-sm">友だちに『お気に入りの場所はどこ？』と英語で聞いてみよう！</div></div>
+        </div>
+      <div class="panel-box mt-4">
+        <div class="sent-frame">My friend <span class="blank w-md"></span> likes <span class="blank w-lg"></span>.</div>
+      </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What new place did you hear about today? <span class="jp-inline">（友だちの話で新しく知った場所はどこですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 1 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-2" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.5–6</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>2</span></div>
+      <div class="ws-titles">
+        <h1>Looking Around Our School from a High Place</h1>
+        <div class="ws-title-jp">高いところから見た学校のまわり</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Use North, South, East, and West to describe places around our school. <span class="goal-jp">（東西南北の方位を使って、学校のまわりの様子を説明しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Fill in the 4 directions on the compass (North, South, East, West).</div><div class="q-jp">方位磁針の4つの方位を英語（と日本語）で書きこみましょう。</div></div></div>
+      <div class="flex-row">
+        <div class="compass-fill">
+          <svg viewBox="0 0 210 150" width="190" height="135">
+            <circle cx="105" cy="75" r="44" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+            <polygon points="105,36 112,75 105,69 98,75" fill="#dc2626"/>
+            <polygon points="105,114 112,75 105,81 98,75" fill="#64748b"/>
+            <polygon points="144,75 105,69 111,75 105,81" fill="#94a3b8"/>
+            <polygon points="66,75 105,69 99,75 105,81" fill="#94a3b8"/>
+            <rect x="75" y="4" width="60" height="22" rx="3" fill="#fff" stroke="#0f172a"/>
+            <rect x="75" y="124" width="60" height="22" rx="3" fill="#fff" stroke="#0f172a"/>
+            <rect x="150" y="64" width="56" height="22" rx="3" fill="#fff" stroke="#0f172a"/>
+            <rect x="4" y="64" width="56" height="22" rx="3" fill="#fff" stroke="#0f172a"/>
+          </svg>
+        </div>
+        <div class="panel-box flex-1">
+          <div class="p-lbl">Direction Practice / 方位をつかって書いてみよう</div>
+          <div class="sent-frame">• To the <b>West (西)</b> of our school, there is <span class="blank w-lg"></span>.</div>
+          <div class="sent-frame mt-6">• To the <b>East (東)</b> of our school, there is <span class="blank w-lg"></span>.</div>
+          <div class="sent-frame mt-6">• To the <b>North (北)</b>, there are <span class="blank w-lg"></span>.</div>
+          <div class="sent-frame mt-6">• To the <b>South (南)</b>, there is <span class="blank w-lg"></span>.</div>
+        </div>
+      </div>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>Route 10</b> <span class="wb-jp">(10号線)</span></span><span class="wb-pill"><b>University of Guam (UOG)</b> <span class="wb-jp">(グアム大学)</span></span><span class="wb-pill"><b>Pacific Ocean</b> <span class="wb-jp">(太平洋)</span></span><span class="wb-pill"><b>Santa Teresita Church</b> <span class="wb-jp">(サンタ・テレサ教会)</span></span><span class="wb-pill"><b>Homes & Trees</b> <span class="wb-jp">(家と木)</span></span><span class="wb-pill"><b>Mayor's Office</b> <span class="wb-jp">(村長事務所)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Write the names of the places in the blank boxes on our Mangilao map!</div><div class="q-jp">マンギラオの地図の空らんに、上のヒントから場所の名前を書き入れましょう。</div></div></div>
+      <div class="map-box-lg" style="height:82mm;">
+        <svg viewBox="0 0 500 220" width="100%" height="100%">
+          <rect x="0" y="0" width="500" height="220" fill="#ffffff"/>
+          <path d="M415,0 Q400,70 420,130 Q435,180 410,220 L500,220 L500,0 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+          <rect x="424" y="96" width="68" height="24" rx="3" fill="#fff" stroke="#0369a1" stroke-dasharray="3,2"/>
+          <path d="M135,0 L120,220" stroke="#f59e0b" stroke-width="10" fill="none"/>
+          <rect x="14" y="20" width="90" height="22" rx="3" fill="#fff" stroke="#b45309" stroke-dasharray="3,2"/>
+          <path d="M128,90 L360,90" stroke="#94a3b8" stroke-width="6" fill="none"/>
+          <rect x="195" y="98" width="84" height="34" rx="6" fill="#1d4ed8"/>
+          <text x="237" y="114" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">Our School</text>
+          <text x="237" y="126" font-size="8.5" fill="#dbeafe" text-anchor="middle">(Mangilao)</text>
+          <!-- Blank boxes for students -->
+          <rect x="16" y="138" width="94" height="26" rx="3" fill="#fff" stroke="#334155" stroke-dasharray="3,2"/>
+          <rect x="295" y="140" width="100" height="26" rx="3" fill="#fff" stroke="#334155" stroke-dasharray="3,2"/>
+          <rect x="190" y="18" width="96" height="26" rx="3" fill="#fff" stroke="#334155" stroke-dasharray="3,2"/>
+          <rect x="190" y="176" width="96" height="26" rx="3" fill="#fff" stroke="#334155" stroke-dasharray="3,2"/>
+          <text x="478" y="24" font-size="13" font-weight="800" fill="#dc2626" text-anchor="middle">N ↑</text>
+        </svg>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Remember: On a map, North is at the top, South is at the bottom!<div class="jp-sm">地図では『上＝北、下＝南、右＝東、左＝西』になるよ！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Which direction has more buildings? Which has more nature? <span class="jp-inline">（建物が多い方位と、自然が多い方位はそれぞれどちらでしたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 2 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-3" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.7–8</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>3</span></div>
+      <div class="ws-titles">
+        <h1>Exploring Around Our School</h1>
+        <div class="ws-title-jp">学校のまわり探検（探検メモ）</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Plan our field trip and record what we see around Mangilao. <span class="goal-jp">（探検の計画を立て、見つけたことを4つの視点で記録しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Choose your exploration course and check what you want to look for!</div><div class="q-jp">探検するコースに ✓ をつけ、調べる項目を確認しましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="panel-box">
+          <div class="chk-line"><span class="chk"></span><b>Course A: Main Road Course (Route 10 / West)</b></div>
+          <div class="jp-sub">コースA：10号線・大通りコース（西がわ）</div>
+        </div>
+        <div class="panel-box">
+          <div class="chk-line"><span class="chk"></span><b>Course B: Village &amp; Campus Course (UOG / East)</b></div>
+          <div class="jp-sub">コースB：住宅・大学コース（東がわ）</div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Field Trip Observation Memo — Write or draw what you see!</div><div class="q-jp">探検メモ：実際に見つけたものを英語やイラストで記録しましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr><th style="width:28%;">What to Look For / 見るポイント</th><th style="width:72%;">What I Found / 見つけたこと（英語・日本語・メモ）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>1. Land / 土地の様子</b><br/><span class="jp-xs">Flat or hilly? Trees?</span></td><td style="height:22mm;"></td></tr>
+          <tr><td><b>2. Buildings / 建物</b><br/><span class="jp-xs">Houses, shops, church?</span></td><td style="height:22mm;"></td></tr>
+          <tr><td><b>3. Roads &amp; Traffic / 交通</b><br/><span class="jp-xs">Wide road? Many cars?</span></td><td style="height:22mm;"></td></tr>
+          <tr><td><b>4. Public Places / 公共施設</b><br/><span class="jp-xs">Office, school, post office?</span></td><td style="height:22mm;"></td></tr>
+        </tbody>
+      </table>
+      <div class="q-hdr"><span class="q-num">3</span><div><div class="q-en">Safety Rules Pledge / 安全ルールの確認（読んだら ✓）</div><div class="q-jp">探検に出かける前に、4つの安全ルールを確認しましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="chk-line"><span class="chk"></span>Stay with my group and teacher. <span class="jp-xs">（グループと行動する）</span></div>
+        <div class="chk-line"><span class="chk"></span>Watch for cars when crossing roads. <span class="jp-xs">（車に気をつける）</span></div>
+        <div class="chk-line"><span class="chk"></span>Wear a hat and drink water! <span class="jp-xs">（帽子・水分補給）</span></div>
+        <div class="chk-line"><span class="chk"></span>Greet people with "Håfa Adai!" <span class="jp-xs">（あいさつをする）</span></div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Bring a clipboard, pencil, water bottle, and hat! Stay safe in the Guam sun!<div class="jp-sm">探検バッグ・えんぴつ・水筒・ぼうしを忘れずにね！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What surprised you most during our exploration? <span class="jp-inline">（探検の中でいちばん驚いた発見は何でしたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 3 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-4" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.9–10</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>4</span></div>
+      <div class="ws-titles">
+        <h1>Writing What We Found on a Blank Map</h1>
+        <div class="ws-title-jp">たんけんしたことを白地図に書き込もう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Draw what you discovered on a blank map using symbols and colors. <span class="goal-jp">（探検で見つけたことを、色や地図記号を使って白地図にまとめよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Plot what you found on this blank map of Mangilao using colors and map symbols!</div><div class="q-jp">探検で見つけたものを、色分けや地図記号を使って白地図に書き込みましょう。</div></div></div>
+      <div class="map-box-lg" style="height:108mm;">
+        <svg viewBox="0 0 500 280" width="100%" height="100%">
+          <rect x="0" y="0" width="500" height="280" fill="#ffffff"/>
+          <path d="M430,0 Q415,90 435,170 Q445,230 420,280 L500,280 L500,0 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+          <text x="466" y="140" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">Pacific</text>
+          <text x="466" y="155" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">Ocean</text>
+          <path d="M130,0 L112,280" stroke="#cbd5e1" stroke-width="14" fill="none"/>
+          <text x="86" y="22" font-size="10" font-weight="700" fill="#475569">Route 10</text>
+          <path d="M122,120 L395,120" stroke="#e2e8f0" stroke-width="9" fill="none"/>
+          <text x="330" y="112" font-size="9.5" font-weight="700" fill="#64748b">Route 15</text>
+          <circle cx="235" cy="120" r="18" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="235" y="126" font-size="15" font-weight="800" fill="#1e293b" text-anchor="middle">文</text>
+          <text x="235" y="150" font-size="9.5" font-weight="800" fill="#1e3a8a" text-anchor="middle">Our School (Mangilao)</text>
+          <text x="478" y="24" font-size="13" font-weight="800" fill="#dc2626" text-anchor="middle">N ↑</text>
+        </svg>
+      </div>
+      <div class="panel-box mt-6">
+        <div class="p-lbl">My Map Key / わたしの地図の記号・色分け</div>
+        <div class="grid-3">
+          <div class="sent-frame">文 = School (学校)</div>
+          <div class="sent-frame">✝ = Church (教会)</div>
+          <div class="sent-frame">◎ = Mayor's Office (村長事務所)</div>
+          <div class="sent-frame">〒 = Post Office (郵便局)</div>
+          <div class="sent-frame">Red = <span class="blank w-sm"></span></div>
+          <div class="sent-frame">Blue = <span class="blank w-sm"></span></div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Why are map symbols helpful? Write one reason!</div><div class="q-jp">地図記号を使うとどんないいことがありますか？</div></div></div>
+      <div class="sent-frame">Map symbols are helpful because <span class="blank w-xl"></span></div>
+      <div class="w-line" style="height:8.5mm;"></div>
+      <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Compare your map with a friend's map! Did you find the same places?<div class="jp-sm">友だちの地図と見比べて、同じところ・ちがうところを見つけよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What made your map easy to read? <span class="jp-inline">（自分の地図で工夫したところはどこですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 4 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-5" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.11–12</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>5</span></div>
+      <div class="ws-titles">
+        <h1>Summarizing Around Our School</h1>
+        <div class="ws-title-jp">学校のまわりの様子をまとめよう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Compare the West and East sides of our school and summarize Mangilao. <span class="goal-jp">（学校の西と東を比べて、マンギラオの特徴をまとめよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Compare Course A (West: Route 10) and Course B (East: UOG) in the table!</div><div class="q-jp">コースA（西：10号線）とコースB（東：大学がわ）のちがいを表にまとめましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr><th style="width:24%;">Topic / 視点</th><th style="width:38%;">Course A (West: Route 10) / 西がわ</th><th style="width:38%;">Course B (East: UOG) / 東がわ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Land / 土地</b></td><td style="height:14mm;"></td><td></td></tr>
+          <tr><td><b>Buildings / 建物</b></td><td style="height:14mm;"></td><td></td></tr>
+          <tr><td><b>Traffic / 交通</b></td><td style="height:14mm;"></td><td></td></tr>
+          <tr><td><b>Public Places / 公共</b></td><td style="height:14mm;"></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>flat</b> <span class="wb-jp">(平らな)</span></span><span class="wb-pill"><b>busy</b> <span class="wb-jp">(にぎやかな)</span></span><span class="wb-pill"><b>quiet</b> <span class="wb-jp">(静かな)</span></span><span class="wb-pill"><b>wide road</b> <span class="wb-jp">(広い道)</span></span><span class="wb-pill"><b>shops</b> <span class="wb-jp">(お店)</span></span><span class="wb-pill"><b>houses</b> <span class="wb-jp">(家)</span></span><span class="wb-pill"><b>trees</b> <span class="wb-jp">(木)</span></span><span class="wb-pill"><b>university</b> <span class="wb-jp">(大学)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Complete the summary of Mangilao using the Word Bank!</div><div class="q-jp">ことばのヒントを使って、マンギラオのまとめを完成させましょう。</div></div></div>
+      <div class="panel-box">
+        <div class="sent-frame">1. Along Route 10 (West), the road is <span class="blank w-md"></span> and <span class="blank w-md"></span>. There are many <span class="blank w-md"></span>.</div>
+        <div class="jp-sub">西の10号線ぞいは道が＿＿＿て＿＿＿です。たくさんの＿＿＿があります。</div>
+        <div class="sent-frame mt-8">2. On the East side, it is <span class="blank w-md"></span> with green <span class="blank w-md"></span>, <span class="blank w-md"></span>, and the <span class="blank w-md"></span>.</div>
+        <div class="jp-sub">東がわは＿＿＿で、緑の＿＿＿や＿＿＿、＿＿＿があります。</div>
+        <div class="sent-frame mt-8">3. Mangilao is called Guam's "Village of <span class="blank w-md"></span>"!</div>
+        <div class="jp-sub">マンギラオはグアムの「＿＿＿（教育）の村」と呼ばれています！</div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Now we know Mangilao well! Next, let's master map symbols and explore ALL of Guam!<div class="jp-sm">マンギラオのことがよくわかったね！次は地図記号をマスターしてグアム全体を探検しよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> How are the West side and East side of Mangilao different? <span class="jp-inline">（マンギラオの西と東はどのようにちがっていましたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 5 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-6" class="sheet u1">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 1: Around Our School / 学校のまわり</span>
+      <span class="tb-ref">Textbook p.13–14</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>6</span></div>
+      <div class="ws-titles">
+        <h1>Various Map Symbols</h1>
+        <div class="ws-title-jp">いろいろな地図記号</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Read and draw 10 important map symbols used in Guam and Japan. <span class="goal-jp">（10種類の大切な地図記号を読んで、正しくかけるようになろう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Look at each map symbol, practice drawing it, and write a Guam example!</div><div class="q-jp">地図記号を見て、右のらんに練習してかき、グアムにある例を書きましょう。</div></div></div>
+      <table class="ws-table sym-tb">
+        <thead>
+          <tr><th style="width:12%; text-align:center;">Symbol</th><th style="width:32%;">Name / なまえ</th><th style="width:20%;">Draw It! / かいてみよう</th><th style="width:36%;">Guam Example / グアムの例</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><text x="18" y="27" text-anchor="middle" font-size="23" font-weight="700" fill="#1e293b">文</text></svg></td><td><b>School</b><br/><span class="jp-xs">学校</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><circle cx="18" cy="18" r="11" fill="none" stroke="#1e293b" stroke-width="2.4"/><circle cx="18" cy="18" r="5.5" fill="none" stroke="#1e293b" stroke-width="2.4"/></svg></td><td><b>Village / City Office</b><br/><span class="jp-xs">村長事務所・市役所</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><text x="18" y="27" text-anchor="middle" font-size="23" font-weight="700" fill="#dc2626">〒</text></svg></td><td><b>Post Office</b><br/><span class="jp-xs">郵便局</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="8" y1="8" x2="28" y2="28" stroke="#1e293b" stroke-width="2.8"/><line x1="28" y1="8" x2="8" y2="28" stroke="#1e293b" stroke-width="2.8"/></svg></td><td><b>Police Station</b><br/><span class="jp-xs">警察署</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="18" y1="18" x2="18" y2="30" stroke="#dc2626" stroke-width="2.8"/><line x1="18" y1="18" x2="8" y2="8" stroke="#dc2626" stroke-width="2.8"/><line x1="18" y1="18" x2="28" y2="8" stroke="#dc2626" stroke-width="2.8"/></svg></td><td><b>Fire Station</b><br/><span class="jp-xs">消防署</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><polygon points="18,4 30,11 30,27 18,32 6,27 6,11" fill="#fff" stroke="#1e293b" stroke-width="2"/><line x1="18" y1="11" x2="18" y2="25" stroke="#dc2626" stroke-width="3"/><line x1="11" y1="18" x2="25" y2="18" stroke="#dc2626" stroke-width="3"/></svg></td><td><b>Hospital</b><br/><span class="jp-xs">病院</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="18" y1="6" x2="18" y2="30" stroke="#1e293b" stroke-width="2.8"/><line x1="10" y1="14" x2="26" y2="14" stroke="#1e293b" stroke-width="2.8"/></svg></td><td><b>Church</b><br/><span class="jp-xs">教会</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><rect x="7" y="9" width="22" height="18" rx="2" fill="none" stroke="#1e293b" stroke-width="2.2"/><line x1="18" y1="9" x2="18" y2="27" stroke="#1e293b" stroke-width="1.8"/></svg></td><td><b>Library</b><br/><span class="jp-xs">図書館</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><circle cx="18" cy="9" r="3" fill="none" stroke="#0369a1" stroke-width="2.2"/><line x1="18" y1="12" x2="18" y2="28" stroke="#0369a1" stroke-width="2.4"/><line x1="11" y1="17" x2="25" y2="17" stroke="#0369a1" stroke-width="2.2"/><path d="M9,23 Q18,32 27,23" fill="none" stroke="#0369a1" stroke-width="2.4"/></svg></td><td><b>Port / Harbor</b><br/><span class="jp-xs">港</span></td><td></td><td></td></tr><tr><td style="text-align:center;"><svg viewBox="0 0 36 36" width="26" height="26"><path d="M18,5 L21,15 L31,19 L31,22 L21,20 L21,27 L25,30 L25,32 L18,30 L11,32 L11,30 L15,27 L15,20 L5,22 L5,19 L15,15 Z" fill="#0369a1"/></svg></td><td><b>Airport</b><br/><span class="jp-xs">空港</span></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Ko'ko's Map Symbol Quiz! Draw the right symbol in each box.</div><div class="q-jp">ココの地図記号クイズ！あてはまる記号を□にかきましょう。</div></div></div>
+      <div class="grid-3">
+        <div class="quiz-pill"><span class="q-box"></span>(1) Guam Int'l Airport<br/><span class="jp-xs">グアム国際空港</span></div>
+        <div class="quiz-pill"><span class="q-box"></span>(2) Port of Guam (Piti)<br/><span class="jp-xs">グアム港（ピティ）</span></div>
+        <div class="quiz-pill"><span class="q-box"></span>(3) Guam Memorial Hospital<br/><span class="jp-xs">グアム記念病院</span></div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Which map symbol shape is your favorite? Tell your partner why!<div class="jp-sm">いちばんお気に入りの地図記号はどれ？その理由も友だちに話してみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> How many map symbols can you remember without looking? <span class="jp-inline">（見ないでかけた地図記号はいくつありましたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 6 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-7" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.15–16</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>7</span></div>
+      <div class="ws-titles">
+        <h1>Looking at Photos and Maps of Guam</h1>
+        <div class="ws-title-jp">市の写真や地図を見て（グアム全体）</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn the 8 directions and locate key villages on the map of Guam. <span class="goal-jp">（8方位を覚え、グアムの主な村の位置を白地図で確かめよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Fill in the 8 directions (N, NE, E, SE, S, SW, W, NW)!</div><div class="q-jp">8方位の空らんを埋めましょう。</div></div></div>
+      <div class="flex-row">
+        <div class="panel-box" style="width:52mm; text-align:center;">
+          <svg viewBox="0 0 160 160" width="142" height="142">
+            <circle cx="80" cy="80" r="46" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
+            <line x1="80" y1="34" x2="80" y2="126" stroke="#64748b" stroke-width="1.2"/>
+            <line x1="34" y1="80" x2="126" y2="80" stroke="#64748b" stroke-width="1.2"/>
+            <line x1="47" y1="47" x2="113" y2="113" stroke="#94a3b8" stroke-width="1.2"/>
+            <line x1="113" y1="47" x2="47" y2="113" stroke="#94a3b8" stroke-width="1.2"/>
+            <polygon points="80,36 85,80 80,75 75,80" fill="#dc2626"/>
+            <text x="80" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">N</text>
+            <text x="80" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">S</text>
+            <text x="144" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">E</text>
+            <text x="16" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">W</text>
+            <rect x="116" y="24" width="28" height="18" rx="3" fill="#fff" stroke="#0284c7"/>
+            <rect x="16" y="24" width="28" height="18" rx="3" fill="#fff" stroke="#0284c7"/>
+            <rect x="116" y="118" width="28" height="18" rx="3" fill="#fff" stroke="#0284c7"/>
+            <rect x="16" y="118" width="28" height="18" rx="3" fill="#fff" stroke="#0284c7"/>
+          </svg>
+        </div>
+        <div class="panel-box flex-1">
+          <div class="p-lbl">Unit 2 Big Question / 単元の大きな問い</div>
+          <div class="sent-frame"><b>"What kinds of places are in Guam, and what are they like?"</b></div>
+          <div class="jp-sub">（グアムにはどんな場所があり、どんな様子なのだろう？）</div>
+          <div class="sent-frame mt-8">1. Guam has <span class="blank w-sm"></span> villages. (村の数)</div>
+          <div class="sent-frame mt-6">2. The capital of Guam is <span class="blank w-md"></span>. (首都)</div>
+          <div class="sent-frame mt-6">3. Our school is in <span class="blank w-md"></span>. (学校のある村)</div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Find and write these 6 villages on the real 19-village blank map of Guam!</div><div class="q-jp">グアム19村の白地図に、次の6つの村の名前を書き入れましょう。</div></div></div>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>Dededo</b> <span class="wb-jp">(デデド)</span></span><span class="wb-pill"><b>Tamuning</b> <span class="wb-jp">(タムニン)</span></span><span class="wb-pill"><b>Mangilao ★</b> <span class="wb-jp">(マンギラオ)</span></span><span class="wb-pill"><b>Hagåtña</b> <span class="wb-jp">(ハガニア)</span></span><span class="wb-pill"><b>Piti</b> <span class="wb-jp">(ピティ)</span></span><span class="wb-pill"><b>Inalåhan</b> <span class="wb-jp">(イナラハン)</span></span></div></div>
+      <div class="flex-row mt-4">
+        <div class="guam-ws-map svg-ws-frame" style="width:78mm; height:90mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <line x1="258" y1="117" x2="122" y2="83" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="258" cy="117" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="72" width="108" height="22" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="20" y="87" font-size="10.5" font-weight="800" fill="#0284c7">1.</text><line x1="200" y1="190" x2="118" y2="153" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="200" cy="190" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="142" width="108" height="22" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="16" y="157" font-size="10.5" font-weight="800" fill="#0284c7">2.</text><line x1="264" y1="210" x2="286" y2="207" stroke="#d97706" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#d97706" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="286" y="196" width="104" height="22" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="292" y="211" font-size="10.5" font-weight="800" fill="#d97706">★</text><line x1="164" y1="215" x2="118" y2="211" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="200" width="108" height="22" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<text x="16" y="215" font-size="10.5" font-weight="800" fill="#dc2626">3.</text><line x1="75" y1="232" x2="62.0" y2="301" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="75" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="290" width="104" height="22" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.6"/>
+<text x="16" y="305" font-size="10.5" font-weight="800" fill="#0369a1">4.</text><line x1="152" y1="416" x2="212" y2="389" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="212" y="378" width="112" height="22" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+<text x="218" y="393" font-size="10.5" font-weight="800" fill="#0f766e">5.</text><g transform="translate(346,448)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+        </div>
+        <div class="panel-box flex-1">
+          <div class="p-lbl">Check Directions from Mangilao! / マンギラオから見た方位</div>
+          <div class="sent-frame mt-6">• Dededo is to the <span class="blank w-sm"></span> of Mangilao.</div>
+          <div class="sent-frame mt-8">• Hagåtña is to the <span class="blank w-sm"></span> of Mangilao.</div>
+          <div class="sent-frame mt-8">• Inalåhan is to the <span class="blank w-sm"></span> of Mangilao.</div>
+          <div class="mt-8"><div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Color Mangilao yellow so you can always find our school!<div class="jp-sm">マンギラオを黄色でぬると、学校の場所がすぐわかるよ！</div></div>
+        </div></div>
+        </div>
+      </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What do you want to investigate about Guam next? <span class="jp-inline">（グアムについて次に調べてみたいことは何ですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 7 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-8" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.17–18</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>8</span></div>
+      <div class="ws-titles">
+        <h1>Landforms and Height of Guam</h1>
+        <div class="ws-title-jp">市の土地と高さの広がり</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Compare the landforms and height of North Guam and South Guam. <span class="goal-jp">（グアム北部と南部の地形や土地の高さのちがいを比べよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Color the Guam map: Yellow = North Flat Plateau, Brown = South Mountains, Blue = Talofofo River!</div><div class="q-jp">グアムの白地図を色分けしよう（黄＝北の平らな台地、茶＝南の山地、青＝タロフォフォ川）。</div></div></div>
+      <div class="flex-row">
+        <div class="guam-ws-map svg-ws-frame" style="width:70mm; height:94mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="290" cy="128" rx="68" ry="62" fill="#fde047" fill-opacity="0.18" stroke="#ca8a04" stroke-width="2" stroke-dasharray="6,4"/><text x="290" y="124" text-anchor="middle" font-size="11" font-weight="800" fill="#854d0e">North</text><text x="290" y="138" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a16207">(Yellow)</text><ellipse cx="118" cy="368" rx="64" ry="86" fill="#fb923c" fill-opacity="0.16" stroke="#c2410c" stroke-width="2" stroke-dasharray="6,4"/><text x="122" y="308" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">South (Brown)</text><path d="M 96,368 Q 132,356 156,342 Q 172,334 185,335" fill="none" stroke="#0284c7" stroke-width="3.2" stroke-dasharray="5,3" stroke-linecap="round"/><line x1="172" y1="335" x2="232" y2="322" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3,2"/><rect x="232" y="311" width="122" height="22" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/><text x="293" y="325.5" text-anchor="middle" font-size="10" font-weight="800" fill="#0369a1">River (Trace Blue)</text><polygon points="80,359 71,375 89,375" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><line x1="80" y1="375" x2="188" y2="412" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3,2"/><rect x="188" y="401" width="136" height="22" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/><text x="256" y="415.5" text-anchor="middle" font-size="10" font-weight="800" fill="#b91c1c">▲ Mt. ______ (406m)</text><line x1="264" y1="210" x2="286" y2="210" stroke="#0f766e" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="286" y="200" width="96" height="20" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="334.0" y="214" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0f766e">Mangilao ★</text><g transform="translate(346,456)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+        </div>
+        <div class="flex-1">
+          <table class="ws-table">
+            <thead><tr><th style="width:24%;">Area / 地域</th><th>Land &amp; Water / 土地と川の特徴</th></tr></thead>
+            <tbody>
+              <tr><td><b>North Guam</b><br/><span class="jp-xs">北部</span></td><td style="height:26mm;">Flat <span class="blank w-md"></span> plateau.<br/>Very few <span class="blank w-md"></span>.<br/><span class="jp-xs">（平らなサンゴ石灰岩の台地・川が少ない）</span></td></tr>
+              <tr><td><b>South Guam</b><br/><span class="jp-xs">南部</span></td><td style="height:28mm;">Volcanic hills &amp; <b>Mt.</b> <span class="blank w-md"></span> (<span class="blank w-sm"></span> m).<br/>Many <span class="blank w-md"></span> and waterfalls.<br/><span class="jp-xs">（火山性の山や丘・川や滝が多い）</span></td></tr>
+            </tbody>
+          </table>
+          <div class="mt-6"><div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>limestone</b> <span class="wb-jp">(石灰岩)</span></span><span class="wb-pill"><b>rivers</b> <span class="wb-jp">(川)</span></span><span class="wb-pill"><b>Lamlam</b> <span class="wb-jp">(ラムラム山)</span></span><span class="wb-pill"><b>406</b> <span class="wb-jp">(406m)</span></span><span class="wb-pill"><b>underground</b> <span class="wb-jp">(地下)</span></span></div></div></div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Think! Why are there almost no rivers in North Guam?</div><div class="q-jp">考えてみよう！北グアムに川がほとんどないのはなぜでしょう？</div></div></div>
+      <div class="panel-box">
+        <div class="sent-frame">Because <span class="blank w-md"></span> has tiny holes, so rain sinks <span class="blank w-md"></span> to make drinking water!</div>
+        <div class="jp-sub">（＿＿＿に小さなあながあり、雨が＿＿＿にしみこんで飲み水になるから！）</div>
+      </div>
+      <div class="q-hdr"><span class="q-num">3</span><div><div class="q-en">Sketch the difference between North Guam and South Guam!</div><div class="q-jp">北グアム（平らな台地）と南グアム（山と川）の地形のちがいを絵でかいてみよう。</div></div></div>
+      <div class="grid-2">
+        <div class="draw-box" style="height:34mm;"><div class="box-hint">North: Flat Limestone Plateau &amp; Cliff / 北：平らな台地とがけ</div></div>
+        <div class="draw-box" style="height:34mm;"><div class="box-hint">South: Mt. Lamlam &amp; Talofofo River / 南：ラムラム山と川</div></div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Guam's North and South are like two different worlds! Mark Mt. Lamlam (406 m) with a ▲ on your map!<div class="jp-sm">南のラムラム山（406m）に ▲ マークをかいてみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Which landform feature of Guam surprised you most? <span class="jp-inline">（グアムの地形でいちばんおどろいたことは何ですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 8 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-9" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.19–20</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>9</span></div>
+      <div class="ws-titles">
+        <h1>How Land Is Used in Guam</h1>
+        <div class="ws-title-jp">市の土地の使われ方</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Find out where hotels, homes, farms, and ports are located in Guam. <span class="goal-jp">（ホテル・住宅・畑・港がグアムのどこに広がっているか調べよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Match each Land Use to the right area in Guam! Draw a line.</div><div class="q-jp">それぞれの「土地の使われ方」と、あてはまる地域を線で結びましょう。</div></div></div>
+      <div class="panel-box">
+        <div class="match-grid">
+          <div class="m-col">
+            <div class="m-item">A. Tall hotels, shops &amp; restaurants <span class="jp-xs">(ホテル・お店)</span></div>
+            <div class="m-item">B. Many homes &amp; schools <span class="jp-xs">(住宅が多い)</span></div>
+            <div class="m-item">C. Farms, fruit trees &amp; green nature <span class="jp-xs">(畑・自然)</span></div>
+            <div class="m-item">D. Port &amp; cargo warehouses <span class="jp-xs">(港・倉庫)</span></div>
+          </div>
+          <div class="m-gap"></div>
+          <div class="m-col">
+            <div class="m-item">1. Piti (Apra Harbor) <span class="jp-xs">(ピティ)</span></div>
+            <div class="m-item">2. Tumon &amp; Tamuning <span class="jp-xs">(タモン・タムニン)</span></div>
+            <div class="m-item">3. Yigo &amp; South Guam <span class="jp-xs">(ジーゴ・南部)</span></div>
+            <div class="m-item">4. Dededo &amp; Mangilao <span class="jp-xs">(デデド・マンギラオ)</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Color the Land Use Map of Guam and fill in the key facts!</div><div class="q-jp">グアムの白地図を土地の使われ方で色分けし、大事な数字を書きましょう。</div></div></div>
+      <div class="flex-row">
+        <div class="guam-ws-map svg-ws-frame" style="width:68mm; height:86mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="290" cy="128" rx="64" ry="54" fill="none" stroke="#eab308" stroke-width="2" stroke-dasharray="5,3"/><ellipse cx="118" cy="368" rx="60" ry="78" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3"/><text x="118" y="372" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">Farms &amp; Nature</text><line x1="258" y1="117" x2="118" y2="92" stroke="#a16207" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="258" cy="117" r="4.8" fill="#a16207" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="82" width="102" height="20" rx="5" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="67.0" y="96" text-anchor="middle" font-size="10.2" font-weight="800" fill="#a16207">Dededo (Homes)</text><line x1="200" y1="184" x2="118" y2="158" stroke="#be185d" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="200" cy="184" r="4.8" fill="#be185d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="148" width="106" height="20" rx="5" fill="#fdf2f8" stroke="#be185d" stroke-width="1.5"/>
+<text x="65.0" y="162" text-anchor="middle" font-size="10.2" font-weight="800" fill="#be185d">Tumon (Hotels)</text><line x1="264" y1="210" x2="286" y2="208" stroke="#a16207" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#a16207" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="286" y="198" width="98" height="20" rx="5" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="335.0" y="212" text-anchor="middle" font-size="10.2" font-weight="800" fill="#a16207">Mangilao ★</text><line x1="75" y1="232" x2="58.0" y2="276" stroke="#0369a1" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="75" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="266" width="92" height="20" rx="5" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="58.0" y="280" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">Piti (Port)</text><line x1="320" y1="110" x2="314.0" y2="58" stroke="#15803d" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="320" cy="110" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="260" y="48" width="108" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="314.0" y="62" text-anchor="middle" font-size="10.2" font-weight="800" fill="#15803d">Yigo (Farms)</text><g transform="translate(346,452)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+        </div>
+        <div class="panel-box flex-1">
+          <div class="p-lbl">Color Legend / 色分けルール</div>
+          <div class="sent-frame">• Pink = Hotels &amp; Shops (Tumon)</div>
+          <div class="sent-frame">• Yellow = Homes (Dededo &amp; Mangilao)</div>
+          <div class="sent-frame">• Green = Farms &amp; Nature (Yigo &amp; South)</div>
+          <div class="sent-frame">• Blue = Port Area (Piti)</div>
+          <hr class="thin-hr"/>
+          <div class="sent-frame"><b>Fact:</b> The village with the most people is <span class="blank w-md"></span> (about <span class="blank w-sm"></span> people)!</div>
+          <div class="jp-sub">いちばん人口が多い村は＿＿＿＿＿（約＿＿＿＿＿人）！</div>
+        </div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Why do most people live in North and Central Guam? Connect it to Worksheet 8 (flat land)!<div class="jp-sm">北部・中部に家やお店が集まる理由を、WS8の『地形（平らな土地）』とつなげて考えよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> How is land height connected to how people use land? <span class="jp-inline">（土地の高さと土地の使われ方にはどんな関係がありましたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 9 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-10" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.21–22</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>10</span></div>
+      <div class="ws-titles">
+        <h1>Transportation in Guam</h1>
+        <div class="ws-title-jp">市の交通の様子</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn how roads, the airport, and the Port of Guam connect our island. <span class="goal-jp">（道路・空港・港がグアムのくらしをどう支えているか調べよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Trace the main roads (Routes 1, 4, 10, 15) and draw ✈ (Airport) & ⚓ (Port) on the map!</div><div class="q-jp">白地図に主な道路（1・4・10・15号線）をなぞり、空港✈と港⚓の記号をかきましょう。</div></div></div>
+      <div class="flex-row">
+        <div class="guam-ws-map svg-ws-frame" style="width:70mm; height:88mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="3.6" stroke-dasharray="6,4" stroke-linecap="round"/><path d="M 164,215 L 188,270 L 176,336 L 168,416 L 112,461 L 68,411 L 64,340" fill="none" stroke="#2563eb" stroke-width="3.2" stroke-dasharray="6,4" stroke-linecap="round"/><path d="M 220,210 L 236,220 L 192,260" fill="none" stroke="#ea580c" stroke-width="3.2" stroke-dasharray="5,3" stroke-linecap="round"/><path d="M 324,110 L 296,175 L 272,205 L 240,225" fill="none" stroke="#16a34a" stroke-width="3.2" stroke-dasharray="5,3" stroke-linecap="round"/><rect x="196" y="72" width="46" height="18" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3"/><text x="219" y="84.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#dc2626">Rt. 1</text><rect x="330" y="138" width="50" height="18" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.3"/><text x="355" y="150.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#15803d">Rt. 15</text><rect x="252" y="244" width="50" height="18" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1.3"/><text x="277" y="256.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#c2410c">Rt. 10</text><rect x="192" y="362" width="46" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/><text x="215" y="374.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1d4ed8">Rt. 4</text><line x1="216" y1="205" x2="124" y2="154" stroke="#0284c7" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="216" cy="205" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="144" width="108" height="20" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="70.0" y="158" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">Draw ✈ Airport</text><line x1="75" y1="232" x2="63.0" y2="286" stroke="#0369a1" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="75" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="276" width="102" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="63.0" y="290" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">Draw ⚓ Port</text><g transform="translate(346,452)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+        </div>
+        <div class="flex-1">
+          <table class="ws-table">
+            <thead><tr><th style="width:28%;">Transit / 交通</th><th>How It Helps Guam / はたらき（空らんを埋めよう）</th></tr></thead>
+            <tbody>
+              <tr><td><b>Roads &amp; Buses</b><br/><span class="jp-xs">道路とバス</span></td><td style="height:22mm;">Guam has no <span class="blank w-sm"></span>. People travel by <span class="blank w-sm"></span> and <span class="blank w-sm"></span> on Routes 1, 4, 10, and 15.</td></tr>
+              <tr><td><b>Airport ✈</b><br/><span class="jp-xs">空港</span></td><td style="height:22mm;"><b>A.B. Won Pat</b> Airport connects Guam to <span class="blank w-md"></span> and the world!</td></tr>
+              <tr><td><b>Port ⚓</b><br/><span class="jp-xs">グアム港</span></td><td style="height:22mm;">Cargo ships bring over <span class="blank w-sm"></span>% of Guam's food and goods to <span class="blank w-sm"></span>!</td></tr>
+            </tbody>
+          </table>
+          <div class="mt-4"><div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>trains</b> <span class="wb-jp">(電車)</span></span><span class="wb-pill"><b>car</b> <span class="wb-jp">(車)</span></span><span class="wb-pill"><b>bus</b> <span class="wb-jp">(バス)</span></span><span class="wb-pill"><b>Japan</b> <span class="wb-jp">(日本)</span></span><span class="wb-pill"><b>90</b> <span class="wb-jp">(90%)</span></span><span class="wb-pill"><b>Piti</b> <span class="wb-jp">(ピティ)</span></span></div></div></div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Think! What would happen if cargo ships stopped coming to the Port of Guam?</div><div class="q-jp">考えてみよう！もしグアム港に貨物船が来なくなったら、私たちのくらしはどうなるでしょう？</div></div></div>
+      <div class="panel-box">
+        <div class="w-line" style="height:8.5mm;"></div><div class="w-line" style="height:8.5mm;"></div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Look at your home! Find one thing that came to Guam by ship or airplane!<div class="jp-sm">おうちにある食べ物や道具で、船や飛行機で届いたものを1つ探してみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Which transportation is most important for daily life in Guam? Why? <span class="jp-inline">（グアムのくらしにとって一番大切だと思った交通はどれですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 10 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-11" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.23–24</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>11</span></div>
+      <div class="ws-titles">
+        <h1>Public Facilities in Guam</h1>
+        <div class="ws-title-jp">市の公共しせつ</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn where public facilities are located and how they help people. <span class="goal-jp">（公共施設の場所と、みんなのための働きを調べよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Complete the Public Facilities Chart of Guam!</div><div class="q-jp">グアムの主な公共施設について、場所とはたらきを表にまとめましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr><th style="width:30%;">Public Facility / 公共施設</th><th style="width:20%;">Village / 村</th><th style="width:50%;">How It Helps Everyone / みんなへの役立ち</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Governor's Complex</b><br/><span class="jp-xs">知事官邸・政府施設</span></td><td>Adelup / Hagåtña</td><td style="height:15mm;">Leaders work here for <span class="blank w-lg"></span>.</td></tr>
+          <tr><td><b>Guam Museum</b><br/><span class="jp-xs">グアム博物館</span></td><td><span class="blank w-sm"></span></td><td style="height:15mm;">People learn about <span class="blank w-lg"></span>.</td></tr>
+          <tr><td><b>Nieves M. Flores Library</b><br/><span class="jp-xs">公共図書館</span></td><td><span class="blank w-sm"></span></td><td style="height:15mm;">People can borrow <span class="blank w-md"></span> for free!</td></tr>
+          <tr><td><b>Guam Memorial Hospital</b><br/><span class="jp-xs">グアム記念病院</span></td><td>Tamuning</td><td style="height:15mm;">Doctors and nurses help <span class="blank w-lg"></span>.</td></tr>
+          <tr><td><b>Mayor's Office</b><br/><span class="jp-xs">村長事務所</span></td><td>All 19 villages</td><td style="height:15mm;">Helps local families in <span class="blank w-lg"></span>.</td></tr>
+        </tbody>
+      </table>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>Hagåtña</b> <span class="wb-jp">(ハガニア)</span></span><span class="wb-pill"><b>the people of Guam</b> <span class="wb-jp">(グアムの人々)</span></span><span class="wb-pill"><b>CHamoru history</b> <span class="wb-jp">(チャモロの歴史)</span></span><span class="wb-pill"><b>books</b> <span class="wb-jp">(本)</span></span><span class="wb-pill"><b>sick and hurt people</b> <span class="wb-jp">(病気やけがの人)</span></span><span class="wb-pill"><b>each village</b> <span class="wb-jp">(それぞれの村)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Check where public facilities are on the map and answer why many are in Hagåtña!</div><div class="q-jp">地図で公共施設の場所を確かめ、ハガニアに多く集まる理由を書きましょう。</div></div></div>
+      <div class="flex-row">
+        <div class="guam-ws-map svg-ws-frame" style="width:52mm; height:64mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <line x1="144" y1="215" x2="126" y2="134" stroke="#0284c7" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="144" cy="215" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="124" width="114" height="20" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="69.0" y="138" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">Governor's</text><line x1="166" y1="218" x2="146" y2="276" stroke="#0369a1" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="166" cy="218" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="266" width="134" height="20" rx="5" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="79.0" y="280" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">Museum &amp; Lib.</text><line x1="192" y1="200" x2="268" y2="156" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="192" cy="200" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="268" y="146" width="118" height="20" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="327.0" y="160" text-anchor="middle" font-size="10.2" font-weight="800" fill="#dc2626">GMH Hospital</text><line x1="264" y1="210" x2="325.0" y2="234" stroke="#0f766e" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="264" y="224" width="122" height="20" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="325.0" y="238" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0f766e">Mangilao ★</text><g transform="translate(346,452)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+        </div>
+        <div class="flex-1" style="display:flex; flex-direction:column; gap:2.5mm;">
+          <div class="panel-box">
+            <div class="sent-frame">Because Hagåtña is in the <span class="blank w-md"></span> of Guam, so people from the <span class="blank w-sm"></span> and <span class="blank w-sm"></span> can visit easily!</div>
+            <div class="jp-sub">（ハガニアはグアムの＿＿＿にあり、＿＿＿からも＿＿＿からも行きやすいから！）</div>
+          </div>
+          <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Have you visited the Guam Museum or Public Library? Circle YES or NO!<div class="jp-sm">グアム博物館や図書館に行ったことはあるかな？</div></div>
+        </div>
+          <div class="panel-box">
+            <div class="sent-frame">Visited? [ YES / NO ] &nbsp; Want to visit: <span class="blank w-md"></span></div>
+          </div>
+        </div>
+      </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Who works at public facilities to help us? <span class="jp-inline">（公共施設では、どんな人が私たちのために働いていますか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 11 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-12" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.25–26</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>12</span></div>
+      <div class="ws-titles">
+        <h1>Old Buildings and Historic Sites in Guam</h1>
+        <div class="ws-title-jp">市に古くからのこるたてもの</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn about Guam's historic sites and why people preserve them. <span class="goal-jp">（グアムに古くから残る建物や史跡を知り、大切に守る理由を考えよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Fill in Guam's History Timeline using the Word Bank!</div><div class="q-jp">ことばのヒントを使って、グアムの古い建物・史跡の年表を完成させましょう。</div></div></div>
+      <div class="tl-ws">
+        <div class="tl-card">
+          <div class="tl-era">1. Ancient CHamoru Era (over 1,000 years ago) / 古代チャモロ時代</div>
+          <div class="sent-frame">CHamoru people built strong houses on <span class="blank w-lg"></span> (stone pillars).</div>
+          <div class="jp-sub">チャモロの人々は＿＿＿＿＿（石柱）の上にじょうぶな家を建てました。</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-era">2. Spanish Era (1600s–1800s) / スペイン統治時代</div>
+          <div class="sent-frame">People built <span class="blank w-lg"></span> in Hagåtña and <span class="blank w-lg"></span> in Humåtak to watch the sea.</div>
+          <div class="jp-sub">ハガニアに＿＿＿＿＿を、ウマタックに海を見張る＿＿＿＿＿を建てました。</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-era">3. Keeping History Alive Today / 歴史を今に伝える村</div>
+          <div class="sent-frame">Southern villages like <span class="blank w-md"></span> keep old houses and CHamoru <span class="blank w-md"></span> alive!</div>
+          <div class="jp-sub">南部の＿＿＿＿＿などの村では、古い家やチャモロの＿＿＿＿＿を大切に守っています。</div>
+        </div>
+      </div>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>Latte Stones</b> <span class="wb-jp">(ラッテストーン)</span></span><span class="wb-pill"><b>Plaza de España</b> <span class="wb-jp">(スペイン広場)</span></span><span class="wb-pill"><b>Fort Soledad</b> <span class="wb-jp">(ソレダッド砦)</span></span><span class="wb-pill"><b>Inalåhan</b> <span class="wb-jp">(イナラハン)</span></span><span class="wb-pill"><b>traditions</b> <span class="wb-jp">(伝統)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Choose ONE historic site in Guam, sketch it, and write why we should protect it!</div><div class="q-jp">グアムの古い建物・史跡を1つ選び、スケッチと「なぜ大切に守るのか」を書きましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="draw-box" style="height:48mm;">
+          <div class="box-hint">Sketch: Latte Stone / Fort Soledad / Cathedral</div>
+        </div>
+        <div class="panel-box">
+          <div class="p-lbl">Why should we protect old buildings? / なぜ守るのかな？</div>
+          <div class="sent-frame">Site Name: <span class="blank w-md"></span></div>
+          <div class="sent-frame mt-6">We should protect it because:</div>
+          <div class="w-line" style="height:8.5mm;"></div><div class="w-line" style="height:8.5mm;"></div>
+        </div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Many historic sites are in Hagåtña and South Guam! Can you find them on your map?<div class="jp-sm">古い史跡はハガニアと南部にたくさん残っているよ！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Which historic site in Guam would you like to visit with your family? <span class="jp-inline">（家族と行ってみたいグアムの歴史的な場所はどこですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 12 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-13" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.27–28</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>13</span></div>
+      <div class="ws-titles">
+        <h1>Summarizing What Guam Is Like</h1>
+        <div class="ws-title-jp">市の様子をまとめよう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Summarize all 5 features of Guam and see how they connect. <span class="goal-jp">（5つの視点からグアムの様子をまとめ、つながりを発見しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Put all 5 topics together! Fill in your Complete Guam Summary Chart.</div><div class="q-jp">これまで学んだ「5つの視点」をすべてつなげて、グアムのまとめ表を完成させましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr><th style="width:28%;">5 Perspectives / 5つの視点</th><th style="width:72%;">What Guam Is Like / わかったこと（キーワードを入れてまとめよう）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>1. Land &amp; Height</b><br/><span class="jp-xs">地形・土地の高さ</span></td><td style="height:14mm;">North is <span class="blank w-md"></span>. South has <span class="blank w-md"></span> (Mt. Lamlam, 406 m) and rivers.</td></tr>
+          <tr><td><b>2. Land Use</b><br/><span class="jp-xs">土地の使われ方</span></td><td style="height:14mm;">Hotels in <span class="blank w-md"></span>; many homes in <span class="blank w-md"></span>; farms &amp; nature in South.</td></tr>
+          <tr><td><b>3. Transportation</b><br/><span class="jp-xs">交通の広がり</span></td><td style="height:14mm;">Routes 1, 4, 10, 15; Guam <span class="blank w-md"></span> (✈); <span class="blank w-md"></span> of Guam (⚓).</td></tr>
+          <tr><td><b>4. Public Facilities</b><br/><span class="jp-xs">主な公共施設</span></td><td style="height:14mm;">Museum &amp; Library in <span class="blank w-md"></span>; <span class="blank w-md"></span> in every village.</td></tr>
+          <tr><td><b>5. Old Buildings</b><br/><span class="jp-xs">古くから残る建物</span></td><td style="height:14mm;"><span class="blank w-md"></span>, Plaza de España, Fort Soledad, Inalåhan village.</td></tr>
+        </tbody>
+      </table>
+      <div class="wb-box"><span class="wb-lbl">Word Bank / ことばのヒント</span><div class="wb-list"><span class="wb-pill"><b>flat plateau</b> <span class="wb-jp">(平らな台地)</span></span><span class="wb-pill"><b>mountains</b> <span class="wb-jp">(山)</span></span><span class="wb-pill"><b>Tumon</b> <span class="wb-jp">(タモン)</span></span><span class="wb-pill"><b>Dededo</b> <span class="wb-jp">(デデド)</span></span><span class="wb-pill"><b>Airport</b> <span class="wb-jp">(空港)</span></span><span class="wb-pill"><b>Port</b> <span class="wb-jp">(港)</span></span><span class="wb-pill"><b>Hagåtña</b> <span class="wb-jp">(ハガニア)</span></span><span class="wb-pill"><b>Mayor's Office</b> <span class="wb-jp">(村長事務所)</span></span><span class="wb-pill"><b>Latte Stones</b> <span class="wb-jp">(ラッテストーン)</span></span></div></div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Check the Guam Summary Map and write one discovery connecting TWO topics!</div><div class="q-jp">まとめ地図を見ながら、2つの視点をつなげて気づいたことを書いてみよう！（例：地形と土地の使われ方）</div></div></div>
+      <div class="flex-row">
+        <div class="guam-ws-map svg-ws-frame" style="width:44mm; height:52mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="290" cy="128" rx="64" ry="56" fill="#fde047" fill-opacity="0.24"/><ellipse cx="118" cy="368" rx="60" ry="80" fill="#fb923c" fill-opacity="0.22"/><path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="3"/><line x1="258" y1="117" x2="100" y2="96" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="258" cy="117" r="4.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="86" width="86" height="20" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="57.0" y="100" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0f172a">Dededo</text><line x1="200" y1="184" x2="98" y2="162" stroke="#be185d" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="200" cy="184" r="4.8" fill="#be185d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="152" width="84" height="20" rx="5" fill="#fdf2f8" stroke="#be185d" stroke-width="1.5"/>
+<text x="56.0" y="166" text-anchor="middle" font-size="10.2" font-weight="800" fill="#be185d">Tumon</text><line x1="164" y1="215" x2="104" y2="224" stroke="#0284c7" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="214" width="90" height="20" rx="5" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="59.0" y="228" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">Hagåtña</text><line x1="264" y1="210" x2="276" y2="208" stroke="#0f766e" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="276" y="198" width="110" height="20" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="331.0" y="212" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0f766e">Mangilao ★</text><polygon points="80,359 71,375 89,375" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/><line x1="152" y1="416" x2="224" y2="408" stroke="#92400e" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="4.8" fill="#92400e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="224" y="398" width="98" height="20" rx="5" fill="#fffbeb" stroke="#92400e" stroke-width="1.5"/>
+<text x="273.0" y="412" text-anchor="middle" font-size="10.2" font-weight="800" fill="#92400e">Inalåhan</text>
+</svg>
+        </div>
+        <div class="panel-box flex-1">
+          <div class="sent-frame">I noticed that <span class="blank w-lg"></span></div>
+          <div class="w-line" style="height:8.2mm;"></div><div class="w-line" style="height:8.2mm;"></div>
+        </div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><b>Ko'ko' (Bird):</b> Amazing work! You are now a Guam Junior Expert! Next, let's make a poster to promote Guam!<div class="jp-sm">5つの視点がぜんぶつながったね！いよいよ次はグアム紹介ポスター作りだよ！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What is the biggest charm of Guam that you want to tell others? <span class="jp-inline">（あなたが思うグアムの一番の魅力は何ですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 13 / 14</div>
+  </footer>
+</section>
+
+<section id="ws-14" class="sheet u2">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Exploring All of Guam / グアムのようす</span>
+      <span class="tb-ref">Textbook p.29–30</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box">WS<br/><span>14</span></div>
+      <div class="ws-titles">
+        <h1>Let's Promote Guam! (Poster Planner)</h1>
+        <div class="ws-title-jp">市を宣伝しよう（ポスター設計シート）</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Plan and draft a poster to introduce Guam's best places in English. <span class="goal-jp">（グアムの魅力を伝えるポスターを英語で設計し、発表の準備をしよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="q-hdr"><span class="q-num">1</span><div><div class="q-en">Plan your 'Promote Guam!' Poster! / グアム宣伝ポスターの計画を立てよう。</div><div class="q-jp">テーマとキャッチコピー、紹介したい場所を2つ決めましょう。</div></div></div>
+      <div class="panel-box">
+        <div class="sent-frame"><b>Theme / テーマ (Circle one):</b> &nbsp; [ Nature &amp; History ] &nbsp; [ Fun &amp; Living ] &nbsp; [ Our Village: Mangilao ]</div>
+        <div class="sent-frame mt-6"><b>Catchy Title / タイトル:</b> <span class="blank w-xl"></span></div>
+        <div class="grid-2 mt-6">
+          <div class="sent-frame"><b>Spot 1 / 場所1:</b> <span class="blank w-md"></span></div>
+          <div class="sent-frame"><b>Spot 2 / 場所2:</b> <span class="blank w-md"></span></div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">2</span><div><div class="q-en">Draw your Mini-Poster Draft! / ポスターの下書きをかこう（絵・地図・英語メッセージ）。</div><div class="q-jp">見ている人が行きたくなるように、絵や地図、短い英語を入れて仕上げましょう。</div></div></div>
+      <div class="poster-draft">
+        <div class="pd-title-bar">Poster Title / タイトル: ________________________________________________</div>
+        <div class="pd-body">
+          <div class="pd-art">Draw Spot 1 &amp; Spot 2 here!<br/><span class="jp-xs">（紹介する場所の絵や写真スペース）</span></div>
+          <div class="pd-map">
+            <div style="width:42mm; height:52mm;">
+              <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <line x1="264" y1="210" x2="286" y2="210" stroke="#b45309" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#b45309" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="286" y="200" width="100" height="20" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="336.0" y="214" text-anchor="middle" font-size="10.2" font-weight="800" fill="#b45309">★ School</text><line x1="164" y1="215" x2="102" y2="162" stroke="#0369a1" stroke-width="1.7" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="152" width="92" height="20" rx="5" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="56.0" y="166" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">Hagåtña</text><g transform="translate(346,452)">
+  <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-16" x2="0" y2="16" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="1.2"/>
+  <polygon points="0,-17 4.2,-2 0,-5 -4.2,-2" fill="#dc2626"/>
+  <polygon points="0,17 4.2,2 0,5 -4.2,2" fill="#64748b"/>
+  <text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  <text x="30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">E</text>
+  <text x="-30" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">W</text>
+</g>
+</svg>
+            </div>
+            <div class="jp-xs">Mark your spots! / 場所に★をつけよう</div>
+          </div>
+        </div>
+      </div>
+      <div class="q-hdr"><span class="q-num">3</span><div><div class="q-en">Write your Presentation Speech! / 発表用の英語スピーチを書こう。</div><div class="q-jp">クラスのみんなにポスターを紹介する英語を書いて練習しましょう。</div></div></div>
+      <div class="panel-box">
+        <div class="sent-frame">1. Håfa Adai! Welcome to <span class="blank w-md"></span>!</div>
+        <div class="sent-frame mt-6">2. You can see <span class="blank w-lg"></span> in <span class="blank w-md"></span>.</div>
+        <div class="sent-frame mt-6">3. My favorite place is <span class="blank w-lg"></span> because <span class="blank w-lg"></span>.</div>
+        <div class="sent-frame mt-6">4. Please come and visit Guam! Si Yu'os Ma'åse'!</div>
+      </div>
+      <div class="tip-box">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><b>Kame (Turtle):</b> Read your speech in a loud, clear voice! Ko'ko' and Kame are cheering for you!<div class="jp-sm">大きな声ではっきり発表しよう！ココとカメも応援しているよ！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Whose poster did you like in class, and why? <span class="jp-inline">（友だちのポスターでよかったところはどこですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:7.5mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Worksheet 14 / 14</div>
+  </footer>
+</section>
+
+</body>
+</html>

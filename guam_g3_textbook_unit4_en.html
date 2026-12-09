@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 4: How Guam Changed (p.77–94)</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans JP', 'Noto Sans', 'Hiragino Sans', Arial, sans-serif;
+  font-size: 10.5pt;
+  color: #1e293b;
+  background: #cbd5e1;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.spread {
+  width: 297mm;
+  height: 210mm;
+  display: flex;
+  background: #ffffff;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.spread:last-child { page-break-after: auto; break-after: auto; }
+
+/* Standard Textbook Pages */
+.page {
+  width: 148.5mm;
+  height: 210mm;
+  padding: 6.5mm 8.5mm 11mm 8.5mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.page-left {
+  border-right: 1px solid #cbd5e1;
+  background: linear-gradient(to left, #f1f5f9 0%, #ffffff 3.5%);
+}
+.page-right {
+  background: linear-gradient(to right, #f1f5f9 0%, #ffffff 3.5%);
+}
+.running-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5mm;
+  font-size: 8.5pt;
+}
+.top-pills { display: flex; align-items: center; gap: 5px; }
+.unit-pill {
+  background: #4338ca;
+  color: #fff;
+  padding: 1.5px 8px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 8pt;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.u4-hist .unit-pill { background: #b45309; }
+.u4-tool .unit-pill { background: #0f766e; }
+.u4-fut .unit-pill { background: #15803d; }
+
+.step-pill {
+  background: #eef2ff;
+  color: #312e81;
+  border: 1px solid #a5b4fc;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 7.8pt;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.u4-hist .step-pill { background: #fffbeb; color: #92400e; border-color: #fcd34d; }
+.u4-tool .step-pill { background: #f0fdfa; color: #115e59; border-color: #5eead4; }
+.u4-fut .step-pill { background: #f0fdf4; color: #166534; border-color: #86efac; }
+
+.unit-pill-soft {
+  background: #eef2ff;
+  color: #312e81;
+  border: 1px solid #a5b4fc;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 8pt;
+}
+.u4-hist .unit-pill-soft { background: #fffbeb; color: #92400e; border-color: #fcd34d; }
+.u4-tool .unit-pill-soft { background: #f0fdfa; color: #115e59; border-color: #5eead4; }
+.u4-fut .unit-pill-soft { background: #f0fdf4; color: #166534; border-color: #86efac; }
+
+.jp-ref, .sub-tag { color: #64748b; font-size: 8pt; }
+
+.lesson-hdr {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 2.8mm;
+  border-bottom: 2.2px solid #4338ca;
+  padding-bottom: 1.8mm;
+}
+.u4-hist .lesson-hdr { border-bottom-color: #b45309; }
+.u4-tool .lesson-hdr { border-bottom-color: #0f766e; }
+.u4-fut .lesson-hdr { border-bottom-color: #15803d; }
+
+.lesson-num {
+  background: #4338ca;
+  color: #fff;
+  font-weight: 800;
+  font-size: 11pt;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.u4-hist .lesson-num { background: #b45309; }
+.u4-tool .lesson-num { background: #0f766e; }
+.u4-fut .lesson-num { background: #15803d; }
+
+.lesson-hdr h1 {
+  font-size: 13pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+}
+.page-body { flex: 1; display: flex; flex-direction: column; }
+.page-num {
+  position: absolute;
+  bottom: 3.2mm;
+  font-size: 9pt;
+  font-weight: 800;
+  color: #334155;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1px 9px;
+}
+.left-num { left: 8.5mm; }
+.right-num { right: 8.5mm; }
+
+.goal-box {
+  background: #eef2ff;
+  border-left: 4px solid #4338ca;
+  padding: 4.5px 8px;
+  border-radius: 0 6px 6px 0;
+  font-size: 9.5pt;
+  line-height: 1.3;
+  margin-bottom: 2.6mm;
+}
+.u4-hist-goal { background: #fffbeb; border-left-color: #b45309; }
+.u4-tool-goal { background: #f0fdfa; border-left-color: #0f766e; }
+.u4-fut-goal { background: #f0fdf4; border-left-color: #15803d; }
+
+.sm-p { font-size: 10pt; line-height: 1.28; color: #334155; }
+.xs-p { font-size: 8.4pt; line-height: 1.28; color: #334155; }
+
+.section-bar {
+  background: #e0e7ff;
+  color: #312e81;
+  font-weight: 800;
+  font-size: 9.8pt;
+  padding: 3px 9px;
+  border-radius: 5px;
+  margin-bottom: 2.6mm;
+}
+.u4-hist-bar { background: #fef3c7; color: #92400e; }
+.u4-tool-bar { background: #ccfbf1; color: #115e59; }
+.u4-fut-bar { background: #dcfce7; color: #166534; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.mt-2 { margin-top: 1mm; }
+.mt-4 { margin-top: 2mm; }
+.mt-6 { margin-top: 2.8mm; }
+.mt-auto { margin-top: auto; }
+.flex-row { display: flex; gap: 3mm; }
+.side-narrow { flex: 1; display: flex; flex-direction: column; }
+
+.photo-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #fff;
+}
+.ph-wrap { position: relative; width: 100%; overflow: hidden; background: #e2e8f0; }
+.ph-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph-badge {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #fff;
+  font-size: 8pt;
+  font-weight: 700;
+  padding: 1.5px 6px;
+  border-radius: 4px;
+}
+.ph-cap {
+  padding: 3.5px 6px;
+  font-size: 8.8pt;
+  line-height: 1.26;
+  color: #334155;
+  background: #f8fafc;
+}
+
+.stack-sm { display: flex; flex-direction: column; gap: 2.1mm; }
+.bubble-row { display: flex; align-items: center; gap: 7px; }
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1.8px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.22);
+  background: #e0f2fe;
+}
+.av-kid { width: 32px; height: 32px; }
+.av-mascot { width: 35px; height: 35px; border-color: #0ea5e9; }
+.av-mascot-lg { width: 38px; height: 38px; border-color: #4338ca; }
+
+.bubble {
+  flex: 1;
+  padding: 4.5px 8px;
+  border-radius: 9px;
+  font-size: 9.2pt;
+  line-height: 1.3;
+  border: 1.2px solid #cbd5e1;
+}
+.b-indigo { background: #eef2ff; border-color: #a5b4fc; }
+.b-blue { background: #eff6ff; border-color: #93c5fd; }
+.b-green { background: #f0fdf4; border-color: #86efac; }
+.b-amber { background: #fffbeb; border-color: #fcd34d; }
+.b-teal { background: #ecfeff; border-color: #22d3ee; }
+.b-mascot { border-width: 1.5px; }
+.spk { font-weight: 800; color: #0f172a; }
+
+.mascot-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8.5px;
+  border-radius: 8px;
+  font-size: 9.1pt;
+  line-height: 1.3;
+}
+.m-activity { background: #fefce8; border: 1.5px dashed #eab308; }
+.m-bridge { background: #eef2ff; border: 1.5px solid #4338ca; color: #1e1b4b; }
+.m-body { flex: 1; }
+
+.box-soft {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 5px 8px;
+}
+.box-title { font-size: 9.5pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+.five-grid { display: grid; gap: 5px; margin-top: 4px; }
+.five-item {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 4px 4px;
+  text-align: center;
+  font-size: 8.6pt;
+  line-height: 1.24;
+}
+.kw-bar {
+  margin-top: auto;
+  padding-top: 2mm;
+  font-size: 8.6pt;
+  color: #475569;
+  border-top: 1px dotted #cbd5e1;
+}
+
+.svg-frame {
+  border: 1.2px solid #94a3b8;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #fff;
+}
+.svg-map-frame {
+  background: #e0f2fe;
+  border: 1.3px solid #7dd3fc;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tb-table { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.28; }
+.tb-table th, .tb-table td {
+  border: 1px solid #cbd5e1;
+  padding: 4.5px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+.tb-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+.tc-sub { font-size: 7.8pt; color: #64748b; }
+
+.timeline-box { display: flex; flex-direction: column; gap: 2mm; }
+.tl-step {
+  background: #fffbeb;
+  border-left: 4px solid #d97706;
+  padding: 4.5px 8px;
+  border-radius: 0 6px 6px 0;
+  font-size: 9pt;
+  line-height: 1.28;
+}
+.tl-red { background: #fef2f2; border-left-color: #dc2626; }
+.tl-blue { background: #eff6ff; border-left-color: #2563eb; }
+.tl-green { background: #f0fdf4; border-left-color: #16a34a; }
+.tl-indigo { background: #eef2ff; border-left-color: #4338ca; }
+
+.check-list { padding-left: 16px; font-size: 9.1pt; line-height: 1.38; }
+.check-list li { margin-bottom: 2.5px; }
+
+.promise-card {
+  border: 2px solid #15803d;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.pc-hdr {
+  background: #15803d;
+  color: #ffffff;
+  font-size: 9.2pt;
+  font-weight: 800;
+  padding: 5px 9px;
+}
+.pc-body { padding: 7px 10px; font-size: 9.2pt; line-height: 1.35; }
+.pc-line { border-bottom: 1.3px solid #64748b; height: 9mm; }
+
+/* ================================================================
+   OPENER SPREAD (Spread 1: p.77–78) — Heritage Indigo to Sunset Gold
+   ================================================================ */
+.opener-spread {
+  flex-direction: column;
+  background: linear-gradient(118deg, #1e1b4b 0%, #4338ca 42%, #92400e 76%, #d97706 100%);
+}
+.opener-spread::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: 50%;
+  width: 14mm;
+  transform: translateX(-50%);
+  background: linear-gradient(to right,
+    rgba(15,23,42,0) 0%,
+    rgba(15,23,42,0.18) 48%,
+    rgba(15,23,42,0.28) 50%,
+    rgba(15,23,42,0.14) 54%,
+    rgba(15,23,42,0) 100%);
+  pointer-events: none;
+  z-index: 20;
+}
+.bg-glow-1 {
+  position: absolute; width: 155mm; height: 155mm; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%);
+  top: -42mm; left: -25mm; pointer-events: none;
+}
+.bg-glow-2 {
+  position: absolute; width: 140mm; height: 140mm; border-radius: 50%;
+  background: radial-gradient(circle, rgba(254,243,199,0.22) 0%, rgba(254,243,199,0) 70%);
+  bottom: -45mm; right: -20mm; pointer-events: none;
+}
+.op-top-bar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 5.5mm 10mm 0 10mm; z-index: 10;
+}
+.op-series-pill, .op-opener-tag {
+  background: rgba(255,255,255,0.20);
+  border: 1px solid rgba(255,255,255,0.44);
+  color: #ffffff; font-size: 9.5pt; font-weight: 800;
+  padding: 2.5px 12px; border-radius: 14px;
+}
+.op-hero-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 4.5mm 10mm 4mm 10mm; gap: 8mm; z-index: 10;
+}
+.op-unit-title-block { display: flex; align-items: center; gap: 5mm; width: 138mm; }
+.op-unit-badge-lg {
+  width: 25mm; height: 25mm; border-radius: 7mm;
+  background: linear-gradient(145deg, #f59e0b, #b45309);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 14px rgba(15,23,42,0.35);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #ffffff; flex-shrink: 0; line-height: 1;
+}
+.op-ub-lbl { font-size: 9.5pt; font-weight: 800; letter-spacing: 1px; opacity: 0.92; }
+.op-ub-num { font-size: 26pt; font-weight: 900; margin-top: 1px; }
+.op-unit-titles h1 {
+  font-size: 23.5pt; font-weight: 900; color: #ffffff; line-height: 1.08;
+  text-shadow: 0 2px 10px rgba(15,23,42,0.35);
+}
+.op-unit-sub-jp {
+  font-size: 12.2pt; font-weight: 800; color: #fde68a; margin-top: 3px;
+  text-shadow: 0 1px 6px rgba(15,23,42,0.35);
+}
+.op-big-q-box {
+  width: 126mm; background: rgba(255,255,255,0.96); border-radius: 12px;
+  padding: 4mm 5.5mm; box-shadow: 0 6px 18px rgba(15,23,42,0.28);
+  border-left: 5px solid #d97706;
+}
+.op-bq-pill {
+  display: inline-block; background: #b45309; color: #ffffff;
+  font-size: 8.8pt; font-weight: 800; padding: 1.5px 9px; border-radius: 10px; margin-bottom: 3px;
+}
+.op-bq-en { font-size: 11.2pt; font-weight: 900; color: #0f172a; line-height: 1.24; }
+.op-bq-jp { font-size: 9pt; color: #475569; margin-top: 2px; line-height: 1.28; }
+
+.op-collage-zone {
+  position: relative; display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 5.5mm; padding: 2mm 10mm 4mm 10mm; z-index: 10; flex: 1; align-items: center;
+}
+.op-conn-line {
+  position: absolute; left: 18mm; right: 18mm; top: 47%; height: 3px;
+  background: linear-gradient(to right, rgba(255,255,255,0.32), rgba(253,224,71,0.88), rgba(255,255,255,0.32));
+  z-index: 1;
+}
+.op-p-card {
+  position: relative; z-index: 5; background: #ffffff; border-radius: 12px;
+  padding: 2.5mm 2.5mm 3.5mm 2.5mm; box-shadow: 0 8px 20px rgba(15,23,42,0.32);
+  display: flex; flex-direction: column; height: 84mm;
+}
+.op-p-card.c1 { transform: rotate(-1.0deg); }
+.op-p-card.c2 { transform: rotate(0.8deg); }
+.op-p-card.c3 { transform: rotate(-0.8deg); }
+.op-p-card.c4 { transform: rotate(1.0deg); }
+.op-p-img-wrap {
+  position: relative; width: 100%; height: 53mm; border-radius: 8px;
+  overflow: hidden; background: #e2e8f0;
+}
+.op-p-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.op-p-tag {
+  position: absolute; top: 6px; left: 6px; color: #ffffff;
+  font-size: 8.8pt; font-weight: 800; padding: 2px 8px; border-radius: 10px;
+}
+.t-indigo { background: #4338ca; }
+.t-amber { background: #b45309; }
+.t-teal { background: #0f766e; }
+.t-rose { background: #be123c; }
+.op-p-meta { padding: 2.5mm 1.5mm 0 1.5mm; }
+.op-p-title { font-size: 10.8pt; font-weight: 900; color: #0f172a; line-height: 1.15; }
+.op-p-jp { font-size: 8.8pt; font-weight: 700; color: #475569; margin-top: 1px; }
+.op-p-desc { font-size: 9pt; color: #334155; margin-top: 2px; line-height: 1.24; }
+
+.op-bottom-row {
+  display: flex; gap: 10mm; padding: 0 10mm 9mm 10mm; z-index: 10; align-items: stretch;
+}
+.op-dialogue-panel, .op-journey-panel {
+  flex: 1; background: rgba(255,255,255,0.95); border-radius: 12px;
+  padding: 3.5mm 4.5mm; box-shadow: 0 6px 16px rgba(15,23,42,0.24);
+  display: flex; flex-direction: column;
+}
+.op-dialogue-panel { gap: 2.3mm; justify-content: center; }
+.op-journey-panel { justify-content: space-between; }
+.op-d-row { display: flex; align-items: center; gap: 8px; }
+.op-d-av {
+  width: 34px; height: 34px; border-radius: 50%; border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(15,23,42,0.25); flex-shrink: 0; background: #e0f2fe;
+}
+.op-d-bub {
+  flex: 1; border-radius: 9px; padding: 4px 9px; font-size: 9.6pt;
+  line-height: 1.26; border: 1.3px solid #cbd5e1;
+}
+.op-b-bird { background: #fffbeb; border-color: #f59e0b; }
+.op-b-turtle { background: #eef2ff; border-color: #818cf8; }
+.op-b-kid { background: #f0fdf4; border-color: #4ade80; }
+
+.op-jp-hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2mm; }
+.op-jp-hdr-en { font-size: 10.5pt; font-weight: 900; color: #312e81; }
+.op-jp-hdr-sub { font-size: 9pt; font-weight: 700; color: #64748b; }
+.op-steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+.op-st-box {
+  background: #f8fafc; border: 1.3px solid #c7d2fe; border-radius: 8px;
+  padding: 3px 4px; text-align: center;
+}
+.op-st-n { font-size: 8.8pt; font-weight: 900; color: #b45309; }
+.op-st-en { font-size: 9.1pt; font-weight: 800; color: #0f172a; line-height: 1.15; margin-top: 1px; }
+.op-st-jp { font-size: 8.5pt; color: #475569; margin-top: 1px; }
+.op-talk-strip {
+  margin-top: 2.5mm; background: #312e81; color: #ffffff; border-radius: 8px;
+  padding: 4.5px 9px; font-size: 9.3pt; line-height: 1.26;
+  display: flex; align-items: center; gap: 7px;
+}
+.op-talk-pill {
+  background: #fde047; color: #0f172a; font-size: 8.5pt; font-weight: 900;
+  padding: 1.5px 7px; border-radius: 10px; flex-shrink: 0;
+}
+.op-page-num {
+  position: absolute; bottom: 2.8mm; font-size: 9.5pt; font-weight: 900;
+  color: #0f172a; background: rgba(255,255,255,0.92); border-radius: 12px;
+  padding: 1px 10px; box-shadow: 0 2px 6px rgba(15,23,42,0.22); z-index: 30;
+}
+.p-left { left: 10mm; }
+.p-right { right: 10mm; }
+.op-foot-center {
+  position: absolute; bottom: 3mm; left: 50%; transform: translateX(-50%);
+  color: rgba(255,255,255,0.92); font-size: 8.8pt; font-weight: 700; z-index: 30;
+}
+
+@media screen {
+  body { padding: 20px 0; }
+  .spread { margin: 0 auto 20px auto; box-shadow: 0 12px 32px rgba(15,23,42,0.32); border-radius: 4px; }
+}
+@media print {
+  body { background: #fff !important; padding: 0 !important; }
+  .spread { margin: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+}
+</style>
+</head>
+<body>
+
+<section class="spread opener-spread">
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <div class="op-top-bar">
+    <span class="op-series-pill">Grade 3 Social Studies — Guam Edition &nbsp;|&nbsp; Our Island Guam</span>
+    <span class="op-opener-tag">Unit 4: How Guam Changed (p.77–78)</span>
+  </div>
+
+  <div class="op-hero-row">
+    <div class="op-unit-title-block">
+      <div class="op-unit-badge-lg">
+        <span class="op-ub-lbl">UNIT</span>
+        <span class="op-ub-num">4</span>
+      </div>
+      <div class="op-unit-titles">
+        <h1>How Guam Changed</h1>
+        <div class="op-unit-sub-jp">Past, Present, and Future of Our Island</div>
+      </div>
+    </div>
+
+    <div class="op-big-q-box">
+      <span class="op-bq-pill">BIG QUESTION</span>
+      <div class="op-bq-en">How have Guam, our tools, and our school changed from the past to today—and what hopes guide our future?</div>
+      <div class="op-bq-jp">Explore ancient wisdom, history, daily tools, our school, and dreams for Guam!</div>
+    </div>
+  </div>
+
+  <div class="op-collage-zone">
+    <div class="op-conn-line"></div>
+    <div class="op-p-card c1">
+      <div class="op-p-img-wrap">
+        <img src="assets/latte_stone_park.jpg" alt="Latte Stone Park"/>
+        <span class="op-p-tag t-indigo">1. Ancient Guam</span>
+      </div>
+      <div class="op-p-meta">
+        <div class="op-p-title">Latte Stones &amp; Proa</div>
+        <div class="op-p-jp">Ancient Chamorro Wisdom</div>
+        <div class="op-p-desc">Stone pillars, fast canoes, and the spirit of Inafa'maolek!</div>
+      </div>
+    </div>
+
+    <div class="op-p-card c2">
+      <div class="op-p-img-wrap">
+        <img src="assets/plaza_de_espana.jpg" alt="Plaza de Espana"/>
+        <span class="op-p-tag t-amber">2. World History</span>
+      </div>
+      <div class="op-p-meta">
+        <div class="op-p-title">Towns &amp; Peace</div>
+        <div class="op-p-jp">World History &amp; Peace</div>
+        <div class="op-p-desc">Spanish plazas, WWII hardships, and July 21 Liberation Day!</div>
+      </div>
+    </div>
+
+    <div class="op-p-card c3">
+      <div class="op-p-img-wrap">
+        <img src="assets/u4_carabao_cart.jpg" alt="1917 Guam Carabao Cart"/>
+        <span class="op-p-tag t-teal">3. Tools &amp; Life</span>
+      </div>
+      <div class="op-p-meta">
+        <div class="op-p-title">Tools Then &amp; Now</div>
+        <div class="op-p-jp">Daily Tools Over Time</div>
+        <div class="op-p-desc">From kamyo graters and carabao carts to modern homes!</div>
+      </div>
+    </div>
+
+    <div class="op-p-card c4">
+      <div class="op-p-img-wrap">
+        <img src="assets/guam_museum.jpg" alt="Guam Museum & Future"/>
+        <span class="op-p-tag t-rose">4. School &amp; Future</span>
+      </div>
+      <div class="op-p-meta">
+        <div class="op-p-title">Our School &amp; Future</div>
+        <div class="op-p-jp">JIAG History &amp; Future Map</div>
+        <div class="op-p-desc">JIAG's history since 1973 and our dreams for Guam's future!</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="op-bottom-row">
+    <div class="op-dialogue-panel">
+      <div class="op-d-row">
+        <img src="assets/bird.png" class="op-d-av" alt="Ko'ko'"/>
+        <div class="op-d-bub op-b-bird"><span class="spk">Ko'ko' (Bird):</span> Look at these old stone pillars and the 1917 cart! Guam looked so different long ago!</div>
+      </div>
+      <div class="op-d-row">
+        <img src="assets/turtle.png" class="op-d-av" alt="Kame"/>
+        <div class="op-d-bub op-b-turtle"><span class="spk">Kame (Turtle):</span> Our school started in 1973, too! Let's travel through time and learn people's wishes.</div>
+      </div>
+      <div class="op-d-row">
+        <img src="assets/mina.png" class="op-d-av" alt="Mina"/>
+        <div class="op-d-bub op-b-kid"><span class="spk">Mina:</span> I want to learn what we should protect for Guam 10 years from now!</div>
+      </div>
+    </div>
+
+    <div class="op-journey-panel">
+      <div>
+        <div class="op-jp-hdr">
+          <span class="op-jp-hdr-en">Unit 4 Learning Journey</span>
+          <span class="op-jp-hdr-sub">4 Steps to Explore</span>
+        </div>
+        <div class="op-steps-grid">
+          <div class="op-st-box">
+            <div class="op-st-n">Step 1</div>
+            <div class="op-st-en">Ancient Guam</div>
+            <div class="op-st-jp">Latte &amp; Proa</div>
+          </div>
+          <div class="op-st-box">
+            <div class="op-st-n">Step 2</div>
+            <div class="op-st-en">History</div>
+            <div class="op-st-jp">Towns &amp; Peace</div>
+          </div>
+          <div class="op-st-box">
+            <div class="op-st-n">Step 3</div>
+            <div class="op-st-en">Tools &amp; JIAG</div>
+            <div class="op-st-jp">Tools &amp; JIAG</div>
+          </div>
+          <div class="op-st-box">
+            <div class="op-st-n">Step 4</div>
+            <div class="op-st-en">Future Map</div>
+            <div class="op-st-jp">Our Hopes</div>
+          </div>
+        </div>
+      </div>
+      <div class="op-talk-strip">
+        <span class="op-talk-pill">TALK TIME</span>
+        <span>Look at the 4 photos and say: <b>"Long ago, people used _____. Today, we use _____."</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="op-page-num p-left">77</div>
+  <div class="op-foot-center">Japanese School of Guam &nbsp;•&nbsp; Grade 3 Social Studies (Unit 4 Opener)</div>
+  <div class="op-page-num p-right">78</div>
+</section>
+
+<section class="spread u4-ancient">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Explore</span>
+      </div>
+      <span class="jp-ref">Part 1: Ancient Guam</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">1</span>
+      <h1>Ancient Chamorro Life & Latte Stones</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn how ancient Chamorro people built strong homes using Latte Stones.</div>
+      <p class="sm-p">About <b>3,500 to 4,000 years ago</b>, the ancestors of the <b>Chamorro people</b> sailed across the Pacific Ocean from Southeast Asia and made Guam their home.</p>
+      <div class="mt-4"><div class="photo-card">
+  <div class="ph-wrap" style="height:46mm;">
+    <img src="assets/latte_stone_park.jpg" alt="Latte Stone Park (Hagåtña)"/>
+    <span class="ph-badge">Latte Stone Park (Hagåtña)</span>
+  </div>
+  <div class="ph-cap">Eight real Latte Stones still stand in Hagåtña today. They are a proud symbol of Chamorro heritage.</div>
+</div></div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+  <img src="assets/hana.png" class="avatar av-kid" alt="Hana"/>
+  <div class="bubble b-indigo"><span class="spk">Hana:</span> These stone pillars look like giant mushrooms! What were they used for?</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+  <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Between 1,200 and 300 years ago, Chamorro builders placed wooden houses right on top of them!</div>
+</div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> ancestor, migrate, Latte Stone, pillar (Haligi), capstone (Tåsa)</div>
+    
+    </div>
+    <div class="page-num left-num">79</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">The Wisdom of Latte Stones</div>
+      <div class="svg-frame" style="height:56mm; padding:4px;">
+        <svg viewBox="0 0 420 175" width="100%" height="100%">
+          <rect x="0" y="0" width="420" height="175" fill="#f8fafc"/>
+          <!-- Ground -->
+          <rect x="0" y="148" width="420" height="27" fill="#d6d3d1"/>
+          <line x1="0" y1="148" x2="420" y2="148" stroke="#78716c" stroke-width="2"/>
+          <!-- Raised Thatched House -->
+          <polygon points="65,68 175,16 285,68" fill="#d97706" stroke="#92400e" stroke-width="2"/>
+          <rect x="92" y="68" width="166" height="24" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>
+          <text x="175" y="58" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">Thatched Roof (Palm)</text>
+          <text x="175" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="#78350f">Elevated Wood Floor</text>
+          <!-- Two Latte Stones -->
+          <path d="M 102,102 Q 124,84 146,102 L 141,110 L 107,110 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.8"/>
+          <polygon points="113,110 135,110 139,148 109,148" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+          <path d="M 204,102 Q 226,84 248,102 L 243,110 L 209,110 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.8"/>
+          <polygon points="215,110 237,110 241,148 211,148" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+          <!-- Cool airflow arrows -->
+          <path d="M 152,130 L 198,130" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,3"/>
+          <text x="175" y="124" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0284c7">Cool Air</text>
+          <!-- Callout Labels -->
+          <line x1="246" y1="99" x2="294" y2="95" stroke="#4338ca" stroke-width="1.6"/>
+          <rect x="294" y="81" width="118" height="28" rx="5" fill="#eef2ff" stroke="#4338ca" stroke-width="1.4"/>
+          <text x="353" y="94" text-anchor="middle" font-size="10" font-weight="800" fill="#312e81">Tåsa (Capstone)</text>
+          <text x="353" y="105" text-anchor="middle" font-size="8.5" fill="#475569">Bowl-shaped top stone</text>
+
+          <line x1="239" y1="130" x2="294" y2="132" stroke="#b45309" stroke-width="1.6"/>
+          <rect x="294" y="117" width="118" height="28" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/>
+          <text x="353" y="130" text-anchor="middle" font-size="10" font-weight="800" fill="#92400e">Haligi (Pillar)</text>
+          <text x="353" y="141" text-anchor="middle" font-size="8.5" fill="#475569">Upright limestone pillar</text>
+        </svg>
+      </div>
+      <div class="box-soft mt-4">
+        <div class="box-title">Why Build Elevated Houses on Latte Stones?</div>
+        <div class="five-grid" style="grid-template-columns:1fr 1fr 1fr;">
+          <div class="five-item"><b>1. Cool Air</b><br/>Breezes blow under the floor in Guam's heat.</div>
+          <div class="five-item"><b>2. Dry &amp; Safe</b><br/>Protects from heavy rain, floods, and damp soil.</div>
+          <div class="five-item"><b>3. Stop Pests</b><br/>The rounded <i>tåsa</i> stops rats and bugs from climbing!</div>
+        </div>
+      </div>
+      <p class="sm-p mt-4">Carved from limestone or basalt, 6 to 14 pairs of Latte Stones stood in two rows. Today, the giant <b>Latte of Freedom</b> tower in Adelup stands <b>80 feet (24 m)</b> tall!</p>
+      <div class="mt-auto"><div class="mascot-box m-activity">
+  <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="turtle"/>
+  <div class="m-body"><b>Kame's Think Question:</b> Why did Chamorro builders use local limestone and palm leaves? How did they match Guam's nature?</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">80</div>
+  </div>
+</section>
+
+<section class="spread u4-ancient">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Investigate</span>
+      </div>
+      <span class="jp-ref">Part 1: Ancient Guam</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">2</span>
+      <h1>Flying Proa Canoes & Inafa'maolek</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Discover how ancient Chamorro sailors crossed the ocean and helped one another.</div>
+      <div class="mt-2"><div class="photo-card">
+  <div class="ph-wrap" style="height:44mm;">
+    <img src="assets/u4_proa_canoe.jpg" alt="Traditional Micronesian Proa"/>
+    <span class="ph-badge">Traditional Micronesian Proa</span>
+  </div>
+  <div class="ph-cap">The Chamorro 'Flying Proa' was famous across the Pacific for its speed and balance.</div>
+</div></div>
+      <div class="svg-frame mt-4" style="height:40mm; padding:4px;">
+        <svg viewBox="0 0 420 120" width="100%" height="100%">
+          <rect x="0" y="0" width="420" height="120" fill="#f0f9ff"/>
+          <path d="M 0,95 Q 35,88 70,95 T 140,95 T 210,95 T 280,95 T 350,95 T 420,95 L 420,120 L 0,120 Z" fill="#bae6fd"/>
+          <!-- Triangular Sail -->
+          <polygon points="155,82 195,14 268,66" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+          <!-- Main Hull -->
+          <path d="M 110,84 Q 190,104 275,84 L 260,76 L 125,76 Z" fill="#78350f"/>
+          <!-- Outrigger -->
+          <line x1="158" y1="84" x2="128" y2="104" stroke="#92400e" stroke-width="3"/>
+          <line x1="215" y1="84" x2="188" y2="104" stroke="#92400e" stroke-width="3"/>
+          <rect x="108" y="100" width="96" height="8" rx="4" fill="#b45309"/>
+          <!-- Labels -->
+          <text x="278" y="34" font-size="10.5" font-weight="800" fill="#92400e">Triangular Sail</text>
+          <text x="278" y="48" font-size="9" fill="#475569">Catches strong ocean winds</text>
+          <text x="278" y="84" font-size="10.5" font-weight="800" fill="#0369a1">Outrigger Float</text>
+          <text x="278" y="98" font-size="9" fill="#475569">Keeps balance in big waves</text>
+          <text x="16" y="24" font-size="10" font-weight="800" fill="#312e81">★ Stars &amp; Wind</text>
+          <text x="16" y="37" font-size="8.8" fill="#475569">No GPS or compass!</text>
+        </svg>
+      </div>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row">
+  <img src="assets/leo.png" class="avatar av-kid" alt="Leo"/>
+  <div class="bubble b-blue"><span class="spk">Leo:</span> How did sailors find other islands without a compass or GPS?</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+  <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> They read night stars, ocean currents, wind, and seabirds!</div>
+</div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Flying Proa, outrigger, triangular sail, navigate, Inafa'maolek</div>
+    
+    </div>
+    <div class="page-num left-num">81</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">The Spirit of Inafa'maolek</div>
+      <div class="box-soft">
+        <div class="box-title">What is Inafa'maolek?</div>
+        <p class="sm-p"><b>Inafa'maolek</b> means <i>"to make good for everyone"</i>—working together in harmony, sharing, and caring for the whole community. It has guided Chamorro life for thousands of years.</p>
+      </div>
+      <table class="tb-table mt-6">
+        <thead>
+          <tr><th style="width:32%;">Chamorro Value</th><th style="width:68%;">How People Live It on Guam</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Inafa'maolek</b><br/><span class="tc-sub">Cooperation &amp; Harmony</span></td><td>Neighbors work together to build homes, carve canoes, and help each other after typhoons.</td></tr>
+          <tr><td><b>Sharing Food</b></td><td>Families share fresh fish, mangoes, and fiesta food with relatives and neighbors.</td></tr>
+          <tr><td><b>Respetu</b><br/><span class="tc-sub">Mutual Respect</span></td><td>Young people show deep respect and kindness to elders (<i>manåmko'</i>) and teachers.</td></tr>
+        </tbody>
+      </table>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+  <img src="assets/mina.png" class="avatar av-kid" alt="Mina"/>
+  <div class="bubble b-green"><span class="spk">Mina:</span> Inafa'maolek is still alive today! Neighbors help clean up together after storms.</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+  <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Look closely at our own classroom and school—we practice Inafa'maolek every day, too!</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-activity">
+  <img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/>
+  <div class="m-body"><b>Ko'ko's Talk Time:</b> Tell your partner ONE example of Inafa'maolek you saw at school or in your neighborhood in Guam!</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">82</div>
+  </div>
+</section>
+
+<section class="spread u4-hist">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Investigate</span>
+      </div>
+      <span class="jp-ref">Part 2: Guam History</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">3</span>
+      <h1>Spanish Era & Historic Hagåtña</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box u4-hist-goal"><b>Goal:</b> Explore how Hagåtña and Guam's culture changed during the Spanish Era.</div>
+      <p class="sm-p">In <b>1521</b>, Magellan's ships reached Guam. In <b>1565</b>, Spain claimed Guam, starting <b>333 years</b> of Spanish rule. In <b>1668</b>, Father San Vitores arrived and Hagåtña grew as the island's center.</p>
+      <div class="grid-2 mt-4">
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:39mm;">
+    <img src="assets/plaza_de_espana.jpg" alt="Plaza de España"/>
+    <span class="ph-badge">Plaza de España</span>
+  </div>
+  <div class="ph-cap">Built around the Spanish Governor's Palace. The stone arches and Chocolate House (~1736) still stand!</div>
+</div>
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:39mm;">
+    <img src="assets/fort_soledad.jpg" alt="Fort Soledad (Humåtak)"/>
+    <span class="ph-badge">Fort Soledad (Humåtak)</span>
+  </div>
+  <div class="ph-cap">A Spanish stone fort overlooking Umatac Bay where galleon ships once stopped.</div>
+</div>
+      </div>
+      <div class="box-soft mt-4">
+        <div class="box-title">Spanish Influences Alive in Guam Today</div>
+        <div class="five-grid" style="grid-template-columns:1fr 1fr 1fr;">
+          <div class="five-item"><b>Village Fiestas</b><br/>Church festivals &amp; feasts</div>
+          <div class="five-item"><b>Food &amp; Crops</b><br/>Corn tortillas, empanadas</div>
+          <div class="five-item"><b>Words &amp; Names</b><br/><i>Adios</i>, village names</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Plaza de España, governor, archway, fiesta, heritage</div>
+    
+    </div>
+    <div class="page-num left-num">83</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u4-hist-bar">Guam Historic Sites Map</div>
+      <div class="flex-row" style="align-items:stretch;">
+        <div class="svg-map-frame" style="width:74mm; height:94mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <line x1="164" y1="215" x2="138" y2="158" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="5.5" fill="#b45309" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="10" y="148" width="128" height="20" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+<text x="74.0" y="161.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#b45309">Hagåtña (Plaza & Latte)</text><line x1="134" y1="224" x2="128" y2="276" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="134" cy="224" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="10" y="266" width="118" height="20" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<text x="69.0" y="279.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#dc2626">Asan Beach (WWII)</text><line x1="264" y1="210" x2="272" y2="178" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="5.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="272" y="168" width="118" height="20" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="331.0" y="181.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0f766e">Mangilao (JIAG)</text><line x1="82" y1="412" x2="68.0" y2="408" stroke="#4338ca" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="82" cy="412" r="5.5" fill="#4338ca" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="10" y="398" width="116" height="20" rx="5" fill="#ffffff" stroke="#4338ca" stroke-width="1.5"/>
+<text x="68.0" y="411.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#4338ca">Humåtak (Fort)</text><line x1="152" y1="416" x2="218" y2="414" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="5.5" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="218" y="404" width="118" height="20" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="277.0" y="417.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#15803d">Inalåhan (Old Town)</text>
+  <g transform="translate(345,445)">
+    <circle cx="0" cy="0" r="22" fill="#ffffff" fill-opacity="0.93" stroke="#4338ca" stroke-width="1.5"/>
+    <polygon points="0,-15 4,-2 0,-5 -4,-2" fill="#dc2626"/>
+    <polygon points="0,15 4,2 0,5 -4,2" fill="#64748b"/>
+    <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+    <text x="0" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  </g>
+</svg>
+        </div>
+        <div class="side-narrow" style="gap:2.5mm;">
+          <div class="photo-card">
+  <div class="ph-wrap" style="height:35mm;">
+    <img src="assets/cathedral_hagatna.jpg" alt="Hagåtña Cathedral"/>
+    <span class="ph-badge">Hagåtña Cathedral</span>
+  </div>
+  <div class="ph-cap">Dulce Nombre de Maria Cathedral stands beside Plaza de España.</div>
+</div>
+          <div class="box-soft" style="flex:1;">
+            <div class="box-title">Why Protect Old Places?</div>
+            <p class="sm-p">Historic sites in Hagåtña, Humåtak, and Inalåhan teach us how people lived hundreds of years ago. Communities repair and protect them as island treasures.</p>
+          </div>
+        </div>
+      </div>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row">
+  <img src="assets/ken.png" class="avatar av-kid" alt="Ken"/>
+  <div class="bubble b-blue"><span class="spk">Ken:</span> We saw Plaza de España in Unit 1—now I understand its 300-year story!</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-bridge">
+  <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="turtle"/>
+  <div class="m-body"><b>Kame's Map Check:</b> Find Hagåtña, Humåtak, and Inalåhan on the map. Which one is closest to our school in Mangilao?</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">84</div>
+  </div>
+</section>
+
+<section class="spread u4-hist">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Investigate</span>
+      </div>
+      <span class="jp-ref">Part 2: Guam History</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">4</span>
+      <h1>U.S. Era, WWII & Liberation Day</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box u4-hist-goal"><b>Goal:</b> Learn how Guam overcame World War II and celebrates July 21 Liberation Day for peace.</div>
+      <div class="timeline-box">
+        <div class="tl-step"><b>1898 — U.S. Territory:</b> After the Spanish-American War, Guam became a U.S. territory. English schools, hospitals, and roads began to grow.</div>
+        <div class="tl-step tl-red"><b>1941–1944 — World War II:</b> Japanese military forces occupied Guam for 2 years and 7 months. Chamorro families faced great hardship, closed schools, and forced marches.</div>
+        <div class="tl-step tl-blue"><b>July 21, 1944 — Liberation:</b> U.S. forces landed at Asan and Hågat beaches. After fierce battles, the occupation ended, though Hagåtña was heavily damaged.</div>
+        <div class="tl-step tl-green"><b>1950–Today — Modern Guam:</b> The 1950 Organic Act gave Guam residents U.S. citizenship. Guam rebuilt into a peaceful, international island.</div>
+      </div>
+      <div class="mt-4"><div class="photo-card">
+  <div class="ph-wrap" style="height:36mm;">
+    <img src="assets/u4_hagatna_old.jpg" alt="Hagåtña in 1944"/>
+    <span class="ph-badge">Hagåtña in 1944</span>
+  </div>
+  <div class="ph-cap">Heavy fighting destroyed almost all of old Hagåtña, including the Spanish Governor's Palace.</div>
+</div></div>
+      <div class="kw-bar"><b>Key Words:</b> territory, occupy, hardship, Liberation Day, lasting peace</div>
+    
+    </div>
+    <div class="page-num left-num">85</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u4-hist-bar">July 21: Liberation Day &amp; Prayers for Peace</div>
+      <div class="grid-2">
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:41mm;">
+    <img src="assets/u4_liberation_day.jpg" alt="Liberation Day Parade"/>
+    <span class="ph-badge">Liberation Day Parade</span>
+  </div>
+  <div class="ph-cap">Every July 21, Guam honors lives lost in WWII and celebrates freedom with parades and fireworks.</div>
+</div>
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:41mm;">
+    <img src="assets/u4_asan_beach.jpg" alt="Asan Beach Park"/>
+    <span class="ph-badge">Asan Beach Park</span>
+  </div>
+  <div class="ph-cap">War in the Pacific National Historical Park remembers all who suffered and prays for peace.</div>
+</div>
+      </div>
+      <p class="sm-p mt-4">In <b>1945</b>, local educator <b>Agueda Johnston</b> helped start the first July 21 ceremony. Today, <b>Liberation Day</b> is Guam's most important holiday—a day to remember history and pray for <b>lasting peace</b>.</p>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row">
+  <img src="assets/hana.png" class="avatar av-kid" alt="Hana"/>
+  <div class="bubble b-indigo"><span class="spk">Hana:</span> Learning about WWII helps us understand why peace and friendship between Guam and Japan matter so much.</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+  <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> By knowing the past honestly, we can build a kinder, more peaceful world together.</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-bridge">
+  <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="turtle"/>
+  <div class="m-body"><b>Kame's Peace Reflection:</b> Compare the 1944 photo of Hagåtña with modern Guam today. What wishes did people hold as they rebuilt the island?</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">86</div>
+  </div>
+</section>
+
+<section class="spread u4-tool">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Investigate</span>
+      </div>
+      <span class="jp-ref">Part 3: Tools & School</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">5</span>
+      <h1>How Daily Tools Changed Over Time</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box u4-tool-goal"><b>Goal:</b> Compare traditional Guam tools with today's tools and see how daily life became easier.</div>
+      <p class="sm-p">Before electricity and supermarkets, people in Guam made clever tools from <b>stone, wood, shells, and iron</b> to cook, light their homes, and travel.</p>
+      <div class="mt-4"><div class="photo-card">
+  <div class="ph-wrap" style="height:42mm;">
+    <img src="assets/u4_carabao_cart.jpg" alt="Carabao Cart in Guam (1917)"/>
+    <span class="ph-badge">Carabao Cart in Guam (1917)</span>
+  </div>
+  <div class="ph-cap">Long ago, families used water buffalo (carabao) carts and Proa canoes to carry heavy crops and travel between villages.</div>
+</div></div>
+      <div class="svg-frame mt-4" style="height:40mm; padding:4px;">
+        <svg viewBox="0 0 420 118" width="100%" height="100%">
+          <rect x="0" y="0" width="420" height="118" fill="#f8fafc"/>
+          <!-- Kamyo (left) -->
+          <text x="105" y="17" text-anchor="middle" font-size="11" font-weight="800" fill="#0f766e">Kamyo (Coconut Grater)</text>
+          <rect x="30" y="64" width="120" height="12" rx="4" fill="#b45309"/>
+          <rect x="44" y="76" width="12" height="24" fill="#78350f"/>
+          <rect x="126" y="76" width="12" height="24" fill="#78350f"/>
+          <polygon points="150,62 178,52 178,66 150,70" fill="#64748b"/>
+          <circle cx="176" cy="59" r="5" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+          <text x="105" y="112" text-anchor="middle" font-size="9" fill="#475569">Sit on bench &amp; scrape white coconut!</text>
+          <line x1="210" y1="12" x2="210" y2="108" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+          <!-- Lusong (right) -->
+          <text x="315" y="17" text-anchor="middle" font-size="11" font-weight="800" fill="#b45309">Lusong (Stone Mortar)</text>
+          <path d="M 272,58 L 358,58 L 346,96 Q 315,104 284,96 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.8"/>
+          <ellipse cx="315" cy="58" rx="43" ry="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+          <rect x="309" y="26" width="12" height="36" rx="5" fill="#64748b" transform="rotate(14,315,44)"/>
+          <text x="315" y="112" text-anchor="middle" font-size="9" fill="#475569">Grind corn, nuts &amp; herbs with stone!</text>
+        </svg>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> kamyo grater, lusong mortar, carabao, electricity, convenient</div>
+    
+    </div>
+    <div class="page-num left-num">87</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u4-tool-bar">Tools Then &amp; Now</div>
+      <table class="tb-table">
+        <thead>
+          <tr><th style="width:21%;">Daily Need</th><th style="width:27%;">Long Ago</th><th style="width:25%;">Today</th><th style="width:27%;">How Life Changed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Cooking Prep</b></td><td><b>Kamyo</b> (grater)<br/><b>Lusong</b> (stone mortar)</td><td>Blender, mixer,<br/>store-bought milk</td><td>Faster, safer, and needs much less hand power!</td></tr>
+          <tr><td><b>Keeping Food</b></td><td>Salt drying &amp;<br/>cool woven baskets</td><td><b>Refrigerator</b> &amp;<br/>freezer</td><td>Food stays fresh much longer in Guam's heat!</td></tr>
+          <tr><td><b>Light &amp; Cool</b></td><td>Coconut-oil lamp,<br/>woven palm fan</td><td><b>Electric lights</b> &amp;<br/>air conditioner</td><td>Bright reading at night &amp; cool rooms all day!</td></tr>
+          <tr><td><b>Travel</b></td><td><b>Proa</b> canoe,<br/>carabao cart, walking</td><td><b>Car</b>, school bus,<br/>and <b>airplane</b></td><td>Reach far villages quickly &amp; fly worldwide!</td></tr>
+        </tbody>
+      </table>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+  <img src="assets/leo.png" class="avatar av-kid" alt="Leo"/>
+  <div class="bubble b-blue"><span class="spk">Leo:</span> Electricity and machines saved families so much time and hard work!</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+  <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Yet many Guam families still keep and use kamyo and lusong at fiestas!</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-activity">
+  <img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/>
+  <div class="m-body"><b>Ko'ko's Think Question:</b> Why do people still treasure traditional tools like kamyo and lusong even when we have electric blenders?</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">88</div>
+  </div>
+</section>
+
+<section class="spread u4-tool">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Investigate</span>
+      </div>
+      <span class="jp-ref">Part 3: Tools & School</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">6</span>
+      <h1>History of Our School (JIAG)</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box u4-tool-goal"><b>Goal:</b> Trace the history of our school (JIAG) and discover the wishes behind its 2025 new name.</div>
+      <div class="timeline-box">
+        <div class="tl-step"><b>May 1973:</b> Started as a <b>Sunday Japanese Class</b> in a borrowed JAL airport office room (roots of our Supplementary School!).</div>
+        <div class="tl-step tl-blue"><b>April 1989:</b> Full-time <b>Agana Japanese School</b> opens in a room at PIC Hotel so children can study Monday–Friday.</div>
+        <div class="tl-step tl-green"><b>April 1990:</b> Moves to our current <b>Mangilao campus</b> (170 Terao Street)!</div>
+        <div class="tl-step"><b>March 1999:</b> Renamed <b>Japanese School of Guam</b>. Kindergarten opens in 2002; Gymnasium built in 2013.</div>
+        <div class="tl-step tl-indigo"><b>April 2025:</b> Renamed <b>Japanese International Academy of Guam (JIAG)</b>!</div>
+      </div>
+      <div class="mt-4"><div class="photo-card">
+  <div class="ph-wrap" style="height:34mm;">
+    <img src="assets/uog_mangilao.jpg" alt="Mangilao — Guam's Education Village"/>
+    <span class="ph-badge">Mangilao — Guam's Education Village</span>
+  </div>
+  <div class="ph-cap">Our Mangilao campus sits near UOG and GCC, surrounded by palm trees and supportive neighbors.</div>
+</div></div>
+      <div class="kw-bar"><b>Key Words:</b> facility, generation, bridge cultures, international, gratitude</div>
+    
+    </div>
+    <div class="page-num left-num">89</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u4-tool-bar">Wishes Behind "International" &amp; Interviews</div>
+      <div class="box-soft">
+        <div class="box-title">Why Did Our School Add "International" in 2025?</div>
+        <p class="sm-p">Generations of parents and teachers wished for students to <b>treasure Japanese language and culture</b> while also <b>connecting with Guam's community</b> and growing into kind leaders who <b>bridge cultures</b> around the world!</p>
+      </div>
+      <div class="box-soft mt-4" style="background:#f0fdfa; border-color:#5eead4;">
+        <div class="box-title">Interview Corner: Ask Teachers, Graduates &amp; Parents!</div>
+        <ul class="check-list">
+          <li><b>Q1:</b> What changed most about our school or Guam since long ago?</li>
+          <li><b>Q2:</b> What special things have NEVER changed?</li>
+          <li><b>Q3:</b> What are your hopes for students at <b>JIAG</b> today?</li>
+        </ul>
+      </div>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row">
+  <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+  <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Look at my feet—they say 'Since 1973'! Our Sunday Japanese class started over 50 years ago!</div>
+</div>
+        <div class="bubble-row">
+  <img src="assets/mina.png" class="avatar av-kid" alt="Mina"/>
+  <div class="bubble b-green"><span class="spk">Mina:</span> Before 1990, students even studied inside a hotel room! I'm so thankful for our campus.</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-activity">
+  <img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/>
+  <div class="m-body"><b>Ko'ko's Activity:</b> Ask a teacher or family member ONE question from the Interview Corner and share what you learned!</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">90</div>
+  </div>
+</section>
+
+<section class="spread u4-ancient">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Summarize</span>
+      </div>
+      <span class="jp-ref">Unit 4 Summary</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">7</span>
+      <h1>Comparing Past & Present Guam</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Put together what we learned about how Guam changed from ancient times to today.</div>
+      <div class="grid-2">
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:36mm;">
+    <img src="assets/inalahan_village.jpg" alt="Historic Inalåhan Village"/>
+    <span class="ph-badge">Historic Inalåhan Village</span>
+  </div>
+  <div class="ph-cap">Traditional village homes and peaceful coastal life show Guam's rich heritage.</div>
+</div>
+        <div class="photo-card">
+  <div class="ph-wrap" style="height:36mm;">
+    <img src="assets/tumon_hotels.jpg" alt="Modern Tumon Bay"/>
+    <span class="ph-badge">Modern Tumon Bay</span>
+  </div>
+  <div class="ph-cap">Today, hotels, schools, roads, and airports connect Guam with the whole world!</div>
+</div>
+      </div>
+      <table class="tb-table mt-4">
+        <thead>
+          <tr><th style="width:24%;">Area</th><th style="width:38%;">Long Ago</th><th style="width:38%;">Today</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Homes &amp; Towns</b></td><td>Thatched homes on Latte Stones; Spanish plazas</td><td>Typhoon-strong concrete homes, hotels &amp; malls</td></tr>
+          <tr><td><b>Sea &amp; Travel</b></td><td>Flying Proa canoes &amp; carabao carts</td><td>Cars on Route 1, Port of Guam &amp; jet airplanes</td></tr>
+          <tr><td><b>Daily Tools</b></td><td>Kamyo, lusong, oil lamps, woven fans</td><td>Blenders, fridges, electric lights &amp; A/C</td></tr>
+          <tr><td><b>Unchanged Heart</b></td><td colspan="2"><b>Inafa'maolek</b> (helping each other), <b>Håfa Adai</b>, and praying for <b>peace</b>!</td></tr>
+        </tbody>
+      </table>
+      <div class="kw-bar"><b>Key Words:</b> heritage, compare, timeline, tradition, lasting peace</div>
+    
+    </div>
+    <div class="page-num left-num">91</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Unit 4 Review &amp; Quick Check</div>
+      <div class="box-soft">
+        <div class="box-title">Unit 4 Quick Check — Can You Answer All 4?</div>
+        <ol class="check-list">
+          <li>Ancient Chamorro houses stood on stone pillars called <b>( _________ )</b>, made of a <i>haligi</i> and a <i>tåsa</i>.</li>
+          <li>Chamorro sailors crossed the Pacific in fast outrigger canoes called <b>( _________ )</b>.</li>
+          <li>Every <b>July 21</b>, Guam celebrates <b>( _____________ )</b> to remember WWII and pray for peace.</li>
+          <li>Our school moved to <b>( _________ )</b> in 1990 and became <b>JIAG</b> in April <b>( _____ )</b>.</li>
+        </ol>
+      </div>
+      <div class="box-soft mt-4" style="background:#eef2ff; border-color:#a5b4fc;">
+        <div class="box-title">Key People's Wishes Across History</div>
+        <div class="five-grid" style="grid-template-columns:1fr 1fr;">
+          <div class="five-item"><b>Ancient Chamorro</b><br/>Live wisely with nature &amp; help each other</div>
+          <div class="five-item"><b>Rebuilding After WWII</b><br/>Lasting peace &amp; strong communities</div>
+          <div class="five-item"><b>Tool Makers</b><br/>Safer, healthier, easier daily life</div>
+          <div class="five-item"><b>School Founders</b><br/>Rich learning &amp; global friendship</div>
+        </div>
+      </div>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row">
+  <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+  <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Even when buildings and tools change, people's love for their island stays strong!</div>
+</div>
+      </div>
+      <div class="mt-auto"><div class="mascot-box m-bridge">
+  <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="turtle"/>
+  <div class="m-body"><b>Kame's Next Step:</b> Now that we know Guam's past and present, turn the page to design OUR Future Guam!</div>
+</div></div>
+    
+    </div>
+    <div class="page-num right-num">92</div>
+  </div>
+</section>
+
+<section class="spread u4-fut">
+  <div class="page page-left">
+    <div class="running-top">
+      <div class="top-pills">
+        <span class="unit-pill">Unit 4: How Guam Changed</span>
+        <span class="step-pill">Step: Take Action</span>
+      </div>
+      <span class="jp-ref">Unit 4 Action</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">8</span>
+      <h1>Our Future Guam & Hopes</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box u4-fut-goal"><b>Goal:</b> Imagine Guam 10–20 years from now and share our hopes in a Future Guam Map!</div>
+      <div class="flex-row" style="align-items:stretch;">
+        <div class="svg-map-frame" style="width:74mm; height:96mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <line x1="164" y1="215" x2="134" y2="162" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="5.5" fill="#b45309" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="8" y="152" width="126" height="20" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="71.0" y="165.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#b45309">★ Keep: Latte & Plaza</text><line x1="200" y1="184" x2="136" y2="108" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="200" cy="184" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="8" y="98" width="128" height="20" rx="5" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="72.0" y="111.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0284c7">★ Clean Coral Reefs</text><line x1="264" y1="210" x2="266" y2="188" stroke="#4338ca" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="5.5" fill="#4338ca" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="266" y="178" width="124" height="20" rx="5" fill="#eef2ff" stroke="#4338ca" stroke-width="1.5"/>
+<text x="328.0" y="191.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#4338ca">★ JIAG Global Bridge</text><line x1="255" y1="115" x2="260" y2="84" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="255" cy="115" r="5.5" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="260" y="74" width="130" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="325.0" y="87.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#15803d">+ Solar Power & Buses</text><line x1="152" y1="416" x2="224" y2="402" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="5.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+<rect x="224" y="392" width="124" height="20" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="286.0" y="405.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0f766e">★ Protect Nature</text>
+  <g transform="translate(345,445)">
+    <circle cx="0" cy="0" r="22" fill="#ffffff" fill-opacity="0.93" stroke="#4338ca" stroke-width="1.5"/>
+    <polygon points="0,-15 4,-2 0,-5 -4,-2" fill="#dc2626"/>
+    <polygon points="0,15 4,2 0,5 -4,2" fill="#64748b"/>
+    <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+    <text x="0" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">S</text>
+  </g>
+</svg>
+        </div>
+        <div class="side-narrow" style="gap:2.5mm;">
+          <div class="photo-card">
+  <div class="ph-wrap" style="height:33mm;">
+    <img src="assets/u4_solar_guam.jpg" alt="Clean Solar Energy"/>
+    <span class="ph-badge">Clean Solar Energy</span>
+  </div>
+  <div class="ph-cap">Guam's bright sunshine can power clean, eco-friendly homes and schools!</div>
+</div>
+          <div class="photo-card">
+  <div class="ph-wrap" style="height:33mm;">
+    <img src="assets/ypao_beach.jpg" alt="Clean Coast & Coral Bay"/>
+    <span class="ph-badge">Clean Coast & Coral Bay</span>
+  </div>
+  <div class="ph-cap">Keeping beaches clean protects sea turtles and fish for future kids!</div>
+</div>
+          <div class="box-soft" style="flex:1;">
+            <div class="box-title">Future Ideas</div>
+            <p class="xs-p">• Clean solar energy<br/>• Better public buses<br/>• Typhoon-safe towns<br/>• Friendship bridging cultures</p>
+          </div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> solar energy, coral reef, public transportation, treasure, future</div>
+    
+    </div>
+    <div class="page-num left-num">93</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 4: How Guam Changed</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u4-fut-bar">Activity: My Future Guam Promise Card</div>
+      <div class="promise-card">
+        <div class="pc-hdr">MY FUTURE GUAM CARD (10–20 Years Ahead) — Name: ______________</div>
+        <div class="pc-body">
+          <div><b>1. ★ One Treasure I Want to Keep Forever:</b></div>
+          <div class="pc-line"></div>
+          <div class="mt-4"><b>2. + One New Idea to Make Guam Even Better:</b></div>
+          <div class="pc-line"></div>
+          <div class="mt-4"><b>3. What I Can Do Starting Today (Inafa'maolek):</b></div>
+          <div class="pc-line"></div>
+          <div class="mt-4"><b>4. My Message to Future 3rd Graders at JIAG:</b></div>
+          <div class="pc-line"></div>
+        </div>
+      </div>
+      <div class="mt-4"><div class="mascot-box m-bridge">
+  <img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/>
+  <div class="m-body"><b>Ko'ko' & Kame's Grade 3 Finale!:</b> Congratulations on finishing Units 1–4 of Our Island Guam! Keep exploring with curiosity, kindness, and Inafa'maolek. Si Yu'os Ma'åse'!</div>
+</div></div>
+      <div class="mt-auto" style="font-size:7.6pt; color:#475569; line-height:1.3; border-top:1px dotted #cbd5e1; padding-top:2mm;">
+        <b>Sources &amp; Credits:</b> Visit Guam (Ancient Latte Stones, CHamoru Culture &amp; History, Liberation Day); Guampedia (Canoe Building, Inafa'maolek, Hagåtña, Blacksmithing); Japanese International Academy of Guam (jiaguam.org Official History); War in the Pacific National Historical Park (NPS). Real photographs from Wikimedia Commons (Public Domain / CC BY / CC BY-SA) &amp; U.S. DoD. Blank Guam map: Tsunagu Blank Map (freemap.jp GU001).
+      </div>
+    
+    </div>
+    <div class="page-num right-num">94</div>
+  </div>
+</section>
+
+</body>
+</html>

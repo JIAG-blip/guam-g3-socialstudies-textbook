@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 3 Opener (p.49–50)</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans JP', 'Noto Sans', 'Hiragino Sans', Arial, sans-serif;
+  color: #0f172a;
+  background: #cbd5e1;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.spread {
+  width: 297mm;
+  height: 210mm;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(118deg, #172554 0%, #1d4ed8 46%, #991b1b 78%, #dc2626 100%);
+}
+
+.spread::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 14mm;
+  transform: translateX(-50%);
+  background: linear-gradient(to right,
+    rgba(15,23,42,0) 0%,
+    rgba(15,23,42,0.18) 48%,
+    rgba(15,23,42,0.28) 50%,
+    rgba(15,23,42,0.14) 54%,
+    rgba(15,23,42,0) 100%);
+  pointer-events: none;
+  z-index: 20;
+}
+
+.bg-glow-1 {
+  position: absolute;
+  width: 155mm;
+  height: 155mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%);
+  top: -42mm;
+  left: -25mm;
+  pointer-events: none;
+}
+.bg-glow-2 {
+  position: absolute;
+  width: 140mm;
+  height: 140mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254,202,202,0.20) 0%, rgba(254,202,202,0) 70%);
+  bottom: -45mm;
+  right: -20mm;
+  pointer-events: none;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4.5mm 9mm 0 9mm;
+  z-index: 10;
+}
+.series-pill {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.42);
+  color: #ffffff;
+  font-size: 10.5pt;
+  font-weight: 700;
+  padding: 2.5px 12px;
+  border-radius: 14px;
+  letter-spacing: 0.3px;
+}
+.opener-tag {
+  background: rgba(255,255,255,0.22);
+  border: 1px solid rgba(255,255,255,0.45);
+  color: #ffffff;
+  font-size: 10.5pt;
+  font-weight: 800;
+  padding: 2.5px 12px;
+  border-radius: 14px;
+}
+
+.hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3.5mm 9mm 3mm 9mm;
+  gap: 6mm;
+  z-index: 10;
+}
+.unit-title-block {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  width: 134mm;
+}
+.unit-badge-lg {
+  width: 25mm;
+  height: 25mm;
+  border-radius: 7mm;
+  background: linear-gradient(145deg, #ef4444, #b91c1c);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 14px rgba(15,23,42,0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.ub-lbl { font-size: 9.5pt; font-weight: 800; letter-spacing: 1px; opacity: 0.92; }
+.ub-num { font-size: 26pt; font-weight: 900; margin-top: 1px; }
+
+.unit-titles h1 {
+  font-size: 26.5pt;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.08;
+  text-shadow: 0 2px 10px rgba(15,23,42,0.35);
+}
+.unit-sub-jp {
+  font-size: 13.5pt;
+  font-weight: 800;
+  color: #fde68a;
+  margin-top: 3px;
+  text-shadow: 0 1px 6px rgba(15,23,42,0.35);
+}
+
+.big-q-box {
+  width: 134mm;
+  background: rgba(255,255,255,0.96);
+  border-radius: 12px;
+  padding: 3.5mm 5mm;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.28);
+  border-left: 5px solid #dc2626;
+}
+.bq-pill {
+  display: inline-block;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 9.8pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 10px;
+  letter-spacing: 0.4px;
+  margin-bottom: 3px;
+}
+.bq-en {
+  font-size: 13.2pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.22;
+}
+.bq-jp {
+  font-size: 10.4pt;
+  color: #475569;
+  margin-top: 2px;
+  line-height: 1.28;
+}
+
+.collage-zone {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4.5mm;
+  padding: 1.5mm 9mm 3mm 9mm;
+  z-index: 10;
+  flex: 1;
+  align-items: center;
+}
+.conn-line {
+  position: absolute;
+  left: 18mm;
+  right: 18mm;
+  top: 47%;
+  height: 3px;
+  background: linear-gradient(to right, rgba(255,255,255,0.32), rgba(253,224,71,0.88), rgba(255,255,255,0.32));
+  z-index: 1;
+}
+.p-card {
+  position: relative;
+  z-index: 5;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5mm 2.5mm 3.5mm 2.5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.32);
+  display: flex;
+  flex-direction: column;
+  height: 85mm;
+}
+.p-card.c1 { transform: rotate(-1.0deg); }
+.p-card.c2 { transform: rotate(0.8deg); }
+.p-card.c3 { transform: rotate(-0.8deg); }
+.p-card.c4 { transform: rotate(1.0deg); }
+
+.p-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 46mm;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+.p-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.p-tag {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  color: #ffffff;
+  font-size: 10pt;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(15,23,42,0.3);
+}
+.t-red { background: #dc2626; }
+.t-navy { background: #1d4ed8; }
+.t-teal { background: #0f766e; }
+.t-amber { background: #d97706; }
+
+.p-meta { padding: 2.5mm 1.5mm 0 1.5mm; }
+.p-title {
+  font-size: 12.8pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+}
+.p-jp {
+  font-size: 10.2pt;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 2px;
+}
+.p-desc {
+  font-size: 10.5pt;
+  color: #334155;
+  margin-top: 3px;
+  line-height: 1.28;
+}
+
+.bottom-row {
+  display: flex;
+  gap: 8mm;
+  padding: 0 9mm 9.5mm 9mm;
+  z-index: 10;
+  align-items: stretch;
+}
+.dialogue-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3mm 4mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  justify-content: center;
+}
+.d-row { display: flex; align-items: center; gap: 8px; }
+.d-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(15,23,42,0.25);
+  flex-shrink: 0;
+  background: #e0f2fe;
+}
+.d-bub {
+  flex: 1;
+  border-radius: 9px;
+  padding: 4px 9px;
+  font-size: 11pt;
+  line-height: 1.28;
+  border: 1.3px solid #cbd5e1;
+}
+.b-bird { background: #fef2f2; border-color: #f87171; }
+.b-turtle { background: #eff6ff; border-color: #60a5fa; }
+.b-kid { background: #fefce8; border-color: #facc15; }
+.spk { font-weight: 800; color: #0f172a; }
+
+.journey-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.jp-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+}
+.jp-hdr-en { font-size: 12.2pt; font-weight: 900; color: #1e3a8a; }
+.jp-hdr-sub { font-size: 10.2pt; font-weight: 700; color: #64748b; }
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+}
+.st-box {
+  background: #f8fafc;
+  border: 1.3px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 3px 4px;
+  text-align: center;
+}
+.st-n { font-size: 9.8pt; font-weight: 900; color: #dc2626; }
+.st-en { font-size: 10.5pt; font-weight: 800; color: #0f172a; line-height: 1.15; margin-top: 1px; }
+.st-jp { font-size: 9.8pt; color: #475569; margin-top: 1px; }
+
+.talk-strip {
+  margin-top: 2.5mm;
+  background: #1e3a8a;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 4.5px 9px;
+  font-size: 10.8pt;
+  line-height: 1.28;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.talk-pill {
+  background: #fde047;
+  color: #0f172a;
+  font-size: 9.5pt;
+  font-weight: 900;
+  padding: 1.5px 7px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.page-num {
+  position: absolute;
+  bottom: 2.8mm;
+  font-size: 11pt;
+  font-weight: 900;
+  color: #0f172a;
+  background: rgba(255,255,255,0.92);
+  border-radius: 12px;
+  padding: 1px 10px;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.22);
+  z-index: 30;
+}
+.p-left { left: 10mm; }
+.p-right { right: 10mm; }
+
+.foot-center {
+  position: absolute;
+  bottom: 3mm;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.9);
+  font-size: 9.8pt;
+  font-weight: 700;
+  z-index: 30;
+  letter-spacing: 0.3px;
+}
+
+@media screen {
+  body { padding: 20px 0; }
+  .spread { margin: 0 auto; box-shadow: 0 12px 32px rgba(15,23,42,0.32); border-radius: 4px; }
+}
+@media print {
+  body { background: #fff !important; padding: 0 !important; }
+  .spread { margin: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+}
+</style>
+</head>
+<body>
+<section class="spread">
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <div class="top-bar">
+    <span class="series-pill">Grade 3 Social Studies — Guam Edition &nbsp;|&nbsp; Our Island Guam</span>
+    <span class="opener-tag">Unit 3 Opener (p.49–50)</span>
+  </div>
+
+  <div class="hero-row">
+    <div class="unit-title-block">
+      <div class="unit-badge-lg">
+        <span class="ub-lbl">UNIT</span>
+        <span class="ub-num">3</span>
+      </div>
+      <div class="unit-titles">
+        <h1>Protecting Our Life</h1>
+        <div class="unit-sub-jp">Safety from Fires, Accidents &amp; Typhoons</div>
+      </div>
+    </div>
+
+    <div class="big-q-box">
+      <span class="bq-pill">BIG QUESTION</span>
+      <div class="bq-en">Who works to keep our life safe in Guam, and how do they work together?</div>
+      <div class="bq-jp">Learn how firefighters, police, and communities protect our island!</div>
+    </div>
+  </div>
+
+  <div class="collage-zone">
+    <div class="conn-line"></div>
+
+    <div class="p-card c1">
+      <div class="p-img-wrap">
+        <img src="assets/u3_firefighter_hose.jpg" alt="Firefighters training in Guam"/>
+        <span class="p-tag t-red">1. Fire Safety</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Firefighters (GFD)</div>
+        <div class="p-jp">Guam Fire Department</div>
+        <div class="p-desc">Fast response, fire hoses, and daily training to stop fires!</div>
+      </div>
+    </div>
+
+    <div class="p-card c2">
+      <div class="p-img-wrap">
+        <img src="assets/u3_tumon_police.jpg" alt="Tumon Police Station Guam"/>
+        <span class="p-tag t-navy">2. Police</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Police Officers (GPD)</div>
+        <div class="p-jp">Guam Police Department</div>
+        <div class="p-desc">Patrolling villages and keeping people safe from crime!</div>
+      </div>
+    </div>
+
+    <div class="p-card c3">
+      <div class="p-img-wrap">
+        <img src="assets/u3_gfd_rescue_guam.jpg" alt="Guam Fire Department Rescue Team"/>
+        <span class="p-tag t-teal">3. Rescue &amp; 911</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Rescue &amp; Drills</div>
+        <div class="p-jp">Emergency Response</div>
+        <div class="p-desc">Teams work together by land, sea, and sky in emergencies!</div>
+      </div>
+    </div>
+
+    <div class="p-card c4">
+      <div class="p-img-wrap">
+        <img src="assets/marine_corps_drive.jpg" alt="Marine Corps Drive Guam Traffic"/>
+        <span class="p-tag t-amber">4. Road Safety</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Safe Roads &amp; Rules</div>
+        <div class="p-jp">Traffic &amp; Habits</div>
+        <div class="p-desc">Traffic lights, crosswalks, and safe habits on Guam's roads!</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <div class="dialogue-panel">
+      <div class="d-row">
+        <img src="assets/bird.png" class="d-av" alt="Ko'ko'"/>
+        <div class="d-bub b-bird"><span class="spk">Ko'ko' (Bird):</span> I saw a red fire truck and a police car on Route 1! Who do we call in an emergency in Guam?</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/turtle.png" class="d-av" alt="Kame"/>
+        <div class="d-bub b-turtle"><span class="spk">Kame (Turtle):</span> We call <b>911</b>! Firefighters, police, and rescue teams all work together to protect us.</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/leo_wow.png" class="d-av" alt="Leo"/>
+        <div class="d-bub b-kid"><span class="spk">Leo:</span> We also practice fire drills and typhoon drills at school! What can WE do to stay safe?</div>
+      </div>
+    </div>
+
+    <div class="journey-panel">
+      <div>
+        <div class="jp-hdr">
+          <span class="jp-hdr-en">Unit 3 Learning Journey</span>
+          <span class="jp-hdr-sub">4 Steps in Unit 3</span>
+        </div>
+        <div class="steps-grid">
+          <div class="st-box">
+            <div class="st-n">Step 1</div>
+            <div class="st-en">Fire Safety</div>
+            <div class="st-jp">Firefighters</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 2</div>
+            <div class="st-en">Police &amp; Roads</div>
+            <div class="st-jp">Police &amp; Safety</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 3</div>
+            <div class="st-en">Community</div>
+            <div class="st-jp">Typhoon &amp; Drills</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 4</div>
+            <div class="st-en">Our Action</div>
+            <div class="st-jp">Stay Safe</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="talk-strip">
+        <span class="talk-pill">TALK TIME</span>
+        <span>Look at the 4 photos and say: <b>"I see _____ keeping Guam safe by _____."</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num p-left">49</div>
+  <div class="foot-center">Japanese School of Guam &nbsp;•&nbsp; Grade 3 Social Studies (Unit 3 Opener)</div>
+  <div class="page-num p-right">50</div>
+</section>
+</body>
+</html>

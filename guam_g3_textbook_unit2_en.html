@@ -1,0 +1,1836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 2: Workers & Our Life (p.31–48)</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans', 'DejaVu Sans', Arial, sans-serif;
+  color: #1e293b;
+  background: #e2e8f0;
+  font-size: 10pt;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10pt;
+}
+.toolbar button {
+  background: #ea580c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+@media print {
+  body { background: #ffffff; }
+  .toolbar { display: none !important; }
+}
+.spread {
+  width: 297mm;
+  height: 210mm;
+  display: flex;
+  background: #ffffff;
+  margin: 0 auto 10mm auto;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+@media print {
+  .spread { margin: 0; }
+}
+.spread:last-child { page-break-after: auto; break-after: auto; }
+.page {
+  width: 148.5mm;
+  height: 210mm;
+  padding: 6mm 8.5mm 11mm 8.5mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.page-left {
+  border-right: 1px solid #cbd5e1;
+  background: linear-gradient(to left, #f1f5f9 0%, #ffffff 3.5%);
+}
+.page-right {
+  background: linear-gradient(to right, #f1f5f9 0%, #ffffff 3.5%);
+}
+.running-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5mm;
+  font-size: 8.5pt;
+}
+.unit-pill {
+  background: #ea580c;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.unit-pill-soft {
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fed7aa;
+  padding: 1.5px 8px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.jp-ref, .sub-tag { color: #475569; font-size: 8.2pt; }
+
+.lesson-hdr {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 2.8mm;
+  border-bottom: 2.4px solid #ea580c;
+  padding-bottom: 1.6mm;
+}
+.lesson-num {
+  background: #ea580c;
+  color: #fff;
+  font-weight: 800;
+  font-size: 11.5pt;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.lesson-hdr h1 {
+  font-size: 13pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.18;
+}
+.page-body { flex: 1; display: flex; flex-direction: column; }
+.page-num {
+  position: absolute;
+  bottom: 3.5mm;
+  font-size: 9.2pt;
+  font-weight: 800;
+  color: #334155;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1.5px 9px;
+}
+.left-num { left: 8.5mm; }
+.right-num { right: 8.5mm; }
+
+.goal-box {
+  background: #fff7ed;
+  border-left: 4px solid #ea580c;
+  padding: 5px 9px;
+  border-radius: 0 6px 6px 0;
+  font-size: 9.5pt;
+  line-height: 1.32;
+  margin-bottom: 2.6mm;
+}
+.sm-p { font-size: 9.2pt; line-height: 1.34; color: #1e293b; }
+
+.section-bar {
+  background: #ffedd5;
+  color: #9a3412;
+  font-weight: 800;
+  font-size: 10pt;
+  padding: 3.5px 9px;
+  border-radius: 5px;
+  margin-bottom: 2.6mm;
+}
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.6mm; }
+.mt-6 { margin-top: 2.6mm; }
+.mt-auto { margin-top: auto; padding-top: 2.2mm; }
+.flex-row { display: flex; gap: 3mm; align-items: flex-start; }
+
+.photo-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.ph-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+.ph-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph-badge {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #fff;
+  font-size: 8.2pt;
+  font-weight: 700;
+  padding: 1.5px 6px;
+  border-radius: 4px;
+}
+.ph-cap {
+  padding: 4px 6px;
+  font-size: 8.8pt;
+  line-height: 1.28;
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+.stack-sm { display: block; }
+.stack-sm > * + * { margin-top: 2.2mm; }
+.bubble-row { display: flex; align-items: center; gap: 6px; }
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.22);
+  background: #e0f2fe;
+}
+.av-kid { width: 32px; height: 32px; }
+.av-mascot { width: 36px; height: 36px; border-color: #ea580c; }
+.av-mascot-lg { width: 40px; height: 40px; border-color: #ea580c; }
+
+.bubble {
+  flex: 1;
+  padding: 5px 8px;
+  border-radius: 9px;
+  font-size: 9.2pt;
+  line-height: 1.3;
+  border: 1.3px solid #cbd5e1;
+}
+.b-blue { background: #eff6ff; border-color: #93c5fd; }
+.b-green { background: #f0fdf4; border-color: #86efac; }
+.b-amber { background: #fffbeb; border-color: #fcd34d; }
+.b-coral { background: #fff1f2; border-color: #fda4af; }
+.b-teal { background: #ecfeff; border-color: #22d3ee; }
+.b-mascot { border-width: 1.6px; }
+.spk { font-weight: 800; color: #0f172a; }
+
+.mascot-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-size: 9.2pt;
+  line-height: 1.32;
+}
+.m-activity { background: #fefce8; border: 1.6px dashed #d97706; }
+.m-bridge { background: #eff6ff; border: 1.6px solid #2563eb; color: #1e3a8a; }
+.m-body { flex: 1; }
+
+.box-soft {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5.5px 8px;
+}
+.box-title { font-size: 9.5pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+
+.strat-card {
+  background: #fff7ed;
+  border: 1.3px solid #fdba74;
+  border-radius: 7px;
+  padding: 6px 7px;
+  text-align: center;
+}
+.strat-num {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ea580c;
+  color: #fff;
+  font-weight: 800;
+  font-size: 9.5pt;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4px;
+}
+.interview-card {
+  background: #f8fafc;
+  border: 1.2px solid #94a3b8;
+  border-left: 4px solid #0d9488;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+.interview-card > b { font-size: 9.5pt; color: #0f766e; display: block; margin-bottom: 2px; }
+
+.kpi-card {
+  background: #fff7ed;
+  border: 1.4px solid #fb923c;
+  border-radius: 7px;
+  padding: 6px 8px;
+  text-align: center;
+}
+.kpi-num { font-size: 16pt; font-weight: 800; color: #c2410c; line-height: 1.1; }
+.kpi-lbl { font-size: 8.8pt; color: #334155; margin-top: 2px; line-height: 1.22; }
+
+.kpi-mini {
+  background: #f0fdfa;
+  border: 1.2px solid #5eead4;
+  border-radius: 6px;
+  padding: 5px 4px;
+  text-align: center;
+}
+.kpi-mini b { display: block; font-size: 11pt; color: #0f766e; }
+.kpi-mini span { font-size: 8.5pt; color: #334155; }
+
+.pro-box {
+  background: #f0fdf4;
+  border: 1.3px solid #86efac;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-size: 9.2pt;
+}
+.pro-box b { color: #166534; display: block; margin-bottom: 3px; }
+.con-box {
+  background: #fef2f2;
+  border: 1.3px solid #fca5a5;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-size: 9.2pt;
+}
+.con-box b { color: #991b1b; display: block; margin-bottom: 3px; }
+.check-list { padding-left: 16px; font-size: 9.1pt; line-height: 1.36; }
+.check-list li { margin-bottom: 2px; }
+
+.svg-frame {
+  border: 1.2px solid #94a3b8;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+/* LARGE LOCKED-COORDINATE GUAM MAP */
+.svg-map-frame {
+  width: 100%;
+  background: #e0f2fe;
+  border: 1.4px solid #7dd3fc;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-lg { width: 82mm; flex-shrink: 0; }
+.map-md { width: 74mm; flex-shrink: 0; }
+.side-narrow { flex: 1; display: block; min-width: 0; }
+
+.tb-table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.3; }
+.tb-table th, .tb-table td {
+  border: 1px solid #cbd5e1;
+  padding: 4.5px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+.tb-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+.compact-tb { font-size: 8.8pt; }
+.compact-tb th, .compact-tb td { padding: 3.8px 5px; }
+
+.card-template {
+  border: 2px solid #ea580c;
+  border-radius: 9px;
+  background: #fffbeb;
+  padding: 8px 10px;
+}
+.ct-hdr {
+  background: #ea580c;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 10pt;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin-bottom: 7px;
+}
+.ct-row {
+  font-size: 9.5pt;
+  line-height: 2.05;
+  color: #0f172a;
+}
+.credits-box {
+  font-size: 8.5pt;
+  line-height: 1.3;
+  color: #475569;
+  border-top: 1px dotted #cbd5e1;
+  padding-top: 2mm;
+}
+.kw-bar {
+  margin-top: auto;
+  padding-top: 2mm;
+  font-size: 8.8pt;
+  color: #334155;
+  border-top: 1px dotted #cbd5e1;
+}
+
+.xs-p { font-size: 7.7pt; line-height: 1.24; color: #1e293b; }
+.tbl-thumb {
+  width: 100%;
+  height: 20mm;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  display: block;
+  margin-bottom: 3px;
+}
+.tbl-thumb-sm {
+  width: 100%;
+  height: 16.5mm;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  display: block;
+  margin-bottom: 2.5px;
+}
+.mini-ph {
+  width: 100%;
+  height: 18.5mm;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  display: block;
+  margin-bottom: 3px;
+}
+.strat-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 2px;
+  font-size: 8.8pt;
+}
+.strat-card { padding: 4.5px 5px; }
+.strat-num { width: 17px; height: 17px; font-size: 8.2pt; margin-right: 0; }
+.store-map-box {
+  border: 1.4px solid #f59e0b;
+  border-radius: 7px;
+  background: #fffbeb;
+  padding: 4.5px;
+}
+.backyard-zone {
+  background: #e0f2fe;
+  border: 1.2px solid #0284c7;
+  border-radius: 6px;
+  padding: 4px 5px;
+}
+.sales-zone {
+  background: #fef3c7;
+  border: 1.2px solid #d97706;
+  border-radius: 6px;
+  padding: 4px 5px;
+  margin-top: 4px;
+}
+.zone-hdr {
+  font-size: 8.1pt;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 3px;
+}
+.zone-hdr-blue { color: #0369a1; }
+.zone-hdr-amber { color: #b45309; }
+.by-card {
+  background: #ffffff;
+  border: 1px solid #38bdf8;
+  border-radius: 5px;
+  padding: 3.5px 4px;
+  text-align: center;
+}
+.by-card > b {
+  display: block;
+  font-size: 8pt;
+  color: #0f172a;
+  margin-bottom: 1.5px;
+}
+.sales-pills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  margin-bottom: 3.5px;
+}
+.sp-pill {
+  text-align: center;
+  font-size: 7.4pt;
+  font-weight: 700;
+  padding: 3px 2px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+.sp-green { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+.sp-red { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+.sp-orange { background: #ffedd5; border-color: #ea580c; color: #7c2d12; }
+.sp-purple { background: #ede9fe; border-color: #7c3aed; color: #4c1d95; }
+.cashier-bar {
+  background: #ffffff;
+  border: 1px solid #d97706;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 7.6pt;
+  font-weight: 800;
+  color: #0f172a;
+  padding: 2.5px 4px;
+}
+.flow-panel {
+  background: #f0f9ff;
+  border: 1.3px solid #0284c7;
+  border-radius: 7px;
+  padding: 5px;
+}
+.flow-title {
+  font-size: 8.8pt;
+  font-weight: 800;
+  color: #0369a1;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.flow-row {
+  display: flex;
+  align-items: stretch;
+  gap: 2.5px;
+}
+.flow-step {
+  flex: 1;
+  background: #ffffff;
+  border: 1.2px solid #0284c7;
+  border-radius: 5px;
+  padding: 3.5px;
+  text-align: center;
+}
+.flow-step-hi { background: #fff7ed; border-color: #ea580c; }
+.flow-step-ok { background: #dcfce7; border-color: #16a34a; }
+.flow-ph {
+  width: 100%;
+  height: 17.5mm;
+  object-fit: cover;
+  border-radius: 3.5px;
+  border: 1px solid #cbd5e1;
+  display: block;
+  margin-bottom: 2.5px;
+}
+.flow-step > b {
+  display: block;
+  font-size: 7.7pt;
+  color: #0f172a;
+  margin-bottom: 1px;
+}
+.chart-box {
+  border: 1.2px solid #94a3b8;
+  border-radius: 6px;
+  background: #ffffff;
+  padding: 7px 9px;
+}
+.chart-title { font-size: 9.8pt; font-weight: 800; color: #0f172a; }
+.chart-sub { font-size: 8.2pt; color: #475569; margin-bottom: 6px; }
+.bar-list { display: flex; flex-direction: column; gap: 5.5px; }
+.bar-row { display: flex; align-items: center; gap: 6px; }
+.bar-lbl {
+  width: 34%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 8.8pt;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+}
+.bar-track {
+  flex: 1;
+  height: 16px;
+  background: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.bar-fill { height: 100%; border-radius: 4px; }
+.bar-val {
+  width: 13%;
+  text-align: right;
+  font-size: 8.8pt;
+  font-weight: 800;
+}
+.flag-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+/* === Scoped Opener Spread CSS === */
+.spread.u2-opener-scope {
+  width: 297mm;
+  height: 210mm;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, #0c4a6e 0%, #0f766e 46%, #c2410c 100%);
+  display: flex;
+  flex-direction: column;
+}
+.u2-opener-scope /* Subtle tropical sun-glow & wave accents spanning both pages */
+.bg-glow-1 {
+  position: absolute;
+  width: 170mm;
+  height: 170mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(251,191,36,0.28) 0%, rgba(251,191,36,0) 70%);
+  top: -55mm;
+  right: -25mm;
+  pointer-events: none;
+}
+.u2-opener-scope .bg-glow-2 {
+  position: absolute;
+  width: 150mm;
+  height: 150mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(56,189,248,0.24) 0%, rgba(56,189,248,0) 70%);
+  bottom: -45mm;
+  left: -30mm;
+  pointer-events: none;
+}
+.u2-opener-scope /* Authentic textbook center-fold gutter shadow */
+.gutter-shadow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 12mm;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to right,
+    rgba(15,23,42,0) 0%,
+    rgba(15,23,42,0.14) 47%,
+    rgba(15,23,42,0.28) 50%,
+    rgba(15,23,42,0.14) 53%,
+    rgba(15,23,42,0) 100%
+  );
+  z-index: 30;
+  pointer-events: none;
+}
+.u2-opener-scope /* Top Bar spanning both pages */
+.top-strip {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5.5mm 10mm 0 10mm;
+  color: rgba(255,255,255,0.92);
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+.u2-opener-scope .top-pill {
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  padding: 2.5px 11px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+.u2-opener-scope /* Hero Header Band (Spanning Left to Right) */
+.hero-band {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4mm 10mm 3mm 10mm;
+  gap: 8mm;
+}
+.u2-opener-scope .title-cluster {
+  display: flex;
+  align-items: center;
+  gap: 5.5mm;
+}
+.u2-opener-scope .unit-emblem {
+  background: linear-gradient(145deg, #f97316, #c2410c);
+  border: 2.5px solid #ffedd5;
+  border-radius: 14px;
+  width: 26mm;
+  height: 24mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.35);
+  flex-shrink: 0;
+}
+.u2-opener-scope .ue-lbl { font-size: 9.5pt; font-weight: 800; letter-spacing: 1.5px; opacity: 0.95; }
+.u2-opener-scope .ue-num { font-size: 32pt; font-weight: 900; line-height: 0.95; }
+.u2-opener-scope .title-text h1 {
+  font-size: 31pt;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.05;
+  text-shadow: 0 3px 10px rgba(15,23,42,0.38);
+  letter-spacing: -0.3px;
+}
+.u2-opener-scope .title-jp {
+  font-size: 13pt;
+  font-weight: 800;
+  color: #fef08a;
+  margin-top: 2px;
+  text-shadow: 0 2px 6px rgba(15,23,42,0.35);
+}
+.u2-opener-scope /* Big Question Ribbon on Right Hero */
+.big-q-card {
+  width: 122mm;
+  background: rgba(255,255,255,0.96);
+  border-left: 5px solid #f59e0b;
+  border-radius: 10px;
+  padding: 3.5mm 5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.28);
+}
+.u2-opener-scope .bq-tag {
+  display: inline-block;
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 800;
+  padding: 1.5px 8px;
+  border-radius: 10px;
+  margin-bottom: 2px;
+  letter-spacing: 0.5px;
+}
+.u2-opener-scope .bq-en {
+  font-size: 12.2pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.25;
+}
+.u2-opener-scope .bq-jp {
+  font-size: 9pt;
+  color: #475569;
+  font-weight: 600;
+  margin-top: 2px;
+}
+.u2-opener-scope /* CENTERPIECE: 4-Window Panoramic Real-Photo Gallery Spanning Both Pages */
+.gallery-wrap {
+  position: relative;
+  z-index: 15;
+  padding: 1.5mm 10mm 2.5mm 10mm;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.u2-opener-scope /* Golden connecting arc behind the 4 photo cards */
+.connect-ribbon {
+  position: absolute;
+  left: 14mm;
+  right: 14mm;
+  top: 46%;
+  height: 4px;
+  background: linear-gradient(90deg, #fde047 0%, #fb923c 50%, #38bdf8 100%);
+  box-shadow: 0 0 12px rgba(253,224,71,0.75);
+  z-index: 1;
+}
+.u2-opener-scope .photo-grid {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5.5mm;
+  align-items: stretch;
+}
+.u2-opener-scope .p-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5mm;
+  box-shadow: 0 10px 24px rgba(15,23,42,0.34);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.u2-opener-scope .p-card.tilt-l { transform: rotate(-1.1deg); }
+.u2-opener-scope .p-card.tilt-r { transform: rotate(1.1deg); }
+.u2-opener-scope .p-img-box {
+  width: 100%;
+  height: 55mm;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background: #e2e8f0;
+}
+.u2-opener-scope .p-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.u2-opener-scope .p-num {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 10pt;
+  font-weight: 900;
+  padding: 2px 9px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.35);
+}
+.u2-opener-scope .p-num.c2 { background: #0284c7; }
+.u2-opener-scope .p-num.c3 { background: #0f766e; }
+.u2-opener-scope .p-num.c4 { background: #15803d; }
+.u2-opener-scope .p-meta {
+  padding: 2.8mm 1.5mm 1mm 1.5mm;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5px;
+}
+.u2-opener-scope .p-title {
+  font-size: 11.2pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.18;
+}
+.u2-opener-scope .p-sub {
+  font-size: 9pt;
+  color: #475569;
+  font-weight: 700;
+}
+.u2-opener-scope .p-desc {
+  font-size: 9.2pt;
+  color: #334155;
+  line-height: 1.28;
+  margin-top: 2px;
+}
+.u2-opener-scope /* BOTTOM BAND: Left = Mascots & Kid Dialogue | Right = Learning Roadmap & Talk Prompt */
+.bottom-band {
+  position: relative;
+  z-index: 15;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11mm;
+  padding: 1mm 10mm 11mm 10mm;
+}
+.u2-opener-scope .dialogue-panel {
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 2.6mm;
+}
+.u2-opener-scope .d-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.u2-opener-scope .d-av {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.25);
+  flex-shrink: 0;
+  background: #e0f2fe;
+}
+.u2-opener-scope .d-bub {
+  flex: 1;
+  border-radius: 10px;
+  padding: 4.5px 9px;
+  font-size: 9.8pt;
+  line-height: 1.3;
+  border: 1.4px solid #cbd5e1;
+}
+.u2-opener-scope .db-bird { background: #fffbeb; border-color: #f59e0b; }
+.u2-opener-scope .db-turtle { background: #f0f9ff; border-color: #0284c7; }
+.u2-opener-scope .db-kid { background: #f0fdf4; border-color: #22c55e; }
+.u2-opener-scope .spk { font-weight: 900; color: #0f172a; }
+.u2-opener-scope .roadmap-panel {
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.28);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.u2-opener-scope .rm-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.8px solid #fed7aa;
+  padding-bottom: 2mm;
+  margin-bottom: 2.2mm;
+}
+.u2-opener-scope .rm-title {
+  font-size: 10.8pt;
+  font-weight: 900;
+  color: #9a3412;
+}
+.u2-opener-scope .rm-jp {
+  font-size: 9pt;
+  color: #64748b;
+  font-weight: 700;
+}
+.u2-opener-scope .rm-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+}
+.u2-opener-scope .rm-box {
+  background: #fff7ed;
+  border: 1.2px solid #fdba74;
+  border-radius: 8px;
+  padding: 2.5mm 2mm;
+  text-align: center;
+}
+.u2-opener-scope .rm-n {
+  font-size: 8.5pt;
+  font-weight: 900;
+  color: #c2410c;
+}
+.u2-opener-scope .rm-en {
+  font-size: 9.3pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-top: 1px;
+}
+.u2-opener-scope .rm-sub {
+  font-size: 8.5pt;
+  color: #475569;
+  margin-top: 1px;
+}
+.u2-opener-scope .talk-strip {
+  margin-top: 2.5mm;
+  background: linear-gradient(90deg, #0f766e, #0284c7);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 2.5mm 4mm;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 9.6pt;
+  line-height: 1.3;
+}
+.u2-opener-scope .talk-badge {
+  background: #fde047;
+  color: #0f172a;
+  font-size: 8.5pt;
+  font-weight: 900;
+  padding: 2px 8px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.u2-opener-scope /* Page Numbers (p.29 left, .u2-opener-scope p.30 right) */
+.page-num {
+  position: absolute;
+  bottom: 3.2mm;
+  z-index: 35;
+  background: rgba(255,255,255,0.92);
+  color: #0f172a;
+  font-size: 9.5pt;
+  font-weight: 900;
+  padding: 1.5px 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.25);
+}
+.u2-opener-scope .pn-left { left: 10mm; }
+.u2-opener-scope .pn-right { right: 10mm; }
+.u2-opener-scope .credit-foot {
+  position: absolute;
+  bottom: 3.8mm;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 25;
+  color: rgba(255,255,255,0.85);
+  font-size: 8.2pt;
+  font-weight: 600;
+  white-space: nowrap;
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <span><b>Grade 3 Social Studies — Guam Edition: Unit 2 (Workers &amp; Our Daily Life)</b> (8 Spreads / 16 Pages)</span>
+  <button onclick="window.print()">Print / Save PDF (A4 Landscape)</button>
+</div>
+
+<section id="spread-opener" class="spread u2-opener-scope">
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+  <div class="gutter-shadow"></div>
+
+  <!-- Running Top -->
+  <div class="top-strip">
+    <span class="top-pill">Grade 3 Social Studies — Guam Edition &nbsp;|&nbsp; Our Island Guam</span>
+    <span class="top-pill">Unit 2 Opener (p.31–32)</span>
+  </div>
+
+  <!-- Panoramic Hero Header -->
+  <div class="hero-band">
+    <div class="title-cluster">
+      <div class="unit-emblem">
+        <span class="ue-lbl">UNIT</span>
+        <span class="ue-num">2</span>
+      </div>
+      <div class="title-text">
+        <h1>Workers &amp; Our Life</h1>
+        <div class="title-jp">How Workers Connect Guam &amp; the World</div>
+      </div>
+    </div>
+
+    <div class="big-q-card">
+      <span class="bq-tag">BIG QUESTION</span>
+      <div class="bq-en">How do workers in Guam connect our daily life with the world?</div>
+      <div class="bq-jp">Discover how stores, ports, hotels, and farmers support our island!</div>
+    </div>
+  </div>
+
+  <!-- Panoramic 4-Window Real Photo Centerpiece -->
+  <div class="gallery-wrap">
+    <div class="connect-ribbon"></div>
+    <div class="photo-grid">
+      <div class="p-card tilt-l">
+        <div class="p-img-box">
+          <img src="assets/u2_supermarket_produce.jpg" alt="Guam Supermarket"/>
+          <span class="p-num">1. Shops</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-title">Supermarkets</div>
+          <div class="p-sub">Retail &amp; Store Ideas</div>
+          <div class="p-desc">Fresh food, smart shelves, and busy backyard workers!</div>
+        </div>
+      </div>
+
+      <div class="p-card tilt-r">
+        <div class="p-img-box">
+          <img src="assets/u2_container_ship.jpg" alt="Port of Guam Container Ship"/>
+          <span class="p-num c2">2. Sea &amp; Air</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-title">Port of Guam</div>
+          <div class="p-sub">Imports &amp; World Links</div>
+          <div class="p-desc">Ships and planes bring over 90% of Guam's goods!</div>
+        </div>
+      </div>
+
+      <div class="p-card tilt-l">
+        <div class="p-img-box">
+          <img src="assets/tumon_hotels.jpg" alt="Guam Resort Hotel"/>
+          <span class="p-num c3">3. Tourism</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-title">Hotels &amp; Hospitality</div>
+          <div class="p-sub">Håfa Adai Spirit</div>
+          <div class="p-desc">Welcoming 783,000 visitors with warm smiles!</div>
+        </div>
+      </div>
+
+      <div class="p-card tilt-r">
+        <div class="p-img-box">
+          <img src="assets/u2_tropical_fruits.jpg" alt="Guam Local Farmers Market"/>
+          <span class="p-num c4">4. Local</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-title">Farmers &amp; Markets</div>
+          <div class="p-sub">Local Island Produce</div>
+          <div class="p-desc">Fresh mangoes, papayas, and lively island markets!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Interactive Band -->
+  <div class="bottom-band">
+    <div class="dialogue-panel">
+      <div class="d-row">
+        <img src="assets/bird.png" class="d-av" alt="Ko'ko'"/>
+        <div class="d-bub db-bird"><span class="spk">Ko'ko' (Bird):</span> Look at these 4 photos! Where did your breakfast come from today?</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/turtle.png" class="d-av" alt="Kame"/>
+        <div class="d-bub db-turtle"><span class="spk">Kame (Turtle):</span> Ships, stores, hotels, and farms—so many workers support our island!</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/hana.png" class="d-av" alt="Hana"/>
+        <div class="d-bub db-kid"><span class="spk">Hana:</span> Let's find out how all of these jobs connect to each other!</div>
+      </div>
+    </div>
+
+    <div class="roadmap-panel">
+      <div>
+        <div class="rm-hdr">
+          <span class="rm-title">Unit 2 Learning Journey</span>
+          <span class="rm-jp">4 Steps in Unit 2</span>
+        </div>
+        <div class="rm-steps">
+          <div class="rm-box">
+            <div class="rm-n">Step 1</div>
+            <div class="rm-en">Supermarkets</div>
+            <div class="rm-sub">Store Ideas</div>
+          </div>
+          <div class="rm-box">
+            <div class="rm-n">Step 2</div>
+            <div class="rm-en">Port &amp; Imports</div>
+            <div class="rm-sub">Sea &amp; Air</div>
+          </div>
+          <div class="rm-box">
+            <div class="rm-n">Step 3</div>
+            <div class="rm-en">Tourism</div>
+            <div class="rm-sub">Hospitality</div>
+          </div>
+          <div class="rm-box">
+            <div class="rm-n">Step 4</div>
+            <div class="rm-en">Local &amp; Wrap-Up</div>
+            <div class="rm-sub">Job Cards</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="talk-strip">
+        <span class="talk-badge">TALK TIME</span>
+        <div><b>Point to a photo and say in English:</b> "I see a _______ worker! They help us by _______."</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num pn-left">31</div>
+  <div class="credit-foot">Japanese School of Guam &nbsp;•&nbsp; Grade 3 Social Studies (Unit 2 Opener)</div>
+  <div class="page-num pn-right">32</div>
+</section>
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 1 • Three Supermarkets (p.33–34)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">1</span>
+      <h1>Comparing 3 Supermarkets in Guam</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Compare three supermarkets in Guam and find how each store serves shoppers.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:45mm;"><img src="assets/u2_supermarket_produce.jpg" alt="Produce Section"/><span class="ph-badge">Produce Section</span></div><div class="ph-cap">Fresh fruits and vegetables are bright and easy to see.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:45mm;"><img src="assets/u2_supermarket_aisle.jpg" alt="Store Aisles"/><span class="ph-badge">Store Aisles</span></div><div class="ph-cap">Food and daily items are sorted neatly in each aisle.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/hana.png" class="avatar av-kid" alt="Hana"/><div class="bubble b-blue"><span class="spk">Hana:</span> My family shops at <b>Pay-Less</b> in Mangilao. It has American food and local vegetables!</div></div>
+        <div class="bubble-row"><img src="assets/leo_smile.png" class="avatar av-kid" alt="Leo"/><div class="bubble b-green"><span class="spk">Leo:</span> We go to <b>Happy Mart</b> for fresh fish and <b>Village of Donki</b> for Japanese snacks!</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Why do these three stores sell different kinds of food? Let's compare them!</div></div>
+      </div>
+      <div class="box-soft mt-auto">
+        <div class="box-title">Big Question for Unit 2</div>
+        <p class="sm-p">How do workers in Guam help our daily life and welcome visitors from around the world?</p>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">33</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">1. Retail &amp; Store Strategies: Three Supermarkets in Guam</div>
+      <table class="tb-table compact-tb">
+        <thead>
+          <tr>
+            <th style="width:31%;">Store &amp; Photo</th>
+            <th style="width:31%;">History &amp; Places</th>
+            <th style="width:38%;">Special Items &amp; Ideas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img class="tbl-thumb" src="assets/u2_payless_store.jpg" alt="Pay-Less Supermarkets"/>
+              <b>Pay-Less</b> Supermarkets
+            </td>
+            <td>Started in <b>1950</b>.<br/><b>8 stores</b> across Guam (Mangilao, Micronesia Mall, etc.).</td>
+            <td>American goods, local farm vegetables, bakery, and reusable eco-bag campaigns.</td>
+          </tr>
+          <tr>
+            <td>
+              <img class="tbl-thumb" src="assets/u2_happymart_store.jpg" alt="Happy Mart"/>
+              <b>Happy Mart</b>
+            </td>
+            <td>Barrigada &amp; a large Tamuning store (<b>~35,000 sq ft</b>).</td>
+            <td>Fresh fish flown from Asia (<b>air freight</b>), fresh bread, sushi bar, and Asian foods.</td>
+          </tr>
+          <tr>
+            <td>
+              <img class="tbl-thumb" src="assets/u2_donki_store.jpg" alt="Village of Donki"/>
+              <b>Village of Donki</b><br/><span style="font-size:7.6pt;color:#475569;">(DON DON DONKI)</span>
+            </td>
+            <td>Opened <b>April 25, 2024</b> on Route 10A (Tamuning). First in a U.S. territory.</td>
+            <td>About <b>25,000 items</b> from Japan, the U.S., and Asia. Food hall, shuttle bus, and <b>430 jobs</b>.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Each store matches its shoppers: local families, Asian communities, and visitors!</div></div>
+        <div class="bubble-row"><img src="assets/ken.png" class="avatar av-kid" alt="Ken"/><div class="bubble b-blue"><span class="spk">Ken:</span> Village of Donki alone created 430 new jobs for people on Guam!</div></div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/><div class="m-body"><b>Ko'ko's Talk Time:</b> Which supermarket does your family visit most? Tell your partner one thing you like about that store!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> supermarket, customer, product, employment, eco-bag</div>
+    
+    </div>
+    <div class="page-num right-num">34</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 2 • Store & Backyard (p.35–36)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">2</span>
+      <h1>Store Strategies & Inside the Backyard</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn the three key store strategies: <b>Selection</b>, <b>Display</b>, and the <b>Backyard</b>.</div>
+      <div class="section-bar">Three Strategies Every Store Uses</div>
+      <div class="grid-3">
+        <div class="strat-card">
+          <img class="mini-ph" src="assets/u2_supermarket_produce.jpg" alt="Selection"/>
+          <div class="strat-head"><span class="strat-num">1</span><b>Selection</b></div>
+          <p class="xs-p">Choose foods local families and visitors want.</p>
+        </div>
+        <div class="strat-card">
+          <img class="mini-ph" src="assets/u2_supermarket_aisle.jpg" alt="Display"/>
+          <div class="strat-head"><span class="strat-num">2</span><b>Display</b></div>
+          <p class="xs-p">Group items neatly with English, Japanese &amp; Korean signs.</p>
+        </div>
+        <div class="strat-card">
+          <img class="mini-ph" src="assets/u2_backyard_stockroom.jpg" alt="Backyard"/>
+          <div class="strat-head"><span class="strat-num">3</span><b>Backyard</b></div>
+          <p class="xs-p">Keep food cold, pack sizes, and order on time.</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        
+    <div class="store-map-box">
+      <div class="backyard-zone">
+        <div class="zone-hdr zone-hdr-blue">BACKYARD (Workers Only — Hidden Behind the Store)</div>
+        <div class="grid-3">
+          <div class="by-card">
+            <img class="mini-ph" src="assets/u2_cold_storage.jpg" alt="Cold Storage"/>
+            <b>1. Cold Storage</b>
+            <p class="xs-p">Keep fish, meat &amp; produce cool in Guam's heat.</p>
+          </div>
+          <div class="by-card">
+            <img class="mini-ph" src="assets/u2_cut_pack.jpg" alt="Cut and Pack"/>
+            <b>2. Cut &amp; Pack</b>
+            <p class="xs-p">Cut into easy sizes, wrap, and add price tags.</p>
+          </div>
+          <div class="by-card">
+            <img class="mini-ph" src="assets/u2_order_pc.jpg" alt="Order by PC"/>
+            <b>3. Order by PC</b>
+            <p class="xs-p">Scan stock daily so shelves never run empty.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sales-zone">
+        <div class="zone-hdr zone-hdr-amber">SALES FLOOR (Shopping Area for Customers)</div>
+        <div class="sales-pills">
+          <span class="sp-pill sp-green">Fresh Produce</span>
+          <span class="sp-pill sp-red">Meat &amp; Fish</span>
+          <span class="sp-pill sp-orange">Snacks &amp; Drinks</span>
+          <span class="sp-pill sp-purple">Multi-Signs</span>
+        </div>
+        <div class="cashier-bar">Cashier &amp; Entrance — "Håfa Adai!" Friendly Smiles &amp; Fast Checkout</div>
+      </div>
+    </div>
+    
+      </div>
+      <div class="mt-auto">
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Even before the store opens, workers are busy in the backyard!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">35</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Interviews: Voices of Store Workers</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:38mm;"><img src="assets/u2_supermarket_checkout.jpg" alt="Checkout"/><span class="ph-badge">Checkout</span></div><div class="ph-cap">Cashiers scan items quickly and greet shoppers with a smile.</div></div>
+        <div class="interview-card">
+          <b>Fresh Food Worker</b>
+          <p class="sm-p">"Guam is hot! We put fish and vegetables on ice or in fridges right away. We cut and pack them in easy sizes with price tags."</p>
+        </div>
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="interview-card">
+          <b>Shelf &amp; Order Worker</b>
+          <p class="sm-p">"We make clear corners for snacks and drinks. We use multilingual signs and check our computer every day so shelves stay full."</p>
+        </div>
+        <div class="interview-card">
+          <b>Cashier &amp; Service Worker</b>
+          <p class="sm-p">"We say <b>Håfa Adai!</b> with a smile, scan fast, and help older shoppers carry heavy bags."</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/><div class="m-body"><b>Ko'ko's Home Investigation:</b> Check 5 food labels in your kitchen at home (rice, soy sauce, snacks, canned food, fruit). Write down which country each food came from!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> backyard, display, temperature control, price tag, multilingual, order</div>
+    
+    </div>
+    <div class="page-num right-num">36</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 3 • Port of Guam (p.37–38)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">3</span>
+      <h1>Where Does Our Food Come From?</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Find out where Guam's food and goods come from and how the Port of Guam helps our island.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:34mm;"><img src="assets/port_of_guam.jpg" alt="Port of Guam"/><span class="ph-badge">Port of Guam</span></div><div class="ph-cap">Port of Guam (Piti): Guam's only commercial port.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:34mm;"><img src="assets/u2_container_ship.jpg" alt="Container Ship"/><span class="ph-badge">Container Ship</span></div><div class="ph-cap">Big cranes unload container ships filled with food and goods.</div></div>
+      </div>
+      <div class="mt-6">
+        
+    <div class="flow-panel">
+      <div class="flow-title">Supply Flow: From Overseas to Our Table</div>
+      <div class="flow-row">
+        <div class="flow-step">
+          <img class="flow-ph" src="assets/u2_overseas_cargo.jpg" alt="Overseas"/>
+          <b>1. Overseas</b>
+          <p class="xs-p">U.S. Mainland, Japan, Korea &amp; Asia</p>
+        </div>
+        <svg viewBox="0 0 12 24" width="9" height="18" style="flex-shrink:0;align-self:center;"><polygon points="2,4 11,12 2,20" fill="#ea580c"/></svg>
+        <div class="flow-step flow-step-hi">
+          <img class="flow-ph" src="assets/guam_airport.jpg" alt="Port and Air"/>
+          <b style="color:#c2410c;">2. Port &amp; Air</b>
+          <p class="xs-p">Port of Guam (<b>90%+ ship</b>) &amp; Airport</p>
+        </div>
+        <svg viewBox="0 0 12 24" width="9" height="18" style="flex-shrink:0;align-self:center;"><polygon points="2,4 11,12 2,20" fill="#ea580c"/></svg>
+        <div class="flow-step">
+          <img class="flow-ph" src="assets/u2_cargo_truck.jpg" alt="Warehouse and Trucks"/>
+          <b>3. Warehouse</b>
+          <p class="xs-p">Trucks carry cargo on <b>Route 1</b></p>
+        </div>
+        <svg viewBox="0 0 12 24" width="9" height="18" style="flex-shrink:0;align-self:center;"><polygon points="2,4 11,12 2,20" fill="#ea580c"/></svg>
+        <div class="flow-step flow-step-ok">
+          <img class="flow-ph" src="assets/u2_family_table.jpg" alt="Store and Home"/>
+          <b style="color:#14532d;">4. Store &amp; Home</b>
+          <p class="xs-p">Supermarkets &amp; <b>our table!</b></p>
+        </div>
+      </div>
+    </div>
+    
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/mina.png" class="avatar av-kid" alt="Mina"/><div class="bubble b-blue"><span class="spk">Mina:</span> More than <b>90%</b> of Guam's imports arrive by container ship at the Port of Guam!</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> About <b>60%</b> of cargo comes from the U.S. mainland. Trucks carry it on Route 1 to our stores!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">37</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">2. Supply &amp; Imports Map: How Goods Reach Our Stores</div>
+      <div class="flex-row">
+        <div class="map-lg">
+          <div class="svg-map-frame"><svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/><image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/><path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="4.2" stroke-linecap="round"/><path d="M 220,210 L 236,220 L 192,260" fill="none" stroke="#f97316" stroke-width="3.6" stroke-linecap="round"/><line x1="72" y1="232" x2="74" y2="152" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="72" cy="232" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/><rect x="13.0" y="142.0" width="122" height="20" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/><text x="74" y="155.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0c4a6e">Port of Guam (Piti)</text><line x1="216" y1="205" x2="326" y2="246" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="216" cy="205" r="4.8" fill="#7c3aed" stroke="#ffffff" stroke-width="1.6"/><rect x="278.0" y="236.0" width="96" height="20" rx="5" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/><text x="326" y="249.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#4c1d95">Guam Airport</text><line x1="200" y1="190" x2="96" y2="112" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="200" cy="190" r="4.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/><rect x="40.0" y="102.0" width="112" height="20" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/><text x="96" y="115.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9a3412">Tamuning Stores</text><line x1="255" y1="115" x2="112" y2="66" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="255" cy="115" r="4.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/><rect x="60.0" y="56.0" width="104" height="20" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/><text x="112" y="69.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9a3412">Dededo Stores</text><line x1="264" y1="210" x2="324" y2="184" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="264" cy="210" r="4.8" fill="#16a34a" stroke="#ffffff" stroke-width="1.6"/><rect x="266.0" y="174.0" width="116" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="324" y="187.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Mangilao / School</text><rect x="108" y="256" width="84" height="19" rx="5" fill="#dc2626"/><text x="150" y="269" text-anchor="middle" font-size="9.8" font-weight="800" fill="#ffffff">Route 1 (Trucks)</text><g transform="translate(355,455)"><circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#64748b" stroke-width="1.4"/><polygon points="0,-19 -4.5,-3 4.5,-3" fill="#dc2626"/><polygon points="0,19 -4.5,3 4.5,3" fill="#94a3b8"/><line x1="-15" y1="0" x2="15" y2="0" stroke="#64748b" stroke-width="1.2"/><text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text><text x="0" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">S</text><text x="31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">E</text><text x="-31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">W</text></g></svg></div>
+        </div>
+        <div class="side-narrow">
+          <div class="kpi-card">
+            <div class="kpi-num">90%+</div>
+            <div class="kpi-lbl">of Guam's imports arrive at the Port of Guam</div>
+          </div>
+          <div class="kpi-card mt-6">
+            <div class="kpi-num">~60%</div>
+            <div class="kpi-lbl">of port cargo comes from the U.S. mainland</div>
+          </div>
+          <div class="box-soft mt-6">
+            <div class="box-title">What Arrives?</div>
+            <p class="sm-p">Food, gasoline, building supplies, school notebooks, and computers.</p>
+          </div>
+          <div class="mt-auto">
+            <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko'"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko':</span> Follow the red line (Route 1) from Piti to Tamuning and Dededo!</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> import, Port of Guam, container ship, cargo, warehouse, supply</div>
+    
+    </div>
+    <div class="page-num right-num">38</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 4 • Food Imports from Asia (p.39–40)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">4</span>
+      <h1>Food Imports from Asia & World Links</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Read data on food imports from Asia and see how air freight and ships connect Guam to the world.</div>
+      
+    <div class="chart-box">
+      <div class="chart-title">Top 5 Foreign Food Sources for Guam (2024, OEC Data)</div>
+      <div class="chart-sub">Total foreign food &amp; drink imports: ~$66.3 million</div>
+      <div class="bar-list"><div class="bar-row">
+          <div class="bar-lbl"><svg viewBox="0 0 30 20" width="22" height="15" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#ffffff"/><circle cx="15" cy="10" r="5.8" fill="#bc002d"/></svg><span>1. Japan</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:100%;background:#ea580c;"></div></div>
+          <div class="bar-val" style="color:#c2410c;">$15.0M</div>
+        </div><div class="bar-row">
+          <div class="bar-lbl"><svg viewBox="0 0 30 20" width="22" height="15" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#ffffff"/><g transform="translate(15,10)"><circle r="4.6" fill="#cd2e3a"/><path d="M-4.6,0 A4.6,4.6 0 0,0 4.6,0 A2.3,2.3 0 0,1 0,0 A2.3,2.3 0 0,0 -4.6,0 Z" fill="#0047a0"/></g><g stroke="#111827" stroke-width="1.15"><line x1="4.2" y1="5.8" x2="7.5" y2="3.2"/><line x1="5.3" y1="7.1" x2="8.6" y2="4.5"/><line x1="6.4" y1="8.4" x2="9.7" y2="5.8"/><line x1="22.5" y1="3.2" x2="25.8" y2="5.8"/><line x1="21.4" y1="4.5" x2="24.7" y2="7.1"/><line x1="20.3" y1="5.8" x2="23.6" y2="8.4"/><line x1="4.2" y1="14.2" x2="7.5" y2="16.8"/><line x1="5.3" y1="12.9" x2="8.6" y2="15.5"/><line x1="6.4" y1="11.6" x2="9.7" y2="14.2"/><line x1="22.5" y1="16.8" x2="25.8" y2="14.2"/><line x1="21.4" y1="15.5" x2="24.7" y2="12.9"/><line x1="20.3" y1="14.2" x2="23.6" y2="11.6"/></g></svg><span>2. South Korea</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:87%;background:#f97316;"></div></div>
+          <div class="bar-val" style="color:#9a3412;">$13.1M</div>
+        </div><div class="bar-row">
+          <div class="bar-lbl"><svg viewBox="0 0 30 20" width="22" height="15" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#fe0000"/><rect width="15" height="10.5" fill="#000095"/><circle cx="7.5" cy="5.25" r="2.7" fill="#ffffff"/><circle cx="7.5" cy="5.25" r="1.8" fill="#000095"/><circle cx="7.5" cy="5.25" r="1.35" fill="#ffffff"/></svg><span>3. Taiwan</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:64%;background:#0284c7;"></div></div>
+          <div class="bar-val" style="color:#0369a1;">$9.6M</div>
+        </div><div class="bar-row">
+          <div class="bar-lbl"><svg viewBox="0 0 30 20" width="22" height="15" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="10" fill="#0038a8"/><rect y="10" width="30" height="10" fill="#ce1126"/><polygon points="0,0 13.5,10 0,20" fill="#ffffff"/><circle cx="4.8" cy="10" r="2.2" fill="#fcd116"/><circle cx="2" cy="3.2" r="0.9" fill="#fcd116"/><circle cx="2" cy="16.8" r="0.9" fill="#fcd116"/><circle cx="10.4" cy="10" r="0.9" fill="#fcd116"/></svg><span>4. Philippines</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:63%;background:#0d9488;"></div></div>
+          <div class="bar-val" style="color:#0f766e;">$9.53M</div>
+        </div><div class="bar-row">
+          <div class="bar-lbl"><svg viewBox="0 0 30 20" width="22" height="15" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="10" fill="#ef3340"/><rect y="10" width="30" height="10" fill="#ffffff"/><circle cx="6.2" cy="5" r="3.1" fill="#ffffff"/><circle cx="7.4" cy="5" r="2.7" fill="#ef3340"/><circle cx="9.6" cy="3.1" r="0.65" fill="#ffffff"/><circle cx="11.4" cy="4.4" r="0.65" fill="#ffffff"/><circle cx="10.8" cy="6.6" r="0.65" fill="#ffffff"/><circle cx="8.5" cy="6.6" r="0.65" fill="#ffffff"/><circle cx="7.9" cy="4.4" r="0.65" fill="#ffffff"/></svg><span>5. Singapore</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:38%;background:#64748b;"></div></div>
+          <div class="bar-val" style="color:#334155;">$5.71M</div>
+        </div></div>
+    </div>
+    
+      <table class="tb-table compact-tb mt-6">
+        <thead>
+          <tr><th style="width:31%;">Country</th><th style="width:69%;">Examples of Foods in Guam Supermarkets</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="flag-cell"><svg viewBox="0 0 30 20" width="20" height="13" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#ffffff"/><circle cx="15" cy="10" r="5.8" fill="#bc002d"/></svg><b>1. Japan</b></span></td><td>Snacks, noodles (ramen, udon), soy sauce, miso, green tea, frozen food</td></tr>
+          <tr><td><span class="flag-cell"><svg viewBox="0 0 30 20" width="20" height="13" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#ffffff"/><g transform="translate(15,10)"><circle r="4.6" fill="#cd2e3a"/><path d="M-4.6,0 A4.6,4.6 0 0,0 4.6,0 A2.3,2.3 0 0,1 0,0 A2.3,2.3 0 0,0 -4.6,0 Z" fill="#0047a0"/></g><g stroke="#111827" stroke-width="1.15"><line x1="4.2" y1="5.8" x2="7.5" y2="3.2"/><line x1="5.3" y1="7.1" x2="8.6" y2="4.5"/><line x1="6.4" y1="8.4" x2="9.7" y2="5.8"/><line x1="22.5" y1="3.2" x2="25.8" y2="5.8"/><line x1="21.4" y1="4.5" x2="24.7" y2="7.1"/><line x1="20.3" y1="5.8" x2="23.6" y2="8.4"/><line x1="4.2" y1="14.2" x2="7.5" y2="16.8"/><line x1="5.3" y1="12.9" x2="8.6" y2="15.5"/><line x1="6.4" y1="11.6" x2="9.7" y2="14.2"/><line x1="22.5" y1="16.8" x2="25.8" y2="14.2"/><line x1="21.4" y1="15.5" x2="24.7" y2="12.9"/><line x1="20.3" y1="14.2" x2="23.6" y2="11.6"/></g></svg><b>2. South Korea</b></span></td><td>Kimchi, instant noodles, roasted seaweed, snacks, drinks</td></tr>
+          <tr><td><span class="flag-cell"><svg viewBox="0 0 30 20" width="20" height="13" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="20" fill="#fe0000"/><rect width="15" height="10.5" fill="#000095"/><circle cx="7.5" cy="5.25" r="2.7" fill="#ffffff"/><circle cx="7.5" cy="5.25" r="1.8" fill="#000095"/><circle cx="7.5" cy="5.25" r="1.35" fill="#ffffff"/></svg><b>3. Taiwan</b></span></td><td>Asian tea, sauces, snacks, fruit products</td></tr>
+          <tr><td><span class="flag-cell"><svg viewBox="0 0 30 20" width="20" height="13" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="10" fill="#0038a8"/><rect y="10" width="30" height="10" fill="#ce1126"/><polygon points="0,0 13.5,10 0,20" fill="#ffffff"/><circle cx="4.8" cy="10" r="2.2" fill="#fcd116"/><circle cx="2" cy="3.2" r="0.9" fill="#fcd116"/><circle cx="2" cy="16.8" r="0.9" fill="#fcd116"/><circle cx="10.4" cy="10" r="0.9" fill="#fcd116"/></svg><b>4. Philippines</b></span></td><td>Bread, pastries, fish products, sauces, snacks</td></tr>
+          <tr><td><span class="flag-cell"><svg viewBox="0 0 30 20" width="20" height="13" style="display:inline-block;vertical-align:middle;border-radius:2px;border:0.8px solid #94a3b8;flex-shrink:0;"><rect width="30" height="10" fill="#ef3340"/><rect y="10" width="30" height="10" fill="#ffffff"/><circle cx="6.2" cy="5" r="3.1" fill="#ffffff"/><circle cx="7.4" cy="5" r="2.7" fill="#ef3340"/><circle cx="9.6" cy="3.1" r="0.65" fill="#ffffff"/><circle cx="11.4" cy="4.4" r="0.65" fill="#ffffff"/><circle cx="10.8" cy="6.6" r="0.65" fill="#ffffff"/><circle cx="8.5" cy="6.6" r="0.65" fill="#ffffff"/><circle cx="7.9" cy="4.4" r="0.65" fill="#ffffff"/></svg><b>5. Singapore</b></span></td><td>Drinks, snacks, Asian sauces and spices</td></tr>
+        </tbody>
+      </table>
+    
+    </div>
+    <div class="page-num left-num">39</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Air Freight &amp; Connecting to Typhoon Safety</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/guam_airport.jpg" alt="Air Freight"/><span class="ph-badge">Air Freight</span></div><div class="ph-cap">Guam International Airport brings fresh fish and produce fast by plane.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/marine_corps_drive.jpg" alt="Delivery Road"/><span class="ph-badge">Delivery Road</span></div><div class="ph-cap">Delivery trucks carry food along Marine Corps Drive (Route 1).</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/leo_wow.png" class="avatar av-kid" alt="Leo"/><div class="bubble b-coral"><span class="spk">Leo:</span> Wow! <b>Japan is #1</b> for foreign food imports to Guam!</div></div>
+        <div class="bubble-row"><img src="assets/sora.png" class="avatar av-kid" alt="Sora"/><div class="bubble b-blue"><span class="spk">Sora:</span> Fresh fish spoils fast, so stores use <b>air freight</b> by airplane instead of slow ships.</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Think! Almost all our food comes across the ocean. What happens if a big typhoon stops ships for a week?</div></div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/><div class="m-body"><b>Ko'ko's Bridge to Unit 3:</b> When ships cannot enter the port during a typhoon, store shelves can empty fast. That is why keeping extra water and canned food at home is so important!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Asia, air freight, country of origin, typhoon, emergency food</div>
+    
+    </div>
+    <div class="page-num right-num">40</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 5 • Guam Tourism (p.41–42)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">5</span>
+      <h1>Tourism: Guam's Biggest Industry</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn why tourism is Guam's biggest industry and how it supports our community.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/tumon_bay.jpg" alt="Tumon Bay"/><span class="ph-badge">Tumon Bay</span></div><div class="ph-cap">Tumon Bay's clear coral reef and white sand bring visitors from around the world.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/tumon_hotels.jpg" alt="Tumon Hotels"/><span class="ph-badge">Tumon Hotels</span></div><div class="ph-cap">Tall resort hotels line Tumon Bay to welcome families and travelers.</div></div>
+      </div>
+      <div class="mt-6">
+        
+    <div class="svg-frame" style="padding:5px;">
+      <svg viewBox="0 0 460 124" width="100%" height="100%">
+        <rect x="0" y="0" width="460" height="124" fill="#ffffff"/>
+        <text x="12" y="17" font-size="11" font-weight="800" fill="#0f172a">Guam Population vs. Visitors in 2025 (GVB Data)</text>
+        <text x="12" y="46" font-size="10.2" font-weight="700" fill="#334155">Guam People</text>
+        <rect x="112" y="33" width="60" height="20" rx="4" fill="#0d9488"/>
+        <text x="180" y="47" font-size="10.2" font-weight="800" fill="#0f766e">~154,000</text>
+        <text x="12" y="78" font-size="10.2" font-weight="800" fill="#0f172a">2025 Visitors</text>
+        <rect x="112" y="65" width="305" height="20" rx="4" fill="#ea580c"/>
+        <text x="264" y="79" text-anchor="middle" font-size="10.2" font-weight="800" fill="#ffffff">~783,000 Visitors (About 5x!)</text>
+        <!-- Origin bar -->
+        <text x="12" y="109" font-size="10" font-weight="700" fill="#334155">Where From?</text>
+        <rect x="112" y="96" width="248" height="18" rx="4" fill="#0284c7"/>
+        <text x="236" y="109" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">South Korea &amp; Japan: 81.1%</text>
+        <rect x="364" y="96" width="58" height="18" rx="4" fill="#94a3b8"/>
+        <text x="393" y="109" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">Others</text>
+      </svg>
+    </div>
+    
+      </div>
+      <div class="grid-3 mt-6">
+        <div class="kpi-mini"><b>783,000</b><span>Visitors (2025)</span></div>
+        <div class="kpi-mini"><b>$1.6 Billion</b><span>Economic Impact</span></div>
+        <div class="kpi-mini"><b>~15,100</b><span>Jobs Supported</span></div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">41</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">3. Tourism Industry: Where Visitors Go in Guam</div>
+      <div class="flex-row">
+        <div class="map-lg">
+          <div class="svg-map-frame"><svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/><image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/><path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/><path d="M 164,215 L 188,270 L 176,336 L 168,416 L 112,461 L 68,411 L 64,340" fill="none" stroke="#0284c7" stroke-width="3.4" stroke-linecap="round"/><line x1="216" y1="160" x2="102" y2="102" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="216" cy="160" r="4.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/><rect x="48.0" y="92.0" width="108" height="20" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/><text x="102" y="105.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9a3412">Two Lovers Cliff</text><line x1="200" y1="184" x2="96" y2="152" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="200" cy="184" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/><rect x="45.0" y="142.0" width="102" height="20" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="96" y="155.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#991b1b">Tumon Hotels</text><line x1="216" y1="205" x2="326" y2="194" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="216" cy="205" r="4.8" fill="#7c3aed" stroke="#ffffff" stroke-width="1.6"/><rect x="278.0" y="184.0" width="96" height="20" rx="5" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/><text x="326" y="197.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#4c1d95">Guam Airport</text><line x1="164" y1="215" x2="76" y2="206" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="164" cy="215" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/><rect x="36.0" y="196.0" width="80" height="20" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/><text x="76" y="209.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0c4a6e">Hagåtña</text><line x1="152" y1="416" x2="286" y2="404" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="152" cy="416" r="4.8" fill="#16a34a" stroke="#ffffff" stroke-width="1.6"/><rect x="244.0" y="394.0" width="84" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="286" y="407.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Inalåhan</text><line x1="48" y1="481" x2="166" y2="480" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="48" cy="481" r="4.8" fill="#0d9488" stroke="#ffffff" stroke-width="1.6"/><rect x="119.0" y="470.0" width="94" height="20" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/><text x="166" y="483.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#115e59">Cocos Island</text><g transform="translate(355,455)"><circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#64748b" stroke-width="1.4"/><polygon points="0,-19 -4.5,-3 4.5,-3" fill="#dc2626"/><polygon points="0,19 -4.5,3 4.5,3" fill="#94a3b8"/><line x1="-15" y1="0" x2="15" y2="0" stroke="#64748b" stroke-width="1.2"/><text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text><text x="0" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">S</text><text x="31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">E</text><text x="-31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">W</text></g></svg></div>
+        </div>
+        <div class="side-narrow">
+          <div class="box-soft">
+            <div class="box-title">How Tourism Helps Guam</div>
+            <p class="sm-p">Visitors stay at hotels, eat at restaurants, ride buses, and buy gifts. This brings <b>$1.6 billion</b> and supports <b>15,100 jobs</b>!</p>
+          </div>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row"><img src="assets/yuki.png" class="avatar av-kid" alt="Yuki"/><div class="bubble b-green"><span class="spk">Yuki:</span> About 8 out of 10 visitors come from South Korea and Japan!</div></div>
+            <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko'"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko':</span> Look at the map! Most hotels are in <b>Tumon</b>, very close to the airport!</div></div>
+            <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame"/><div class="bubble b-teal b-mascot"><span class="spk">Kame:</span> Many tourists also visit Two Lovers Cliff, Hagåtña, and southern beaches!</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> tourism, visitor, resort hotel, economic impact, Tumon</div>
+    
+    </div>
+    <div class="page-num right-num">42</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 6 • Hotel Hospitality (p.43–44)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">6</span>
+      <h1>Hotel Workers & Håfa Adai Hospitality</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Discover how hotel workers care for guests with <b>Håfa Adai</b> hospitality all day long.</div>
+      <div class="section-bar">A Day in a Tumon Hotel Worker's Life</div>
+      <table class="tb-table compact-tb">
+        <thead>
+          <tr><th style="width:20%;">Time</th><th style="width:80%;">Workers' Jobs &amp; Ideas</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>7:00 AM</b></td><td><b>Morning Meeting:</b> Check how many guests arrive today and note birthdays or special requests.</td></tr>
+          <tr><td><b>9:00 AM</b></td><td><b>Beach Cleanup &amp; Safety:</b> Pick up plastic and trash every morning to keep Guam's ocean clean.</td></tr>
+          <tr><td><b>10:30 AM</b></td><td><b>Check-Out &amp; Cleaning:</b> Say <i>"Si Yu'os Ma'åse'!"</i> (Thank you) with a smile. Housekeeping cleans every room.</td></tr>
+          <tr><td><b>2:00 PM</b></td><td><b>Check-In:</b> Welcome new guests with maps and signs in <b>English, Japanese, and Korean</b>.</td></tr>
+          <tr><td><b>6:00 PM</b></td><td><b>Dinner &amp; Culture:</b> Share CHamoru music, dance, and island food so guests enjoy Guam's culture.</td></tr>
+          <tr><td><b>Night</b></td><td><b>24-Hour Support:</b> Front desk and security workers stay ready all night to help guests safely.</td></tr>
+        </tbody>
+      </table>
+      <div class="mt-auto">
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Hotel workers team up with bus drivers, tour guides, and gift shops to make visitors smile!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">43</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Håfa Adai Hospitality &amp; Thinking About Tourism</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/ypao_beach.jpg" alt="Clean Beaches"/><span class="ph-badge">Clean Beaches</span></div><div class="ph-cap">Clean beaches and clear water are treasures everyone works to protect.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/u2_chamorro_village.jpg" alt="Island Culture"/><span class="ph-badge">Island Culture</span></div><div class="ph-cap">Visitors and local families enjoy CHamoru food and culture together.</div></div>
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="pro-box">
+          <b>Good Things About Tourism</b>
+          <ul class="check-list">
+            <li>Creates many jobs for people in Guam.</li>
+            <li>Makes shops and towns lively.</li>
+            <li>Shares CHamoru culture with the world.</li>
+          </ul>
+        </div>
+        <div class="con-box">
+          <b>Challenges to Solve Together</b>
+          <ul class="check-list">
+            <li>Busy roads and traffic jams.</li>
+            <li>More trash, water, and electricity use.</li>
+            <li>Protecting coral reefs and nature.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="bird"/><div class="m-body"><b>Ko'ko's Discussion:</b> How can we welcome visitors warmly AND keep Guam's ocean and nature clean? Share one idea with your class!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Håfa Adai, hospitality, beach cleanup, multilingual guide, coral reef</div>
+    
+    </div>
+    <div class="page-num right-num">44</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 7 • Local Farmers & Markets (p.45–46)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">7</span>
+      <h1>Local Farmers & Morning / Night Markets</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn how Guam's local farmers grow crops and sell fresh food at morning and night markets.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:28mm;"><img src="assets/guam_farm_tropical.jpg" alt="Guam Farms"/><span class="ph-badge">Guam Farms</span></div><div class="ph-cap">Guam's warm weather helps farmers grow tropical fruit all year.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:28mm;"><img src="assets/u2_tropical_fruits.jpg" alt="Local Fruits"/><span class="ph-badge">Local Fruits</span></div><div class="ph-cap">Fresh mangoes, papayas, bananas, and local produce at the market.</div></div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Farmers' Smart Ideas in Guam's Climate</div>
+        <p class="xs-p">Farmers grow <b>mango, banana, papaya, avocado, taro, eggplant, cucumber, and doni (chili)</b>. To protect crops from strong sun, pests, and typhoons, they build good soil drainage, use wind nets or greenhouses, and harvest early before a storm.</p>
+      </div>
+      <table class="tb-table compact-tb mt-6">
+        <thead>
+          <tr><th style="width:33%;">Local Market</th><th style="width:24%;">When</th><th style="width:43%;">Special Features</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img class="tbl-thumb-sm" src="assets/u2_dededo_market.jpg" alt="Dededo Flea Market"/>
+              <b>Dededo Flea Market</b>
+            </td>
+            <td>Sat &amp; Sun<br/>6:00–10:00 AM</td>
+            <td>Early morning before it gets hot! Local produce, plants, BBQ stalls (cash mostly).</td>
+          </tr>
+          <tr>
+            <td>
+              <img class="tbl-thumb-sm" src="assets/u2_chamorro_village.jpg" alt="Chamorro Village"/>
+              <b>Chamorro Village</b><br/><span style="font-size:7.4pt;color:#475569;">(Hagåtña)</span>
+            </td>
+            <td>Wednesday<br/>5:00–9:00 PM</td>
+            <td>CHamoru food stalls, local crafts, and traditional dance shows.</td>
+          </tr>
+          <tr>
+            <td>
+              <img class="tbl-thumb-sm" src="assets/u2_mangilao_market.jpg" alt="Mangilao Night Market"/>
+              <b>Mangilao Night Market</b>
+            </td>
+            <td>Thursday<br/>5:00–8:00 PM</td>
+            <td>Next to Santa Teresita Church! Fresh farm produce and warm local food near our school.</td>
+          </tr>
+        </tbody>
+      </table>
+    
+    </div>
+    <div class="page-num left-num">45</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">4. Local Markets: Connecting Farmers &amp; Buyers</div>
+      <div class="flex-row">
+        <div class="map-md">
+          <div class="svg-map-frame"><svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/><image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/><ellipse cx="305" cy="118" rx="46" ry="38" fill="#86efac" fill-opacity="0.38"/><ellipse cx="145" cy="368" rx="54" ry="62" fill="#86efac" fill-opacity="0.38"/><line x1="320" y1="110" x2="118" y2="66" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="320" cy="110" r="4.8" fill="#16a34a" stroke="#ffffff" stroke-width="1.6"/><rect x="72.0" y="56.0" width="92" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="118" y="69.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Yigo Farms</text><line x1="255" y1="115" x2="102" y2="118" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="255" cy="115" r="4.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/><rect x="50.0" y="108.0" width="104" height="20" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/><text x="102" y="121.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9a3412">Dededo Market</text><line x1="264" y1="210" x2="316" y2="206" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="264" cy="210" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/><rect x="255.0" y="196.0" width="122" height="20" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="316" y="209.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#991b1b">Mangilao Night Mkt</text><line x1="164" y1="215" x2="84" y2="204" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="164" cy="215" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/><rect x="28.0" y="194.0" width="112" height="20" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/><text x="84" y="207.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0c4a6e">Chamorro Village</text><line x1="156" y1="336" x2="294" y2="332" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="156" cy="336" r="4.8" fill="#16a34a" stroke="#ffffff" stroke-width="1.6"/><rect x="242.0" y="322.0" width="104" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="294" y="335.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Talofofo Farms</text><line x1="152" y1="416" x2="292" y2="404" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="3,2"/><circle cx="152" cy="416" r="4.8" fill="#16a34a" stroke="#ffffff" stroke-width="1.6"/><rect x="250.0" y="394.0" width="84" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="292" y="407.5" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Inalåhan</text><g transform="translate(355,455)"><circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.92" stroke="#64748b" stroke-width="1.4"/><polygon points="0,-19 -4.5,-3 4.5,-3" fill="#dc2626"/><polygon points="0,19 -4.5,3 4.5,3" fill="#94a3b8"/><line x1="-15" y1="0" x2="15" y2="0" stroke="#64748b" stroke-width="1.2"/><text x="0" y="-27" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text><text x="0" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">S</text><text x="31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">E</text><text x="-31" y="3.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">W</text></g></svg></div>
+        </div>
+        <div class="side-narrow">
+          <div class="box-soft">
+            <div class="box-title">Why "Buy Local"?</div>
+            <p class="sm-p">Buying Guam-grown food supports local farmers, tastes super fresh, and helps our island stay strong when typhoons delay cargo ships!</p>
+          </div>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame"/><div class="bubble b-teal b-mascot"><span class="spk">Kame:</span> Eating food grown right here in Guam is called <b>buying local</b>!</div></div>
+            <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko'"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko':</span> Farmers in Yigo and Talofofo bring fresh fruit straight to our markets!</div></div>
+          </div>
+        </div>
+      </div>
+      <table class="tb-table compact-tb mt-6">
+        <thead>
+          <tr><th style="width:20%;">Compare</th><th style="width:40%;">Supermarket</th><th style="width:40%;">Local Market</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Goods</b></td><td>U.S., Asia &amp; local foods</td><td>Fresh Guam fruit, veggies &amp; crafts</td></tr>
+          <tr><td><b>Selling</b></td><td>Indoor A/C aisles, open every day</td><td>Outdoor tents, special weekly days</td></tr>
+          <tr><td><b>Shoppers' Wish</b></td><td>One-stop, easy &amp; fast shopping</td><td>Fresh taste &amp; talking with farmers</td></tr>
+        </tbody>
+      </table>
+      <div class="kw-bar"><b>Key Words:</b> farmer, tropical fruit, farmers market, night market, buy local</div>
+    
+    </div>
+    <div class="page-num right-num">46</div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Workers & Our Life</span>
+      <span class="jp-ref">Lesson 8 • Job Encyclopedia (p.47–48)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">8</span>
+      <h1>How Jobs Connect & Job Encyclopedia</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Connect all the jobs we studied and create our class <b>"Guam Job Encyclopedia"</b>!</div>
+      
+    <div class="svg-frame" style="padding:5px;">
+      <svg viewBox="0 0 460 198" width="100%" height="100%">
+        <rect x="0" y="0" width="460" height="198" fill="#f8fafc"/>
+        <text x="230" y="18" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">How Workers in Guam Connect Together</text>
+        <!-- Center node -->
+        <rect x="168" y="76" width="124" height="48" rx="10" fill="#ea580c" stroke="#9a3412" stroke-width="2"/>
+        <text x="230" y="97" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Our Daily Life</text>
+        <text x="230" y="113" text-anchor="middle" font-size="9.5" fill="#ffedd5">Families &amp; Visitors</text>
+        <!-- Top-left: Port & World -->
+        <rect x="12" y="30" width="128" height="46" rx="7" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+        <text x="76" y="49" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0c4a6e">Port &amp; Airport</text>
+        <text x="76" y="64" text-anchor="middle" font-size="9" fill="#334155">Ships, Planes &amp; Trucks</text>
+        <!-- Top-right: Supermarkets -->
+        <rect x="320" y="30" width="128" height="46" rx="7" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+        <text x="384" y="49" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9a3412">Supermarkets</text>
+        <text x="384" y="64" text-anchor="middle" font-size="9" fill="#334155">Pay-Less, Happy, Donki</text>
+        <!-- Bottom-left: Local Farmers -->
+        <rect x="12" y="132" width="128" height="46" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+        <text x="76" y="151" text-anchor="middle" font-size="10.2" font-weight="800" fill="#14532d">Local Farmers</text>
+        <text x="76" y="166" text-anchor="middle" font-size="9" fill="#334155">Dededo &amp; Night Markets</text>
+        <!-- Bottom-right: Tourism -->
+        <rect x="320" y="132" width="128" height="46" rx="7" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.6"/>
+        <text x="384" y="151" text-anchor="middle" font-size="10.2" font-weight="800" fill="#4c1d95">Tourism Workers</text>
+        <text x="384" y="166" text-anchor="middle" font-size="9" fill="#334155">Hotels, Guides &amp; Buses</text>
+        <!-- Connector lines -->
+        <line x1="140" y1="53" x2="320" y2="53" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+        <line x1="140" y1="68" x2="178" y2="86" stroke="#0284c7" stroke-width="2"/>
+        <line x1="320" y1="68" x2="282" y2="86" stroke="#ea580c" stroke-width="2"/>
+        <line x1="140" y1="142" x2="178" y2="116" stroke="#16a34a" stroke-width="2"/>
+        <line x1="320" y1="142" x2="282" y2="116" stroke="#7c3aed" stroke-width="2"/>
+        <line x1="140" y1="155" x2="320" y2="155" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,2"/>
+      </svg>
+    </div>
+    
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/hana_laugh.png" class="avatar av-kid" alt="Hana"/><div class="bubble b-blue"><span class="spk">Hana:</span> Port workers, truck drivers, farmers, store workers, and hotel staff all help each other!</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Now pick ONE job in Guam and make a Job Card on the next page!</div></div>
+      </div>
+      <div class="box-soft mt-auto">
+        <div class="box-title">Unit 2 Quick Check</div>
+        <ol class="check-list">
+          <li>Over <b>90%</b> of Guam's imports come through the ( ________ ) of Guam in Piti.</li>
+          <li>In 2025, about ( ________ ) visitors came to Guam—5 times the island's population!</li>
+          <li>The ( ________ ) Flea Market opens on Saturday &amp; Sunday mornings.</li>
+        </ol>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">47</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 2: Workers &amp; Our Life</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Activity: Make a "Guam Job Encyclopedia" Card</div>
+      <div class="card-template">
+        <div class="ct-hdr">MY GUAM JOB CARD — Name: ____________________</div>
+        <div class="ct-row"><b>1. Job Name:</b> _________________________________________________</div>
+        <div class="ct-row"><b>2. Village / Place:</b> ____________________________________________</div>
+        <div class="ct-row"><b>3. What Workers Do:</b> ___________________________________________</div>
+        <div class="ct-row"><b>4. Smart Idea for Customers:</b> __________________________________</div>
+        <div class="ct-row"><b>5. How This Job Connects to Others:</b> ___________________________</div>
+        <div class="ct-row"><b>6. My Message to Workers:</b> _____________________________________</div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="turtle"/><div class="m-body"><b>Kame's Next Adventure (Unit 3):</b> Awesome work on Unit 2! Next, let's learn how firefighters, police, and families keep Guam safe from fires, accidents, and typhoons!</div></div>
+      </div>
+      <div class="credits-box mt-auto">
+        <b>Sources &amp; Credits:</b> Port Authority of Guam; OEC 2024 Trade Data; Guam Visitors Bureau (GVB 2025); Visit Guam; Pay-Less Markets. Real photographs from Wikimedia Commons (Public Domain / CC BY / CC BY-SA), Marianas Business Journal, Pacific Island Times, and Visit Guam. Blank Guam map: Tsunagu Blank Map (freemap.jp GU001).
+      </div>
+    
+    </div>
+    <div class="page-num right-num">48</div>
+  </div>
+</section>
+
+</body>
+</html>

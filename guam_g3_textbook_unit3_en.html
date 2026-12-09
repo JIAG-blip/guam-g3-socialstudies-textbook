@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 3: Protecting Our Life (p.49–76)</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans', 'DejaVu Sans', Arial, sans-serif;
+  color: #0f172a;
+  background: #cbd5e1;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.spread {
+  width: 297mm;
+  height: 210mm;
+  display: flex;
+  background: #ffffff;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.spread:last-child { page-break-after: auto; break-after: auto; }
+
+/* ---- Opener Spread ---- */
+.opener-spread {
+  flex-direction: column;
+  background: linear-gradient(118deg, #172554 0%, #1d4ed8 46%, #991b1b 78%, #dc2626 100%);
+}
+.opener-spread::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: 50%;
+  width: 14mm; transform: translateX(-50%);
+  background: linear-gradient(to right, rgba(15,23,42,0) 0%, rgba(15,23,42,0.18) 48%, rgba(15,23,42,0.28) 50%, rgba(15,23,42,0.14) 54%, rgba(15,23,42,0) 100%);
+  pointer-events: none; z-index: 20;
+}
+.bg-glow-1 { position: absolute; width: 155mm; height: 155mm; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%); top: -42mm; left: -25mm; pointer-events: none; }
+.bg-glow-2 { position: absolute; width: 140mm; height: 140mm; border-radius: 50%; background: radial-gradient(circle, rgba(254,202,202,0.2) 0%, rgba(254,202,202,0) 70%); bottom: -45mm; right: -20mm; pointer-events: none; }
+.op-top-bar { display: flex; justify-content: space-between; align-items: center; padding: 5.5mm 10mm 0 10mm; z-index: 10; }
+.op-series-pill, .op-right-pill { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.45); color: #fff; font-size: 9.8pt; font-weight: 800; padding: 2.5px 12px; border-radius: 14px; }
+.op-hero-row { display: flex; align-items: center; justify-content: space-between; padding: 4.5mm 10mm 3.5mm 10mm; gap: 8mm; z-index: 10; }
+.op-title-block { display: flex; align-items: center; gap: 5mm; width: 138mm; }
+.op-badge-lg { width: 25mm; height: 25mm; border-radius: 7mm; background: linear-gradient(145deg, #ef4444, #b91c1c); border: 2.5px solid #fff; box-shadow: 0 4px 14px rgba(15,23,42,0.35); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; flex-shrink: 0; line-height: 1; }
+.op-ub-lbl { font-size: 9.5pt; font-weight: 800; letter-spacing: 1px; }
+.op-ub-num { font-size: 26pt; font-weight: 900; margin-top: 1px; }
+.op-titles h1 { font-size: 24pt; font-weight: 900; color: #fff; line-height: 1.08; text-shadow: 0 2px 10px rgba(15,23,42,0.35); }
+.op-sub { font-size: 11.5pt; font-weight: 700; color: #fde68a; margin-top: 4px; }
+.op-big-q { width: 124mm; background: rgba(255,255,255,0.96); border-radius: 12px; padding: 4mm 5.5mm; box-shadow: 0 6px 18px rgba(15,23,42,0.28); border-left: 5px solid #dc2626; }
+.op-bq-pill { display: inline-block; background: #dc2626; color: #fff; font-size: 9pt; font-weight: 800; padding: 1.5px 9px; border-radius: 10px; margin-bottom: 3px; }
+.op-bq-en { font-size: 11.5pt; font-weight: 900; color: #0f172a; line-height: 1.25; }
+.op-bq-sub { font-size: 9.5pt; color: #475569; margin-top: 2px; }
+.op-collage { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5.5mm; padding: 2mm 10mm 3.5mm 10mm; z-index: 10; flex: 1; align-items: center; }
+.op-conn-line { position: absolute; left: 18mm; right: 18mm; top: 47%; height: 3px; background: linear-gradient(to right, rgba(255,255,255,0.32), rgba(253,224,71,0.88), rgba(255,255,255,0.32)); z-index: 1; }
+.op-card { position: relative; z-index: 5; background: #fff; border-radius: 12px; padding: 2.5mm 2.5mm 3.5mm 2.5mm; box-shadow: 0 8px 20px rgba(15,23,42,0.32); display: flex; flex-direction: column; height: 82mm; }
+.op-card.c1 { transform: rotate(-1deg); } .op-card.c2 { transform: rotate(0.8deg); } .op-card.c3 { transform: rotate(-0.8deg); } .op-card.c4 { transform: rotate(1deg); }
+.op-img { position: relative; width: 100%; height: 54mm; border-radius: 8px; overflow: hidden; background: #e2e8f0; }
+.op-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.op-tag { position: absolute; top: 6px; left: 6px; color: #fff; font-size: 9.2pt; font-weight: 800; padding: 2px 8px; border-radius: 10px; }
+.t-red { background: #dc2626; } .t-navy { background: #1d4ed8; } .t-teal { background: #0f766e; } .t-amber { background: #d97706; }
+.op-meta { padding: 2.5mm 1.5mm 0 1.5mm; }
+.op-c-title { font-size: 11.2pt; font-weight: 900; color: #0f172a; line-height: 1.15; }
+.op-c-desc { font-size: 9.5pt; color: #334155; margin-top: 2px; line-height: 1.25; }
+.op-bottom { display: flex; gap: 10mm; padding: 0 10mm 9mm 10mm; z-index: 10; align-items: stretch; }
+.op-dialogue { flex: 1; background: rgba(255,255,255,0.96); border-radius: 12px; padding: 3.5mm 4.5mm; display: flex; flex-direction: column; gap: 2.2mm; justify-content: center; }
+.op-journey { flex: 1; background: rgba(255,255,255,0.96); border-radius: 12px; padding: 3.5mm 4.5mm; display: flex; flex-direction: column; justify-content: space-between; }
+.op-j-hdr { font-size: 11pt; font-weight: 900; color: #1e3a8a; margin-bottom: 2.5mm; }
+.op-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+.op-st { background: #f8fafc; border: 1.3px solid #bfdbfe; border-radius: 8px; padding: 4px 4px; text-align: center; }
+.op-st-n { font-size: 9pt; font-weight: 900; color: #dc2626; }
+.op-st-en { font-size: 9.8pt; font-weight: 800; color: #0f172a; margin-top: 1px; }
+.op-st-s { font-size: 9pt; color: #475569; margin-top: 1px; }
+.op-talk { margin-top: 2.5mm; background: #1e3a8a; color: #fff; border-radius: 8px; padding: 5px 9px; font-size: 9.8pt; display: flex; align-items: center; gap: 7px; }
+.op-talk-pill { background: #fde047; color: #0f172a; font-size: 8.8pt; font-weight: 900; padding: 1.5px 7px; border-radius: 10px; flex-shrink: 0; }
+.op-pnum { position: absolute; bottom: 2.8mm; font-size: 9.8pt; font-weight: 900; color: #0f172a; background: rgba(255,255,255,0.92); border-radius: 12px; padding: 1px 10px; z-index: 30; }
+.op-pl { left: 10mm; } .op-pr { right: 10mm; }
+.op-foot-c { position: absolute; bottom: 3mm; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,0.92); font-size: 9.2pt; font-weight: 700; z-index: 30; }
+
+/* ---- Lesson Spreads ---- */
+.page {
+  width: 148.5mm;
+  height: 210mm;
+  padding: 6.5mm 8.5mm 11mm 8.5mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.page-left { border-right: 1px solid #cbd5e1; background: linear-gradient(to left, #f1f5f9 0%, #ffffff 3.5%); }
+.page-right { background: linear-gradient(to right, #f1f5f9 0%, #ffffff 3.5%); }
+
+.running-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2.8mm; font-size: 9.2pt; }
+.unit-pill { background: #dc2626; color: #fff; padding: 2px 9px; border-radius: 11px; font-weight: 800; }
+.p-police .unit-pill { background: #1d4ed8; }
+.p-action .unit-pill { background: #0f766e; }
+
+.step-pill { background: #fef2f2; color: #991b1b; border: 1px solid #fca5a5; padding: 1.5px 8px; border-radius: 10px; font-weight: 800; }
+.p-police .step-pill { background: #eff6ff; color: #1e40af; border-color: #93c5fd; }
+.p-action .step-pill { background: #f0fdfa; color: #115e59; border-color: #99f6e4; }
+
+.sub-tag { color: #475569; font-size: 9.2pt; font-weight: 700; }
+.unit-pill-soft { background: #fef2f2; color: #991b1b; border: 1px solid #fca5a5; padding: 1.5px 9px; border-radius: 10px; font-weight: 800; }
+.p-police .unit-pill-soft { background: #eff6ff; color: #1e40af; border-color: #93c5fd; }
+.p-action .unit-pill-soft { background: #f0fdfa; color: #115e59; border-color: #99f6e4; }
+
+.lesson-hdr { display: flex; align-items: center; gap: 7px; margin-bottom: 2.8mm; border-bottom: 2.4px solid #dc2626; padding-bottom: 1.8mm; }
+.p-police .lesson-hdr { border-bottom-color: #1d4ed8; }
+.p-action .lesson-hdr { border-bottom-color: #0f766e; }
+.lesson-num { background: #dc2626; color: #fff; font-weight: 900; font-size: 11.5pt; width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.p-police .lesson-num { background: #1d4ed8; }
+.p-action .lesson-num { background: #0f766e; }
+.lesson-hdr h1 { font-size: 13.8pt; font-weight: 900; color: #0f172a; line-height: 1.15; }
+
+.page-body { flex: 1; display: flex; flex-direction: column; }
+.page-num { position: absolute; bottom: 3.5mm; font-size: 9.5pt; font-weight: 800; color: #334155; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 10px; padding: 1px 9px; }
+.left-num { left: 8.5mm; } .right-num { right: 8.5mm; }
+
+.goal-box { background: #fef2f2; border-left: 4px solid #dc2626; padding: 5px 9px; border-radius: 0 7px 7px 0; font-size: 10pt; line-height: 1.32; margin-bottom: 3mm; }
+.p-police .goal-box { background: #eff6ff; border-left-color: #1d4ed8; }
+.p-action .goal-box { background: #f0fdfa; border-left-color: #0f766e; }
+
+.section-bar { background: #fee2e2; color: #991b1b; font-weight: 900; font-size: 10.5pt; padding: 3.5px 9px; border-radius: 6px; margin-bottom: 3mm; }
+.p-police .section-bar { background: #dbeafe; color: #1e3a8a; }
+.p-action .section-bar { background: #ccfbf1; color: #115e59; }
+
+.sm-p { font-size: 10pt; line-height: 1.38; color: #1e293b; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.mt-4 { margin-top: 2mm; } .mt-6 { margin-top: 3mm; } .mt-auto { margin-top: auto; padding-top: 2mm; }
+.flex-row { display: flex; gap: 3mm; }
+.side-narrow { flex: 1; display: flex; flex-direction: column; }
+
+.photo-card { border: 1.2px solid #cbd5e1; border-radius: 7px; overflow: hidden; background: #fff; }
+.ph-wrap { position: relative; width: 100%; overflow: hidden; background: #e2e8f0; }
+.ph-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph-badge { position: absolute; top: 4px; left: 4px; background: rgba(15,23,42,0.82); color: #fff; font-size: 8.8pt; font-weight: 800; padding: 1.5px 6px; border-radius: 4px; }
+.ph-cap { padding: 4px 6.5px; font-size: 9.5pt; line-height: 1.28; color: #1e293b; background: #f8fafc; }
+
+.stack-sm { display: flex; flex-direction: column; gap: 2.4mm; }
+.bubble-row { display: flex; align-items: center; gap: 7px; }
+.avatar { border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1.8px solid #fff; box-shadow: 0 1px 3px rgba(15,23,42,0.22); background: #e0f2fe; }
+.av-kid { width: 32px; height: 32px; }
+.av-mascot { width: 35px; height: 35px; border-color: #0ea5e9; }
+.av-mascot-lg { width: 38px; height: 38px; border-color: #0284c7; }
+.bubble { flex: 1; padding: 4.5px 8.5px; border-radius: 9px; font-size: 9.8pt; line-height: 1.3; border: 1.3px solid #cbd5e1; }
+.b-blue { background: #eff6ff; border-color: #93c5fd; }
+.b-green { background: #f0fdf4; border-color: #86efac; }
+.b-amber { background: #fffbeb; border-color: #fcd34d; }
+.b-coral { background: #fff1f2; border-color: #fda4af; }
+.b-teal { background: #ecfeff; border-color: #22d3ee; }
+.b-mascot { border-width: 1.5px; }
+.spk { font-weight: 800; color: #0f172a; }
+
+.mascot-box { display: flex; align-items: center; gap: 8px; padding: 5.5px 9px; border-radius: 8px; font-size: 9.8pt; line-height: 1.32; }
+.m-activity { background: #fefce8; border: 1.5px dashed #d97706; }
+.m-bridge { background: #eff6ff; border: 1.5px solid #2563eb; color: #1e3a8a; }
+.m-warn { background: #fef2f2; border: 1.5px solid #dc2626; color: #7f1d1d; }
+.m-body { flex: 1; }
+
+.box-soft { background: #f8fafc; border: 1.2px solid #cbd5e1; border-radius: 7px; padding: 6px 8.5px; }
+.box-title { font-size: 10.2pt; font-weight: 800; color: #0f172a; margin-bottom: 3px; }
+.kw-bar { margin-top: auto; padding-top: 2mm; font-size: 9.5pt; color: #334155; border-top: 1px dotted #94a3b8; }
+
+.svg-frame { border: 1.2px solid #94a3b8; border-radius: 7px; overflow: hidden; background: #fff; }
+.svg-map-frame svg { width: 100%; height: 100%; display: block; }
+.svg-map-frame { width: 100%; background: #e0f2fe; border: 1.4px solid #7dd3fc; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+
+.check-list { padding-left: 16px; font-size: 9.8pt; line-height: 1.42; color: #1e293b; }
+.check-list li { margin-bottom: 2px; }
+
+.tb-table { width: 100%; border-collapse: collapse; font-size: 9.6pt; line-height: 1.3; }
+.tb-table th, .tb-table td { border: 1.1px solid #94a3b8; padding: 4.5px 6.5px; text-align: left; vertical-align: top; }
+.tb-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+
+.timeline-box { display: flex; flex-direction: column; gap: 2.3mm; }
+.tl-step { background: #fffbeb; border-left: 4px solid #d97706; padding: 5px 8px; border-radius: 0 6px 6px 0; font-size: 9.8pt; line-height: 1.32; }
+.p-police .tl-step { background: #eff6ff; border-left-color: #1d4ed8; }
+
+.summary-cards { display: flex; flex-direction: column; gap: 2.6mm; }
+.sum-c { padding: 6px 9px; border-radius: 7px; font-size: 9.8pt; line-height: 1.34; border-left: 4.5px solid #dc2626; background: #f8fafc; }
+.sc-red { border-left-color: #dc2626; background: #fef2f2; }
+.sc-blue { border-left-color: #1d4ed8; background: #eff6ff; }
+.sc-teal { border-left-color: #0f766e; background: #f0fdfa; }
+.sc-amber { border-left-color: #d97706; background: #fffbeb; }
+
+.pledge-card { border: 2px solid #0f766e; border-radius: 10px; overflow: hidden; background: #fff; }
+.pledge-hdr { background: #0f766e; color: #fff; font-size: 10.2pt; font-weight: 800; padding: 6px 10px; }
+.pledge-body { padding: 8px 10px; font-size: 10pt; line-height: 1.85; color: #0f172a; }
+.credits-box { font-size: 9pt; color: #475569; line-height: 1.35; border-top: 1px dotted #cbd5e1; padding-top: 2mm; }
+
+
+/* Added visual table thumbnails, Guam station grid, photo web diagram, and airy spacing */
+.tbl-thumb {
+  width: 100%;
+  height: 19mm;
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+  margin-bottom: 3px;
+  border: 1px solid #cbd5e1;
+}
+.tbl-thumb-sm {
+  width: 100%;
+  height: 17.5mm;
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+  margin-bottom: 3px;
+  border: 1px solid #cbd5e1;
+}
+.time-lbl {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9.8pt;
+}
+.tool-cell {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.tool-cell img {
+  width: 20mm;
+  height: 15mm;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  flex-shrink: 0;
+}
+.stn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+}
+.stn-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+  text-align: center;
+}
+.stn-card img {
+  width: 100%;
+  height: 22mm;
+  object-fit: cover;
+  display: block;
+}
+.stn-card span {
+  display: block;
+  padding: 2.5px 4px;
+  font-size: 8.8pt;
+  font-weight: 800;
+  color: #0f172a;
+  background: #f8fafc;
+}
+.mt-2 { margin-top: 2mm; }
+.mt-8 { margin-top: 6mm; }
+
+/* Photo-backed teamwork diagram (p.61) */
+.photo-web {
+  position: relative;
+  border: 1.3px solid #94a3b8;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 4.5mm;
+  height: 112mm;
+}
+.web-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.web-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14mm 12mm;
+  height: 100%;
+}
+.web-node {
+  border-radius: 8px;
+  border: 1.8px solid #cbd5e1;
+  padding: 3.5px 5px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.web-node img {
+  width: 100%;
+  height: 26mm;
+  object-fit: cover;
+  border-radius: 5px;
+  display: block;
+  border: 1px solid rgba(15,23,42,0.12);
+}
+.wn-t { font-size: 9.8pt; font-weight: 800; margin-top: 2px; line-height: 1.15; }
+.wn-s { font-size: 8.6pt; color: #475569; line-height: 1.15; }
+.wn-red { background: #fef2f2; border-color: #dc2626; }
+.wn-red .wn-t { color: #991b1b; }
+.wn-blue { background: #eff6ff; border-color: #0284c7; }
+.wn-blue .wn-t { color: #075985; }
+.wn-green { background: #f0fdf4; border-color: #15803d; }
+.wn-green .wn-t { color: #166534; }
+.wn-amber { background: #fffbeb; border-color: #d97706; }
+.wn-amber .wn-t { color: #92400e; }
+.web-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  background: #dc2626;
+  color: #ffffff;
+  border: 2.5px solid #ffffff;
+  border-radius: 10px;
+  padding: 6px 14px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(15,23,42,0.28);
+}
+.web-hub b { display: block; font-size: 10.5pt; line-height: 1.15; }
+.web-hub span { display: block; font-size: 8.6pt; color: #fee2e2; }
+
+/* Airy spacing classes to balance whitespace cleanly */
+.airy-box { padding: 9px 12px !important; }
+.airy-p { line-height: 2.0 !important; font-size: 10pt !important; margin-top: 3px; }
+.airy-list { line-height: 1.85 !important; font-size: 10pt !important; }
+.airy-list li { margin-bottom: 4.8mm !important; }
+.airy-list li:last-child { margin-bottom: 0 !important; }
+.airy-list-sm { line-height: 1.65 !important; font-size: 9.8pt !important; }
+.airy-list-sm li { margin-bottom: 2.5mm !important; }
+.airy-tl { gap: 5.5mm !important; }
+.airy-step { padding: 8px 11px !important; line-height: 1.6 !important; font-size: 10pt !important; }
+.airy-cards { gap: 6mm !important; margin-top: 2mm; }
+.airy-sum { padding: 9px 12px !important; line-height: 1.68 !important; font-size: 10pt !important; }
+
+@media screen {
+  body { padding: 50px 0 30px 0; }
+  .spread { margin: 0 auto 22px auto; box-shadow: 0 10px 28px rgba(15,23,42,0.22); border-radius: 4px; }
+  .viewer-bar { position: fixed; top: 0; left: 0; right: 0; height: 42px; background: #0f172a; color: #f8fafc; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; z-index: 9999; font-size: 12.5px; }
+  .viewer-bar button { background: #dc2626; color: #fff; border: none; border-radius: 5px; padding: 5px 12px; font-weight: 700; cursor: pointer; }
+}
+@media print {
+  .viewer-bar { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; }
+  .spread { margin: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+}
+
+/* === Scoped Opener Spread CSS === */
+.spread.u3-opener-scope {
+  width: 297mm;
+  height: 210mm;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(118deg, #172554 0%, #1d4ed8 46%, #991b1b 78%, #dc2626 100%);
+}
+.spread.u3-opener-scope::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 14mm;
+  transform: translateX(-50%);
+  background: linear-gradient(to right,
+    rgba(15,23,42,0) 0%,
+    rgba(15,23,42,0.18) 48%,
+    rgba(15,23,42,0.28) 50%,
+    rgba(15,23,42,0.14) 54%,
+    rgba(15,23,42,0) 100%);
+  pointer-events: none;
+  z-index: 20;
+}
+.u3-opener-scope .bg-glow-1 {
+  position: absolute;
+  width: 155mm;
+  height: 155mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%);
+  top: -42mm;
+  left: -25mm;
+  pointer-events: none;
+}
+.u3-opener-scope .bg-glow-2 {
+  position: absolute;
+  width: 140mm;
+  height: 140mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254,202,202,0.20) 0%, rgba(254,202,202,0) 70%);
+  bottom: -45mm;
+  right: -20mm;
+  pointer-events: none;
+}
+.u3-opener-scope .top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4.5mm 9mm 0 9mm;
+  z-index: 10;
+}
+.u3-opener-scope .series-pill {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.42);
+  color: #ffffff;
+  font-size: 10.5pt;
+  font-weight: 700;
+  padding: 2.5px 12px;
+  border-radius: 14px;
+  letter-spacing: 0.3px;
+}
+.u3-opener-scope .opener-tag {
+  background: rgba(255,255,255,0.22);
+  border: 1px solid rgba(255,255,255,0.45);
+  color: #ffffff;
+  font-size: 10.5pt;
+  font-weight: 800;
+  padding: 2.5px 12px;
+  border-radius: 14px;
+}
+.u3-opener-scope .hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3.5mm 9mm 3mm 9mm;
+  gap: 6mm;
+  z-index: 10;
+}
+.u3-opener-scope .unit-title-block {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  width: 134mm;
+}
+.u3-opener-scope .unit-badge-lg {
+  width: 25mm;
+  height: 25mm;
+  border-radius: 7mm;
+  background: linear-gradient(145deg, #ef4444, #b91c1c);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 14px rgba(15,23,42,0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.u3-opener-scope .ub-lbl { font-size: 9.5pt; font-weight: 800; letter-spacing: 1px; opacity: 0.92; }
+.u3-opener-scope .ub-num { font-size: 26pt; font-weight: 900; margin-top: 1px; }
+.u3-opener-scope .unit-titles h1 {
+  font-size: 26.5pt;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.08;
+  text-shadow: 0 2px 10px rgba(15,23,42,0.35);
+}
+.u3-opener-scope .unit-sub-jp {
+  font-size: 13.5pt;
+  font-weight: 800;
+  color: #fde68a;
+  margin-top: 3px;
+  text-shadow: 0 1px 6px rgba(15,23,42,0.35);
+}
+.u3-opener-scope .big-q-box {
+  width: 134mm;
+  background: rgba(255,255,255,0.96);
+  border-radius: 12px;
+  padding: 3.5mm 5mm;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.28);
+  border-left: 5px solid #dc2626;
+}
+.u3-opener-scope .bq-pill {
+  display: inline-block;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 9.8pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 10px;
+  letter-spacing: 0.4px;
+  margin-bottom: 3px;
+}
+.u3-opener-scope .bq-en {
+  font-size: 13.2pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.22;
+}
+.u3-opener-scope .bq-jp {
+  font-size: 10.4pt;
+  color: #475569;
+  margin-top: 2px;
+  line-height: 1.28;
+}
+.u3-opener-scope .collage-zone {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4.5mm;
+  padding: 1.5mm 9mm 3mm 9mm;
+  z-index: 10;
+  flex: 1;
+  align-items: center;
+}
+.u3-opener-scope .conn-line {
+  position: absolute;
+  left: 18mm;
+  right: 18mm;
+  top: 47%;
+  height: 3px;
+  background: linear-gradient(to right, rgba(255,255,255,0.32), rgba(253,224,71,0.88), rgba(255,255,255,0.32));
+  z-index: 1;
+}
+.u3-opener-scope .p-card {
+  position: relative;
+  z-index: 5;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5mm 2.5mm 3.5mm 2.5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.32);
+  display: flex;
+  flex-direction: column;
+  height: 85mm;
+}
+.u3-opener-scope .p-card.c1 { transform: rotate(-1.0deg); }
+.u3-opener-scope .p-card.c2 { transform: rotate(0.8deg); }
+.u3-opener-scope .p-card.c3 { transform: rotate(-0.8deg); }
+.u3-opener-scope .p-card.c4 { transform: rotate(1.0deg); }
+.u3-opener-scope .p-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 46mm;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+.u3-opener-scope .p-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.u3-opener-scope .p-tag {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  color: #ffffff;
+  font-size: 10pt;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(15,23,42,0.3);
+}
+.u3-opener-scope .t-red { background: #dc2626; }
+.u3-opener-scope .t-navy { background: #1d4ed8; }
+.u3-opener-scope .t-teal { background: #0f766e; }
+.u3-opener-scope .t-amber { background: #d97706; }
+.u3-opener-scope .p-meta { padding: 2.5mm 1.5mm 0 1.5mm; }
+.u3-opener-scope .p-title {
+  font-size: 12.8pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+}
+.u3-opener-scope .p-jp {
+  font-size: 10.2pt;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 2px;
+}
+.u3-opener-scope .p-desc {
+  font-size: 10.5pt;
+  color: #334155;
+  margin-top: 3px;
+  line-height: 1.28;
+}
+.u3-opener-scope .bottom-row {
+  display: flex;
+  gap: 8mm;
+  padding: 0 9mm 9.5mm 9mm;
+  z-index: 10;
+  align-items: stretch;
+}
+.u3-opener-scope .dialogue-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3mm 4mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  justify-content: center;
+}
+.u3-opener-scope .d-row { display: flex; align-items: center; gap: 8px; }
+.u3-opener-scope .d-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(15,23,42,0.25);
+  flex-shrink: 0;
+  background: #e0f2fe;
+}
+.u3-opener-scope .d-bub {
+  flex: 1;
+  border-radius: 9px;
+  padding: 4px 9px;
+  font-size: 11pt;
+  line-height: 1.28;
+  border: 1.3px solid #cbd5e1;
+}
+.u3-opener-scope .b-bird { background: #fef2f2; border-color: #f87171; }
+.u3-opener-scope .b-turtle { background: #eff6ff; border-color: #60a5fa; }
+.u3-opener-scope .b-kid { background: #fefce8; border-color: #facc15; }
+.u3-opener-scope .spk { font-weight: 800; color: #0f172a; }
+.u3-opener-scope .journey-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.u3-opener-scope .jp-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+}
+.u3-opener-scope .jp-hdr-en { font-size: 12.2pt; font-weight: 900; color: #1e3a8a; }
+.u3-opener-scope .jp-hdr-sub { font-size: 10.2pt; font-weight: 700; color: #64748b; }
+.u3-opener-scope .steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+}
+.u3-opener-scope .st-box {
+  background: #f8fafc;
+  border: 1.3px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 3px 4px;
+  text-align: center;
+}
+.u3-opener-scope .st-n { font-size: 9.8pt; font-weight: 900; color: #dc2626; }
+.u3-opener-scope .st-en { font-size: 10.5pt; font-weight: 800; color: #0f172a; line-height: 1.15; margin-top: 1px; }
+.u3-opener-scope .st-jp { font-size: 9.8pt; color: #475569; margin-top: 1px; }
+.u3-opener-scope .talk-strip {
+  margin-top: 2.5mm;
+  background: #1e3a8a;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 4.5px 9px;
+  font-size: 10.8pt;
+  line-height: 1.28;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.u3-opener-scope .talk-pill {
+  background: #fde047;
+  color: #0f172a;
+  font-size: 9.5pt;
+  font-weight: 900;
+  padding: 1.5px 7px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.u3-opener-scope .page-num {
+  position: absolute;
+  bottom: 2.8mm;
+  font-size: 11pt;
+  font-weight: 900;
+  color: #0f172a;
+  background: rgba(255,255,255,0.92);
+  border-radius: 12px;
+  padding: 1px 10px;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.22);
+  z-index: 30;
+}
+.u3-opener-scope .p-left { left: 10mm; }
+.u3-opener-scope .p-right { right: 10mm; }
+.u3-opener-scope .foot-center {
+  position: absolute;
+  bottom: 3mm;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.9);
+  font-size: 9.8pt;
+  font-weight: 700;
+  z-index: 30;
+  letter-spacing: 0.3px;
+}
+</style>
+</head>
+<body>
+<div class="viewer-bar">
+  <div><b>Grade 3 Social Studies — Guam Edition: Unit 3 Protecting Our Life (p.49–76)</b></div>
+  <button onclick="window.print()">Print / Save PDF</button>
+</div>
+
+<section id="spread-opener" class="spread u3-opener-scope">
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <div class="top-bar">
+    <span class="series-pill">Grade 3 Social Studies — Guam Edition &nbsp;|&nbsp; Our Island Guam</span>
+    <span class="opener-tag">Unit 3 Opener (p.49–50)</span>
+  </div>
+
+  <div class="hero-row">
+    <div class="unit-title-block">
+      <div class="unit-badge-lg">
+        <span class="ub-lbl">UNIT</span>
+        <span class="ub-num">3</span>
+      </div>
+      <div class="unit-titles">
+        <h1>Protecting Our Life</h1>
+        <div class="unit-sub-jp">Safety from Fires, Accidents &amp; Typhoons</div>
+      </div>
+    </div>
+
+    <div class="big-q-box">
+      <span class="bq-pill">BIG QUESTION</span>
+      <div class="bq-en">Who works to keep our life safe in Guam, and how do they work together?</div>
+      <div class="bq-jp">Learn how firefighters, police, and communities protect our island!</div>
+    </div>
+  </div>
+
+  <div class="collage-zone">
+    <div class="conn-line"></div>
+
+    <div class="p-card c1">
+      <div class="p-img-wrap">
+        <img src="assets/u3_firefighter_hose.jpg" alt="Firefighters training in Guam"/>
+        <span class="p-tag t-red">1. Fire Safety</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Firefighters (GFD)</div>
+        <div class="p-jp">Guam Fire Department</div>
+        <div class="p-desc">Fast response, fire hoses, and daily training to stop fires!</div>
+      </div>
+    </div>
+
+    <div class="p-card c2">
+      <div class="p-img-wrap">
+        <img src="assets/u3_tumon_police.jpg" alt="Tumon Police Station Guam"/>
+        <span class="p-tag t-navy">2. Police</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Police Officers (GPD)</div>
+        <div class="p-jp">Guam Police Department</div>
+        <div class="p-desc">Patrolling villages and keeping people safe from crime!</div>
+      </div>
+    </div>
+
+    <div class="p-card c3">
+      <div class="p-img-wrap">
+        <img src="assets/u3_gfd_rescue_guam.jpg" alt="Guam Fire Department Rescue Team"/>
+        <span class="p-tag t-teal">3. Rescue &amp; 911</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Rescue &amp; Drills</div>
+        <div class="p-jp">Emergency Response</div>
+        <div class="p-desc">Teams work together by land, sea, and sky in emergencies!</div>
+      </div>
+    </div>
+
+    <div class="p-card c4">
+      <div class="p-img-wrap">
+        <img src="assets/marine_corps_drive.jpg" alt="Marine Corps Drive Guam Traffic"/>
+        <span class="p-tag t-amber">4. Road Safety</span>
+      </div>
+      <div class="p-meta">
+        <div class="p-title">Safe Roads &amp; Rules</div>
+        <div class="p-jp">Traffic &amp; Habits</div>
+        <div class="p-desc">Traffic lights, crosswalks, and safe habits on Guam's roads!</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <div class="dialogue-panel">
+      <div class="d-row">
+        <img src="assets/bird.png" class="d-av" alt="Ko'ko'"/>
+        <div class="d-bub b-bird"><span class="spk">Ko'ko' (Bird):</span> I saw a red fire truck and a police car on Route 1! Who do we call in an emergency in Guam?</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/turtle.png" class="d-av" alt="Kame"/>
+        <div class="d-bub b-turtle"><span class="spk">Kame (Turtle):</span> We call <b>911</b>! Firefighters, police, and rescue teams all work together to protect us.</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/leo_wow.png" class="d-av" alt="Leo"/>
+        <div class="d-bub b-kid"><span class="spk">Leo:</span> We also practice fire drills and typhoon drills at school! What can WE do to stay safe?</div>
+      </div>
+    </div>
+
+    <div class="journey-panel">
+      <div>
+        <div class="jp-hdr">
+          <span class="jp-hdr-en">Unit 3 Learning Journey</span>
+          <span class="jp-hdr-sub">4 Steps in Unit 3</span>
+        </div>
+        <div class="steps-grid">
+          <div class="st-box">
+            <div class="st-n">Step 1</div>
+            <div class="st-en">Fire Safety</div>
+            <div class="st-jp">Firefighters</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 2</div>
+            <div class="st-en">Police &amp; Roads</div>
+            <div class="st-jp">Police &amp; Safety</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 3</div>
+            <div class="st-en">Community</div>
+            <div class="st-jp">Typhoon &amp; Drills</div>
+          </div>
+          <div class="st-box">
+            <div class="st-n">Step 4</div>
+            <div class="st-en">Our Action</div>
+            <div class="st-jp">Stay Safe</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="talk-strip">
+        <span class="talk-pill">TALK TIME</span>
+        <span>Look at the 4 photos and say: <b>"I see _____ keeping Guam safe by _____."</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num p-left">49</div>
+  <div class="foot-center">Japanese School of Guam &nbsp;•&nbsp; Grade 3 Social Studies (Unit 3 Opener)</div>
+  <div class="page-num p-right">50</div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Explore</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">1</span>
+      <h1>When a Fire Starts</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn what happens when a fire starts in Guam and why fast teamwork saves lives.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/u3_fire_engine_red.jpg" alt="Fire Engine"/><span class="ph-badge">Fire Engine</span></div><div class="ph-cap">A red fire engine rushes to the scene with flashing lights.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/u3_firefighter_hose.jpg" alt="Stopping a Fire"/><span class="ph-badge">Stopping a Fire</span></div><div class="ph-cap">Firefighters spray strong water streams to put out flames.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/hana.png" class="avatar av-kid" alt="Hana"/><div class="bubble b-coral"><span class="spk">Hana:</span> Yesterday I heard a loud siren! A fire truck sped down the road.</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> When a fire starts, every second counts! Who comes to help?</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-blue b-mascot"><span class="spk">Kame (Turtle):</span> Firefighters, police officers, and paramedics all rush to the scene!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> fire, siren, fire engine, firefighter, emergency</div>
+    
+    </div>
+    <div class="page-num left-num">51</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Part 1: Protecting Our Life from Fires</div>
+      <div class="box-soft">
+        <div class="box-title">Why Do Fires Happen in Guam?</div>
+        <table class="tb-table mt-4">
+          <thead><tr><th style="width:34%;">Type of Fire</th><th>How It Starts &amp; What Happens</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><img src="assets/u3_grass_fire.jpg" alt="Grass Fires" class="tbl-thumb"/><b>Grass Fires</b></td>
+              <td>In the dry season (Jan–May), dry grass catches fire easily in the hills.</td>
+            </tr>
+            <tr>
+              <td><img src="assets/u3_home_fire.jpg" alt="Home Fires" class="tbl-thumb"/><b>Home Fires</b></td>
+              <td>Cooking stoves left on or old electric wires can start a fire indoors.</td>
+            </tr>
+            <tr>
+              <td><img src="assets/u3_car_fire.jpg" alt="Car Fires" class="tbl-thumb"/><b>Car Fires</b></td>
+              <td>Hot engines or road crashes can sometimes cause a fire on the road.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="box-soft mt-6 airy-box">
+        <div class="box-title">First 3 Questions We Want to Investigate</div>
+        <ul class="check-list airy-list-sm">
+          <li>Where are the fire stations in Guam located?</li>
+          <li>How fast do firefighters get ready and reach a fire?</li>
+          <li>How do 911 operators, firefighters, and police work together?</li>
+        </ul>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Think Time:"/><div class="m-body"><b>Ko'ko's Think Time:</b> If you see smoke or fire, what is the FIRST thing you should do? Tell a partner!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">52</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Explore</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">2</span>
+      <h1>Fire Stations in Guam</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Look at the map of Guam and find where fire stations are placed across the island.</div>
+      <div class="svg-map-frame" style="width:98mm; height:123mm; margin:0 auto;">
+        <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#94a3b8" stroke-width="3.2" stroke-dasharray="5,3"/>
+  
+              <circle cx="255" cy="115" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+              <rect x="270" y="102" width="114" height="22" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+              <text x="327" y="117" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Dededo Stn.</text>
+
+              <circle cx="200" cy="188" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+              <rect x="20" y="142" width="124" height="22" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+              <line x1="200" y1="188" x2="144" y2="153" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="82" y="157" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Tamuning Stn.</text>
+
+              <circle cx="264" cy="210" r="8" fill="#ea580c" stroke="#fff" stroke-width="2"/>
+              <rect x="278" y="198" width="114" height="24" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+              <text x="335" y="214" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">Mangilao (Near Us!)</text>
+
+              <circle cx="164" cy="215" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+              <rect x="16" y="204" width="116" height="22" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+              <line x1="164" y1="215" x2="132" y2="215" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="74" y="219" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Hagatna Stn.</text>
+
+              <circle cx="88" cy="316" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+              <rect x="16" y="346" width="106" height="22" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+              <line x1="88" y1="316" x2="70" y2="346" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="69" y="361" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Agat Stn.</text>
+
+              <circle cx="152" cy="416" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+              <rect x="180" y="404" width="124" height="22" rx="5" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+              <line x1="152" y1="416" x2="180" y2="415" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="242" y="419" text-anchor="middle" font-size="11" font-weight="800" fill="#991b1b">Inalahan Stn.</text>
+            
+  <g transform="translate(346, 446)">
+    <circle cx="0" cy="0" r="22" fill="#ffffff" fill-opacity="0.94" stroke="#0284c7" stroke-width="1.5"/>
+    <polygon points="0,-15 4,-2 0,-5 -4,-2" fill="#dc2626"/>
+    <polygon points="0,15 4,2 0,5 -4,2" fill="#64748b"/>
+    <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  </g>
+</svg>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> fire station, Guam Fire Department (GFD), village, quick response</div>
+    
+    </div>
+    <div class="page-num left-num">53</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Guam Fire Department (GFD) Across the Island</div>
+      <div class="box-soft">
+        <div class="box-title">Why Are There 11 Fire Stations Around Guam?</div>
+        <p class="sm-p">Guam is an island about 50 km long from north to south. If there were only one fire station, trucks would take too long to reach far villages!</p>
+        <p class="sm-p mt-4">So GFD built <b>11 fire stations</b> in villages from <b>Dededo</b> in the north to <b>Inalahan</b> in the south—including <b>Mangilao</b>, right near our school!</p>
+      </div>
+      <div class="stack-sm mt-4">
+        <div class="bubble-row"><img src="assets/ken.png" class="avatar av-kid" alt="Ken"/><div class="bubble b-green"><span class="spk">Ken:</span> Look at the map! There is a fire station in Mangilao close to our school!</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-blue b-mascot"><span class="spk">Kame (Turtle):</span> Stations are placed near busy roads like Route 1 and Route 10 so trucks can arrive fast!</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> If a big fire happens, nearby stations send extra trucks to help!</div></div>
+      </div>
+      <div class="box-soft mt-4">
+        <div class="box-title">Guam Fire Stations Around the Island</div>
+        <div class="stn-grid mt-2">
+          <div class="stn-card"><img src="assets/u3_gfd_tamuning.jpg" alt="Tamuning Fire Station"/><span>Tamuning Stn. (No. 1)</span></div>
+          <div class="stn-card"><img src="assets/u3_gfd_weebly_2.jpg" alt="Sinajana Fire Station"/><span>Sinajana Stn. (No. 2)</span></div>
+          <div class="stn-card"><img src="assets/u3_gfd_weebly_1.jpg" alt="Barrigada Fire Station"/><span>Barrigada Stn. (No. 3)</span></div>
+          <div class="stn-card"><img src="assets/u3_gfd_weebly_4.jpg" alt="Dededo Fire Station"/><span>Dededo Stn. (No. 4)</span></div>
+        </div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Map Check:"/><div class="m-body"><b>Kame's Map Check:</b> Find Mangilao on the left map. Which fire stations are closest to your home?</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">54</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">3</span>
+      <h1>Let's Visit a Fire Station!</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Explore inside a fire station and learn how firefighters get ready 24 hours a day.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_fire_engine.jpg" alt="Fire Engine"/><span class="ph-badge">Fire Engine</span></div><div class="ph-cap">Fire engines carry hoses, ladders, and big water tanks.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_turnout_gear.jpg" alt="Turnout Gear"/><span class="ph-badge">Turnout Gear</span></div><div class="ph-cap">Boots and heavy fire coats stand ready to put on in seconds.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/mina.png" class="avatar av-kid" alt="Mina"/><div class="bubble b-coral"><span class="spk">Mina:</span> Wow! Their boots are already inside their pants so they can dress in under 60 seconds!</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Firefighters stay at the station day and night in teams called <b>shifts</b>!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> turnout gear, ambulance, 24-hour shift, training, equipment</div>
+    
+    </div>
+    <div class="page-num left-num">55</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">A Firefighter's Busy Day at the Station</div>
+      <div class="photo-card"><div class="ph-wrap" style="height:40mm;"><img src="assets/u3_ambulance.jpg" alt="Ambulance (EMS)"/><span class="ph-badge">Ambulance (EMS)</span></div><div class="ph-cap">GFD ambulances carry medics and tools to help hurt or sick people fast.</div></div>
+      <table class="tb-table mt-6">
+        <thead><tr><th style="width:36%;">Time</th><th>What Firefighters Do</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>
+              <img src="assets/u3_fire_engine_red.jpg" alt="Morning Check" class="tbl-thumb-sm"/>
+              <div class="time-lbl"><svg viewBox="0 0 20 20" width="14" height="14"><circle cx="10" cy="10" r="4.5" fill="#f59e0b"/><g stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"><line x1="10" y1="1.5" x2="10" y2="3.8"/><line x1="10" y1="16.2" x2="10" y2="18.5"/><line x1="1.5" y1="10" x2="3.8" y2="10"/><line x1="16.2" y1="10" x2="18.5" y2="10"/><line x1="4" y1="4" x2="5.6" y2="5.6"/><line x1="14.4" y1="14.4" x2="16" y2="16"/><line x1="16" y1="4" x2="14.4" y2="5.6"/><line x1="5.6" y1="14.4" x2="4" y2="16"/></g></svg><b>Morning</b></div>
+            </td>
+            <td style="vertical-align:middle;">Check fire engines, water pumps, air tanks, and radios.</td>
+          </tr>
+          <tr>
+            <td>
+              <img src="assets/u3_firefighter_hose.jpg" alt="Afternoon Drill" class="tbl-thumb-sm"/>
+              <div class="time-lbl"><svg viewBox="0 0 20 20" width="14" height="14"><circle cx="7.5" cy="8" r="4" fill="#ea580c"/><path d="M8,14.5 H16 A3,3 0 0 0 16,8.8 A3.8,3.8 0 0 0 8.8,8.5 A2.8,2.8 0 0 0 8,14.5 Z" fill="#60a5fa"/></svg><b>Afternoon</b></div>
+            </td>
+            <td style="vertical-align:middle;">Practice ladder climbs, hose drills, and rescue skills.</td>
+          </tr>
+          <tr>
+            <td>
+              <img src="assets/u3_turnout_gear.jpg" alt="Night Shift" class="tbl-thumb-sm"/>
+              <div class="time-lbl"><svg viewBox="0 0 20 20" width="14" height="14"><path d="M13.5,3.5 A6.8,6.8 0 1 0 16.5,14 A5.4,5.4 0 1 1 13.5,3.5 Z" fill="#1d4ed8"/></svg><b>Night</b></div>
+            </td>
+            <td style="vertical-align:middle;">Sleep near the garage so they can jump up if the bell rings!</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Discovery:"/><div class="m-body"><b>Kame's Discovery:</b> Firefighters check their trucks every single morning so nothing ever breaks during a real fire!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">56</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">4</span>
+      <h1>The 911 Center & Teamwork</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Trace what happens from the moment someone calls 911 until help arrives.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_dispatch_911.jpg" alt="E-911 Operator"/><span class="ph-badge">E-911 Operator</span></div><div class="ph-cap">911 dispatchers answer calls calmly and ask for the location.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_dispatch_cad.jpg" alt="Dispatch Map"/><span class="ph-badge">Dispatch Map</span></div><div class="ph-cap">Computer maps show the closest fire truck and police car.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/leo.png" class="avatar av-kid" alt="Leo"/><div class="bubble b-green"><span class="spk">Leo:</span> In Japan, people call 119 for fire and 110 for police. What about in Guam?</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-blue b-mascot"><span class="spk">Kame (Turtle):</span> In Guam, ONE number—<b>911</b>—connects you to fire, ambulance, AND police!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> 911, dispatcher, location, radio, teamwork</div>
+    
+    </div>
+    <div class="page-num left-num">57</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">The 911 Emergency Relay</div>
+      <div class="timeline-box airy-tl">
+        <div class="tl-step airy-step"><b>1. Call 911:</b> A caller dials 911 and says: <i>"There is a fire!"</i></div>
+        <div class="tl-step airy-step"><b>2. E-911 Center:</b> The dispatcher finds the exact address and village on a screen.</div>
+        <div class="tl-step airy-step"><b>3. Alert GFD &amp; GPD:</b> Radio alerts go to the nearest fire station and police patrol car.</div>
+        <div class="tl-step airy-step"><b>4. Rescue Teamwork:</b> Police guide traffic while firefighters put out the fire and medics help people.</div>
+      </div>
+      <div class="box-soft airy-box mt-8">
+        <div class="box-title">How to Speak Clearly if You Call 911</div>
+        <p class="sm-p airy-p">1. Say what happened: <b>"Fire!"</b> or <b>"Accident!"</b><br/>
+        2. Tell your <b>village and street name</b>.<br/>
+        3. Stay calm and listen to the operator.</p>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-warn"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Rule:"/><div class="m-body"><b>Ko'ko's Rule:</b> Never call 911 as a joke! Real emergencies need the phone line open.</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">58</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">5</span>
+      <h1>Fire Safety Tools Around Us</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Find fire safety tools at our school and in our neighborhood, and learn how they work.</div>
+      <div class="box-soft">
+        <div class="box-title">5 Fire Safety Tools to Spot at School &amp; in Town</div>
+        <table class="tb-table mt-4">
+          <thead><tr><th style="width:41%;">Safety Tool</th><th>How It Protects Us</th></tr></thead>
+          <tbody>
+            <tr><td><div class="tool-cell"><img src="assets/u3_hydrant.jpg" alt="Fire Hydrant"/><b>Fire Hydrant</b></div></td><td>Stands on the street and gives firefighters water for hoses.</td></tr>
+            <tr><td><div class="tool-cell"><img src="assets/u3_smoke_alarm.jpg" alt="Smoke Alarm"/><b>Smoke Alarm</b></div></td><td>Senses smoke on the ceiling and rings a loud warning beep.</td></tr>
+            <tr><td><div class="tool-cell"><img src="assets/u3_extinguisher.jpg" alt="Fire Extinguisher"/><b>Fire Extinguisher</b></div></td><td>Sprays foam or powder to stop a small fire right away.</td></tr>
+            <tr><td><div class="tool-cell"><img src="assets/u3_fire_alarm_pull.jpg" alt="Fire Alarm Pull"/><b>Fire Alarm Pull</b></div></td><td>Red box on the wall—pulling it warns the whole building.</td></tr>
+            <tr><td><div class="tool-cell"><img src="assets/u3_exit_sign.jpg" alt="EXIT Sign"/><b>EXIT Sign</b></div></td><td>Glows brightly to show the safest way outside.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-auto">
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Never park a car in front of a fire hydrant! Firefighters need fast access to water.</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> fire hydrant, smoke alarm, extinguisher, exit sign, drill</div>
+    
+    </div>
+    <div class="page-num left-num">59</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Staying Ready at Our School</div>
+      <div class="photo-card"><div class="ph-wrap" style="height:52mm;"><img src="assets/guam_school_post.jpg" alt="School & Community"/><span class="ph-badge">School & Community</span></div><div class="ph-cap">Schools and public buildings in Guam hold regular safety drills.</div></div>
+      <div class="box-soft airy-box mt-8">
+        <div class="box-title">Our 4 School Fire Drill Rules</div>
+        <ul class="check-list airy-list">
+          <li><b>Listen carefully</b> to your teacher when the bell rings.</li>
+          <li><b>Cover your mouth</b> with a handkerchief so you do not breathe smoke.</li>
+          <li><b>Walk fast—do not push or run</b> to the safe field outside.</li>
+          <li><b>Never go back</b> inside for bags or toys.</li>
+        </ul>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's School Walk:"/><div class="m-body"><b>Kame's School Walk:</b> Walk around your school hallway today! How many EXIT signs and fire extinguishers can you count?</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">60</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">6</span>
+      <h1>Community Helpers & Drills</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn how rescue teams, village leaders, and neighbors prepare for fires and typhoons.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/u3_gfd_rescue_guam.jpg" alt="GFD Rescue Team"/><span class="ph-badge">GFD Rescue Team</span></div><div class="ph-cap">Guam Fire rescue teams train by ocean and sky for emergencies.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/u3_flashlight.jpg" alt="Emergency Kit"/><span class="ph-badge">Emergency Kit</span></div><div class="ph-cap">Flashlights, batteries, and water help families when power goes out.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/hana.png" class="avatar av-kid" alt="Hana"/><div class="bubble b-coral"><span class="spk">Hana:</span> In Guam, we prepare for big typhoons as well as fires!</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-blue b-mascot"><span class="spk">Kame (Turtle):</span> Yes! Guam Homeland Security (GHS) sends weather alerts so families can get ready early.</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> rescue, typhoon, shelter, emergency kit, neighbor</div>
+    
+    </div>
+    <div class="page-num left-num">61</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Working Together Before &amp; After Disasters</div>
+      <div class="box-soft">
+        <div class="box-title">Who Helps Our Community Stay Prepared?</div>
+        <table class="tb-table mt-4">
+          <thead><tr><th style="width:38%;">Helpers</th><th>What They Do</th></tr></thead>
+          <tbody>
+            <tr><td><img src="assets/u3_gfd_rescue_guam.jpg" alt="GFD Rescue" class="tbl-thumb-sm"/><b>GFD Rescue</b></td><td style="vertical-align:middle;">Saves people from fires, rough seas, and storm damage.</td></tr>
+            <tr><td><img src="assets/u3_mayor_shelter.jpg" alt="Village Mayors" class="tbl-thumb-sm"/><b>Village Mayors</b></td><td style="vertical-align:middle;">Open safe storm shelters and check on older neighbors.</td></tr>
+            <tr><td><img src="assets/u3_typhoon_alert.jpg" alt="GHS / OCD" class="tbl-thumb-sm"/><b>GHS / OCD</b></td><td style="vertical-align:middle;">Shares typhoon Condition of Readiness (COR) warnings.</td></tr>
+            <tr><td><img src="assets/u3_flashlight.jpg" alt="Families" class="tbl-thumb-sm"/><b>Families</b></td><td style="vertical-align:middle;">Pack water, canned food, flashlights, and first-aid kits.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Family Check:"/><div class="m-body"><b>Ko'ko's Family Check:</b> Does your home have an emergency kit with water and a flashlight? Check with your family tonight!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">62</div>
+  </div>
+</section>
+
+<section class="spread p-fire">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Summarize</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">7</span>
+      <h1>Summary: Fire Safety Teamwork</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Put together everything we learned about how people protect our island from fires.</div>
+      <div class="photo-web">
+        <svg class="web-lines" viewBox="0 0 400 320" preserveAspectRatio="none">
+          <line x1="100" y1="80" x2="200" y2="160" stroke="#dc2626" stroke-width="3.2"/>
+          <line x1="300" y1="80" x2="200" y2="160" stroke="#0284c7" stroke-width="3.2"/>
+          <line x1="100" y1="240" x2="200" y2="160" stroke="#15803d" stroke-width="3.2"/>
+          <line x1="300" y1="240" x2="200" y2="160" stroke="#d97706" stroke-width="3.2"/>
+        </svg>
+        <div class="web-grid">
+          <div class="web-node wn-red">
+            <img src="assets/u3_dispatch_911.jpg" alt="E-911 Center"/>
+            <div class="wn-t">E-911 Center</div>
+            <div class="wn-s">Fast calls &amp; maps</div>
+          </div>
+          <div class="web-node wn-blue">
+            <img src="assets/u3_gfd_tamuning.jpg" alt="GFD Stations"/>
+            <div class="wn-t">GFD Stations (11)</div>
+            <div class="wn-s">24-hour firefighting</div>
+          </div>
+          <div class="web-node wn-green">
+            <img src="assets/u3_hydrant.jpg" alt="Town &amp; School"/>
+            <div class="wn-t">Town &amp; School</div>
+            <div class="wn-s">Hydrants, alarms, drills</div>
+          </div>
+          <div class="web-node wn-amber">
+            <img src="assets/u3_mayor_shelter.jpg" alt="Families &amp; Leaders"/>
+            <div class="wn-t">Families &amp; Leaders</div>
+            <div class="wn-s">Kits &amp; fire prevention</div>
+          </div>
+        </div>
+        <div class="web-hub">
+          <b>Safe Island</b>
+          <span>Protecting Our Lives</span>
+        </div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Fire safety is not only for firefighters—everyone has an important role!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> teamwork, prevention, network, quick action</div>
+    
+    </div>
+    <div class="page-num left-num">63</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 1: Fire Safety</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Part 1 Quick Review</div>
+      <div class="box-soft airy-box">
+        <div class="box-title">Can You Answer These 4 Questions?</div>
+        <ol class="check-list airy-list">
+          <li>What number do we call in Guam for a fire or medical emergency?</li>
+          <li>Why does Guam have 11 fire stations spread across the island?</li>
+          <li>How do firefighters get dressed and ready so quickly?</li>
+          <li>Name two fire safety tools you can find at school or on the street.</li>
+        </ol>
+      </div>
+      <div class="box-soft airy-box mt-8">
+        <div class="box-title">My Summary Sentence</div>
+        <p class="sm-p airy-p"><i>"To protect our island from fires, __________, __________, and __________ all work together."</i></p>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Next Part:"/><div class="m-body"><b>Kame's Next Part:</b> Awesome job on Part 1! Next, let's learn how police officers and neighbors protect us from accidents and crime!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">64</div>
+  </div>
+</section>
+
+<section class="spread p-police">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Explore</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">8</span>
+      <h1>At the Scene: Roads & Safety</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Look at busy roads in Guam and think about how we stay safe from traffic accidents and crime.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/marine_corps_drive.jpg" alt="Busy Route 1"/><span class="ph-badge">Busy Route 1</span></div><div class="ph-cap">Many cars drive fast on Route 1 (Marine Corps Drive) every day.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:44mm;"><img src="assets/u3_rainy_road.jpg" alt="Rainy Roads"/><span class="ph-badge">Rainy Roads</span></div><div class="ph-cap">Tropical rain makes roads slippery and hard to see.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/ken.png" class="avatar av-kid" alt="Ken"/><div class="bubble b-blue"><span class="spk">Ken:</span> Guam has lots of cars! When it rains hard, drivers have to slow down.</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Who keeps our roads and neighborhoods safe from accidents and crime?</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> traffic, accident, crosswalk, crime, police</div>
+    
+    </div>
+    <div class="page-num left-num">65</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 2: Police & Roads</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Part 2: Protecting Life from Accidents &amp; Crime</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:48mm;"><img src="assets/u3_crosswalk.jpg" alt="Crosswalk"/><span class="ph-badge">Crosswalk</span></div><div class="ph-cap">Crosswalks and traffic signals help walkers cross safely.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:48mm;"><img src="assets/u3_police_car.jpg" alt="Patrol Car"/><span class="ph-badge">Patrol Car</span></div><div class="ph-cap">Police patrol cars watch over roads, shops, and homes.</div></div>
+      </div>
+      <div class="box-soft airy-box mt-8">
+        <div class="box-title">Where Can Accidents Happen?</div>
+        <ul class="check-list airy-list">
+          <li><b>Busy intersections</b> where many cars turn at once.</li>
+          <li><b>Parking lots</b> outside supermarkets where cars back up.</li>
+          <li><b>Dark streets</b> at night or in heavy tropical rain.</li>
+        </ul>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Question:"/><div class="m-body"><b>Kame's Question:</b> Have you seen a spot near your home where cars drive fast? Let's investigate how police keep us safe!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">66</div>
+  </div>
+</section>
+
+<section class="spread p-police">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">9</span>
+      <h1>When an Accident Happens</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn how police officers, medics, and hospitals team up when a traffic accident happens.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_police_lights.jpg" alt="Scene Safety"/><span class="ph-badge">Scene Safety</span></div><div class="ph-cap">Blue flashing lights warn other drivers to slow down.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:43mm;"><img src="assets/u3_traffic_police.jpg" alt="Traffic Control"/><span class="ph-badge">Traffic Control</span></div><div class="ph-cap">Officers direct cars safely around the accident area.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/mina.png" class="avatar av-kid" alt="Mina"/><div class="bubble b-blue"><span class="spk">Mina:</span> Police officers arrive fast to stop other cars from crashing!</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> And paramedics take anyone who is hurt straight to the hospital!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> traffic control, paramedic, hospital, report, witness</div>
+    
+    </div>
+    <div class="page-num left-num">67</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 2: Police & Roads</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Step-by-Step Accident Response</div>
+      <div class="photo-card"><div class="ph-wrap" style="height:48mm;"><img src="assets/guam_hospital.jpg" alt="Guam Memorial Hospital"/><span class="ph-badge">Guam Memorial Hospital</span></div><div class="ph-cap">Guam Memorial Hospital (GMH) in Tamuning treats injured people 24 hours a day.</div></div>
+      <div class="timeline-box airy-tl mt-6">
+        <div class="tl-step airy-step"><b>1. Call 911:</b> Drivers or witnesses report the accident and location.</div>
+        <div class="tl-step airy-step"><b>2. Help the Hurt:</b> GFD ambulance medics give first aid and drive to GMH.</div>
+        <div class="tl-step airy-step"><b>3. Guide Traffic:</b> Police officers direct cars and keep the road safe.</div>
+        <div class="tl-step airy-step"><b>4. Check Why:</b> Police check what caused the crash to prevent future accidents.</div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-warn"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Tip:"/><div class="m-body"><b>Ko'ko's Tip:</b> Always step aside safely when you hear a police or ambulance siren!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">68</div>
+  </div>
+</section>
+
+<section class="spread p-police">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">10</span>
+      <h1>The Work of Police Officers</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Discover the different jobs of the Guam Police Department (GPD) and its 4 precincts.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:38mm;"><img src="assets/u3_gpd_hq.jpg" alt="GPD Headquarters"/><span class="ph-badge">GPD Headquarters</span></div><div class="ph-cap">Guam Police Department Headquarters leads island safety.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:38mm;"><img src="assets/u3_tumon_police.jpg" alt="Tumon Precinct"/><span class="ph-badge">Tumon Precinct</span></div><div class="ph-cap">Tumon Police Station protects both residents and visitors.</div></div>
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="photo-card"><div class="ph-wrap" style="height:32mm;"><img src="assets/u3_police_radio.jpg" alt="Police Radio"/><span class="ph-badge">Police Radio</span></div><div class="ph-cap">Radios link patrol cars to dispatchers.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:32mm;"><img src="assets/u3_crime_lab.jpg" alt="Finding Clues"/><span class="ph-badge">Finding Clues</span></div><div class="ph-cap">Investigators check clues to solve crimes.</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Guam Police Department (GPD), precinct, patrol, clue, badge</div>
+    
+    </div>
+    <div class="page-num left-num">69</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 2: Police & Roads</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">4 GPD Precincts Protecting Guam</div>
+      <div class="flex-row" style="align-items:stretch;">
+        <div class="svg-map-frame" style="width:66mm; height:94mm; flex-shrink:0;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#94a3b8" stroke-width="3.2" stroke-dasharray="5,3"/>
+  
+              <circle cx="255" cy="115" r="7.5" fill="#1d4ed8" stroke="#fff" stroke-width="2"/>
+              <rect x="270" y="102" width="120" height="22" rx="5" fill="#fff" stroke="#1d4ed8" stroke-width="1.6"/>
+              <text x="330" y="117" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">Dededo Precinct</text>
+
+              <circle cx="200" cy="184" r="7.5" fill="#1d4ed8" stroke="#fff" stroke-width="2"/>
+              <rect x="14" y="138" width="136" height="22" rx="5" fill="#fff" stroke="#1d4ed8" stroke-width="1.6"/>
+              <line x1="200" y1="184" x2="150" y2="149" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="82" y="153" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">Tumon-Tamuning</text>
+
+              <circle cx="164" cy="215" r="7.5" fill="#1d4ed8" stroke="#fff" stroke-width="2"/>
+              <rect x="14" y="204" width="124" height="22" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+              <line x1="164" y1="215" x2="138" y2="215" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="76" y="219" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">Hagatna / HQ</text>
+
+              <circle cx="88" cy="316" r="7.5" fill="#1d4ed8" stroke="#fff" stroke-width="2"/>
+              <rect x="16" y="346" width="116" height="22" rx="5" fill="#fff" stroke="#1d4ed8" stroke-width="1.6"/>
+              <line x1="88" y1="316" x2="74" y2="346" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+              <text x="74" y="361" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">Agat Precinct</text>
+            
+  <g transform="translate(346, 446)">
+    <circle cx="0" cy="0" r="22" fill="#ffffff" fill-opacity="0.94" stroke="#0284c7" stroke-width="1.5"/>
+    <polygon points="0,-15 4,-2 0,-5 -4,-2" fill="#dc2626"/>
+    <polygon points="0,15 4,2 0,5 -4,2" fill="#64748b"/>
+    <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  </g>
+</svg>
+        </div>
+        <div class="side-narrow" style="gap:2.5mm;">
+          <div class="box-soft">
+            <div class="box-title">Main Police Jobs</div>
+            <ul class="check-list">
+              <li><b>Patrol:</b> Drive and walk around villages day and night.</li>
+              <li><b>Traffic:</b> Stop speeding and check seat belts.</li>
+              <li><b>Investigate:</b> Solve crimes and return stolen items.</li>
+              <li><b>Teach:</b> Visit schools to share safety rules.</li>
+            </ul>
+          </div>
+          <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Four precincts—Dededo, Tumon-Tamuning, Hagatna, and Agat—cover the whole island!</div></div>
+        </div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Note:"/><div class="m-body"><b>Kame's Note:</b> Police officers also welcome tourists in Tumon and help lost visitors find their way!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">70</div>
+  </div>
+</section>
+
+<section class="spread p-police">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Investigate</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">11</span>
+      <h1>Keeping Our Neighborhood Safe</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Learn how neighbors, parents, and road signs work together to prevent crime and accidents.</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/u3_neighborhood_watch.jpg" alt="Neighborhood Watch"/><span class="ph-badge">Neighborhood Watch</span></div><div class="ph-cap">Neighborhood Watch signs show that neighbors look out for each other.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:42mm;"><img src="assets/u3_crossing_help.jpg" alt="Safe Crossing"/><span class="ph-badge">Safe Crossing</span></div><div class="ph-cap">Crossing helpers guide children safely across busy roads.</div></div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/leo.png" class="avatar av-kid" alt="Leo"/><div class="bubble b-green"><span class="spk">Leo:</span> I saw a Neighborhood Watch sign in my village! What does it mean?</div></div>
+        <div class="bubble-row"><img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/><div class="bubble b-blue b-mascot"><span class="spk">Kame (Turtle):</span> It means families watch over their street and report anything unsafe to GPD!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Neighborhood Watch, speed limit, seat belt, bright clothes</div>
+    
+    </div>
+    <div class="page-num left-num">71</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Part 2: Police & Roads</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Smart Rules for Roads, Parking Lots &amp; Night</div>
+      <div class="grid-2">
+        <div class="photo-card"><div class="ph-wrap" style="height:36mm;"><img src="assets/u3_speed_sign.jpg" alt="Speed Sign"/><span class="ph-badge">Speed Sign</span></div><div class="ph-cap">Speed limit signs remind drivers to slow down in school zones.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:36mm;"><img src="assets/u3_seat_belt.jpg" alt="Seat Belt Rule"/><span class="ph-badge">Seat Belt Rule</span></div><div class="ph-cap">Always buckle your seat belt every time you ride in a car!</div></div>
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="photo-card"><div class="ph-wrap" style="height:34mm;"><img src="assets/u3_parking_lot.jpg" alt="Parking Lot Safety"/><span class="ph-badge">Parking Lot Safety</span></div><div class="ph-cap">Hold an adult's hand in busy store parking lots.</div></div>
+        <div class="photo-card"><div class="ph-wrap" style="height:34mm;"><img src="assets/u3_night_street.jpg" alt="Night Visibility"/><span class="ph-badge">Night Visibility</span></div><div class="ph-cap">Streetlights and bright clothes help drivers see you at night.</div></div>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-activity"><img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Reminder:"/><div class="m-body"><b>Ko'ko's Reminder:</b> Click it every trip! In Guam, everyone in the car must wear a seat belt.</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">72</div>
+  </div>
+</section>
+
+<section class="spread p-police">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Summarize</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">12</span>
+      <h1>How People Keep Us Safe</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Compare how firefighters, police officers, and community members all protect our island.</div>
+      <table class="tb-table">
+        <thead>
+          <tr>
+            <th style="width:32%;">Group</th>
+            <th style="width:34%;">Main Work</th>
+            <th style="width:34%;">How They Work With Others</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="assets/u3_firefighter_hose.jpg" alt="Firefighters (GFD)" style="width:100%;height:22mm;object-fit:cover;border-radius:5px;display:block;margin-bottom:4px;border:1px solid #cbd5e1;"/><b>Firefighters (GFD)</b></td>
+            <td>Stop fires, rescue people, drive ambulances.</td>
+            <td>Get alerts from 911; team up with police and hospitals.</td>
+          </tr>
+          <tr>
+            <td><img src="assets/u3_police_car.jpg" alt="Police (GPD)" style="width:100%;height:22mm;object-fit:cover;border-radius:5px;display:block;margin-bottom:4px;border:1px solid #cbd5e1;"/><b>Police (GPD)</b></td>
+            <td>Patrol villages, guide traffic, stop crime.</td>
+            <td>Work with 911, village mayors, and Neighborhood Watch.</td>
+          </tr>
+          <tr>
+            <td><img src="assets/u3_crossing_help.jpg" alt="Community &amp; School" style="width:100%;height:22mm;object-fit:cover;border-radius:5px;display:block;margin-bottom:4px;border:1px solid #cbd5e1;"/><b>Community &amp; School</b></td>
+            <td>Hold safety drills, watch streets, follow rules.</td>
+            <td>Call 911 quickly and keep hydrants and roads clear.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row"><img src="assets/hana.png" class="avatar av-kid" alt="Hana"/><div class="bubble b-coral"><span class="spk">Hana:</span> Both GFD and GPD work 24 hours a day—even on weekends and holidays!</div></div>
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> And they BOTH connect through one number: <b>911</b>!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> protect, 24 hours, cooperation, community, safe</div>
+    
+    </div>
+    <div class="page-num left-num">73</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 3 Summary</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Unit 3 Quick Check</div>
+      <div class="box-soft airy-box">
+        <div class="box-title">Fill in the Blanks!</div>
+        <ol class="check-list airy-list">
+          <li>In Guam, we call ( ________ ) for fire, ambulance, or police.</li>
+          <li>Guam Fire Department has ( ________ ) fire stations across the island.</li>
+          <li>Guam Police Department has ( ________ ) precincts to patrol villages.</li>
+          <li>( ________________ ) signs show neighbors watching out for each other.</li>
+          <li>Everyone riding in a car in Guam must buckle their ( ________ ).</li>
+        </ol>
+      </div>
+      <div class="box-soft airy-box mt-8">
+        <div class="box-title">Say "Thank You" in English &amp; Chamorro</div>
+        <p class="sm-p airy-p"><b>"Thank you for keeping Guam safe!"</b><br/>
+        <b>"Si Yu'os Ma'ase'!"</b> (Thank you in Chamorro)</p>
+      </div>
+      <div class="mt-auto">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Praise:"/><div class="m-body"><b>Kame's Praise:</b> Great work! Turn the page to make your very own Safety Action Plan!</div></div>
+      </div>
+    
+    </div>
+    <div class="page-num right-num">74</div>
+  </div>
+</section>
+
+<section class="spread p-action">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 3: Protecting Our Life</span>
+      <span class="step-pill">Step: Take Action</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">13</span>
+      <h1>What We Can Do to Stay Safe</h1>
+    </div>
+    <div class="page-body">
+      
+      <div class="goal-box"><b>Goal:</b> Think about what Grade 3 students can do every day to stay safe at home, at school, and outside.</div>
+      <div class="summary-cards airy-cards">
+        <div class="sum-c airy-sum sc-red">
+          <b>1. Fire Safety at Home:</b> Never play with matches or stoves. Know two ways out of your house!
+        </div>
+        <div class="sum-c airy-sum sc-blue">
+          <b>2. Road &amp; Parking Lot Safety:</b> Buckle your seat belt, look left-right-left, and hold an adult's hand in parking lots.
+        </div>
+        <div class="sum-c airy-sum sc-teal">
+          <b>3. Typhoon &amp; Disaster Safety:</b> Join school drills seriously and check your family's water and flashlight kit.
+        </div>
+        <div class="sum-c airy-sum sc-amber">
+          <b>4. Stranger &amp; Town Safety:</b> Stay with friends or adults, walk on bright streets, and tell a trusted adult if you feel unsafe.
+        </div>
+      </div>
+      <div class="stack-sm mt-8">
+        <div class="bubble-row"><img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/><div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Even 3rd graders can be Safety Heroes every single day!</div></div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> pledge, safety hero, habit, trusted adult, action</div>
+    
+    </div>
+    <div class="page-num left-num">75</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Unit 3 Action</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Activity: My Guam Safety Pledge Card</div>
+      <div class="pledge-card">
+        <div class="pledge-hdr">MY SAFETY HERO PLEDGE &nbsp;—&nbsp; Name: ______________________</div>
+        <div class="pledge-body">
+          <p><b>1. For Fire Safety, I will:</b> ___________________________________________</p>
+          <p><b>2. For Road Safety, I will:</b> ___________________________________________</p>
+          <p><b>3. For Typhoon Safety, I will:</b> ________________________________________</p>
+          <p><b>4. My Emergency Number in Guam is:</b> _________________________________</p>
+          <p><b>5. My Thank-You Message to Safety Workers:</b> ___________________________</p>
+          <p>_____________________________________________________________________</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge"><img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Next Adventure (Unit 4):"/><div class="m-body"><b>Kame's Next Adventure (Unit 4):</b> Amazing job on Unit 3! Next, let's travel back in time and explore how life in Guam has changed over the years!</div></div>
+      </div>
+      <div class="credits-box mt-auto">
+        <b>Sources &amp; Credits:</b> Guam Fire Department (GFD); Guam Police Department (GPD); Guam Homeland Security / Office of Civil Defense (GHS/OCD); Guam Memorial Hospital Authority. Real photographs from DVIDS / U.S. DoD Public Domain and Wikimedia Commons (CC BY / CC BY-SA). Blank Guam map: Tsunagu Blank Map (freemap.jp GU001).
+      </div>
+    
+    </div>
+    <div class="page-num right-num">76</div>
+  </div>
+</section>
+
+</body>
+</html>

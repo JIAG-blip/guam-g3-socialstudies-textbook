@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 2 Professional Worksheets (p.33–48)</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans JP', 'Noto Sans', 'Hiragino Sans', Arial, sans-serif;
+  color: #0f172a;
+  background: #e2e8f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.sheet {
+  width: 210mm;
+  height: 297mm;
+  padding: 8.5mm 11mm 8mm 11mm;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.sheet:last-child { page-break-after: auto; break-after: auto; }
+
+/* Header */
+.ws-header {
+  border-bottom: 2.2px solid #c2410c;
+  padding-bottom: 2.5mm;
+  margin-bottom: 3mm;
+}
+.ws-meta-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+}
+.unit-badge {
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 9pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 12px;
+}
+.tb-ref {
+  font-size: 9.2pt;
+  font-weight: 800;
+  color: #9a3412;
+  background: #fff7ed;
+  border: 1.2px solid #fdba74;
+  padding: 1.5px 9px;
+  border-radius: 10px;
+}
+.ws-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2.2mm;
+}
+.ws-num-box {
+  width: 38px;
+  height: 38px;
+  background: #c2410c;
+  color: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.ws-tag { font-size: 7.5pt; font-weight: 700; opacity: 0.9; }
+.ws-n { font-size: 15pt; font-weight: 900; }
+.ws-titles { flex: 1; }
+.ws-titles h1 {
+  font-size: 14.5pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+}
+.ws-title-jp {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 1px;
+}
+.student-info {
+  width: 52mm;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 9.2pt;
+  font-weight: 700;
+}
+.si-row { display: flex; align-items: flex-end; gap: 4px; }
+.si-line { flex: 1; border-bottom: 1.2px solid #334155; height: 14px; }
+
+.goal-strip {
+  background: #fff7ed;
+  border-left: 4px solid #c2410c;
+  padding: 4.5px 9px;
+  border-radius: 0 6px 6px 0;
+  font-size: 10pt;
+  line-height: 1.32;
+}
+.goal-jp { font-size: 9.2pt; color: #475569; }
+
+/* Body */
+.ws-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2.6mm;
+}
+
+/* English Support Word Bank */
+.wb-box {
+  background: #f0fdfa;
+  border: 1.4px solid #0f766e;
+  border-radius: 8px;
+  padding: 5px 9px;
+}
+.wb-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+.wb-badge {
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 8pt;
+  font-weight: 800;
+  padding: 1.5px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.3px;
+}
+.wb-lbl {
+  font-size: 9.2pt;
+  font-weight: 800;
+  color: #115e59;
+}
+.wb-list { display: flex; flex-wrap: wrap; gap: 4.5px 6px; }
+.wb-pill {
+  background: #ffffff;
+  border: 1px solid #99f6e4;
+  border-radius: 14px;
+  padding: 2px 8px;
+  font-size: 9.8pt;
+  line-height: 1.25;
+}
+.wb-kata { color: #0f766e; font-size: 8.8pt; font-weight: 600; }
+.wb-jp { color: #475569; font-size: 9pt; }
+
+/* Question Headers */
+.q-hdr {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-top: 0.5mm;
+}
+.q-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 10.5pt;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.q-titles { flex: 1; }
+.q-en { font-size: 10.5pt; font-weight: 800; color: #0f172a; line-height: 1.25; }
+.q-jp { font-size: 9.2pt; color: #475569; line-height: 1.25; }
+
+/* Tables */
+.ws-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+.ws-table th, .ws-table td {
+  border: 1.3px solid #475569;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.35;
+}
+.ws-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+.th-jp { font-size: 8.8pt; font-weight: 600; color: #475569; }
+
+/* Sentence Frames & Write-in Boxes */
+.frame-box {
+  background: #f8fafc;
+  border: 1.3px solid #94a3b8;
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.box-sub-hdr {
+  font-size: 9.5pt;
+  font-weight: 800;
+  color: #0f766e;
+  border-bottom: 1px dashed #cbd5e1;
+  padding-bottom: 3px;
+  margin-bottom: 5px;
+}
+.sent-frame { font-size: 10.5pt; line-height: 1.5; color: #0f172a; }
+.jp-sub { font-size: 9pt; color: #475569; line-height: 1.25; margin-top: 1px; }
+.jp-xs { font-size: 9pt; color: #475569; line-height: 1.25; }
+.jp-sm { font-size: 9.2pt; color: #475569; line-height: 1.25; margin-top: 1px; }
+.jp-inline { font-size: 9pt; color: #475569; font-weight: 400; }
+
+.blank {
+  display: inline-block;
+  border-bottom: 1.4px solid #334155;
+  vertical-align: -2px;
+  height: 15px;
+}
+.w-sm { width: 20mm; }
+.w-md { width: 34mm; }
+.w-lg { width: 52mm; }
+.w-xl { width: 72mm; }
+.w-line {
+  width: 100%;
+  border-bottom: 1.3px solid #64748b;
+}
+
+.mt-4 { margin-top: 1.8mm; }
+.mt-5 { margin-top: 2.2mm; }
+.mt-6 { margin-top: 2.8mm; }
+
+/* Grids & Cards */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.2mm; }
+.flex-row { display: flex; gap: 3.5mm; }
+.flex-1 { flex: 1; }
+
+.card-ws {
+  border: 1.3px solid #64748b;
+  border-radius: 8px;
+  padding: 6px 9px;
+  background: #ffffff;
+}
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10pt;
+  margin-bottom: 3px;
+}
+.letter-badge {
+  background: #c2410c;
+  color: #ffffff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9.5pt;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.check-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2.8mm; }
+.chk-card {
+  border: 1.2px solid #94a3b8;
+  border-radius: 7px;
+  padding: 5.5px 8px;
+  background: #ffffff;
+  font-size: 10pt;
+  line-height: 1.3;
+}
+.chk {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  border: 1.6px solid #0f172a;
+  border-radius: 2.5px;
+  margin-right: 6px;
+  vertical-align: -2px;
+  background: #ffffff;
+}
+.chk-line { font-size: 10pt; line-height: 1.45; }
+
+/* Supply Flow Diagram (WS 3) */
+.flow-row { display: flex; align-items: center; gap: 2mm; }
+.flow-step {
+  flex: 1;
+  border: 1.4px solid #0369a1;
+  border-radius: 8px;
+  padding: 5px 6px;
+  background: #f0f9ff;
+  text-align: center;
+}
+.fs-num {
+  display: inline-block;
+  background: #0369a1;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 800;
+  padding: 1px 7px;
+  border-radius: 10px;
+  margin-bottom: 2px;
+}
+.fs-title { font-size: 9.8pt; font-weight: 800; color: #0f172a; }
+.fs-blank {
+  height: 9mm;
+  background: #ffffff;
+  border: 1.2px dashed #0369a1;
+  border-radius: 5px;
+  margin: 3px 0;
+}
+.flow-arr { font-size: 14pt; font-weight: 900; color: #0369a1; flex-shrink: 0; }
+
+.guam-map-box {
+  border: 1.5px solid #475569;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e0f2fe;
+  flex-shrink: 0;
+}
+
+/* Bar Chart Panel (WS 4) */
+.chart-panel {
+  border: 1.3px solid #64748b;
+  border-radius: 8px;
+  padding: 5px 8px;
+  background: #ffffff;
+  height: 49mm;
+}
+
+/* KPI Fact Cards (WS 5) */
+.kpi-card {
+  border: 1.4px solid #c2410c;
+  border-radius: 8px;
+  padding: 7px 10px;
+  background: #fff7ed;
+}
+.kpi-lbl { font-size: 9.5pt; font-weight: 800; color: #9a3412; margin-bottom: 3px; }
+.kpi-val { font-size: 11.5pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+
+/* Role-Play Box (WS 6) */
+.roleplay-box {
+  border: 1.4px solid #0f766e;
+  border-radius: 8px;
+  padding: 7px 10px;
+  background: #f0fdfa;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.rp-row { display: flex; align-items: center; gap: 8px; }
+.rp-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.2);
+  flex-shrink: 0;
+}
+.rp-bub {
+  flex: 1;
+  border-radius: 8px;
+  padding: 5px 9px;
+  font-size: 10pt;
+  line-height: 1.38;
+  border: 1.2px solid #94a3b8;
+}
+.rp-b1 { background: #ffffff; border-color: #0f766e; }
+.rp-b2 { background: #fffbeb; border-color: #d97706; }
+
+/* Produce Grid (WS 7) */
+.produce-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.8mm; }
+.prod-item {
+  border: 1.2px solid #15803d;
+  border-radius: 7px;
+  padding: 5px 8px;
+  background: #f0fdf4;
+  font-size: 10pt;
+}
+
+/* Web Diagram & Job Encyclopedia Card (WS 8) */
+.web-box {
+  border: 1.3px solid #64748b;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 4px 6px;
+  height: 41mm;
+}
+.ency-card {
+  border: 2px solid #c2410c;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.ency-bar {
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 10pt;
+  font-weight: 800;
+  padding: 5px 10px;
+  letter-spacing: 0.3px;
+}
+.ency-body {
+  display: flex;
+  gap: 4mm;
+  padding: 8px 10px;
+}
+.ency-draw {
+  width: 56mm;
+  height: 62mm;
+  border: 1.6px dashed #64748b;
+  border-radius: 8px;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-shrink: 0;
+}
+.box-hint { font-size: 9.2pt; color: #64748b; font-weight: 700; line-height: 1.4; }
+.ency-form { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+
+/* Mascot Tip Box */
+.tip-box {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-radius: 8px;
+  padding: 5.5px 9px;
+  margin-top: auto;
+}
+.tip-bird { background: #fffbeb; border: 1.4px solid #d97706; }
+.tip-turtle { background: #f0f9ff; border: 1.4px solid #0284c7; }
+.tip-av {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.6px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.22);
+  flex-shrink: 0;
+}
+.tip-txt { font-size: 9.8pt; line-height: 1.3; flex: 1; }
+.tip-name { font-weight: 800; color: #0f172a; }
+
+/* Footer */
+.ws-footer { margin-top: 2.5mm; }
+.refl-box {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1.4px solid #475569;
+  border-radius: 8px;
+  padding: 5.5px 9px;
+  background: #f8fafc;
+}
+.refl-av {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.6px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.22);
+  flex-shrink: 0;
+}
+.refl-main { flex: 1; }
+.refl-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 9.4pt;
+  line-height: 1.28;
+  margin-bottom: 2px;
+}
+.stars { font-weight: 800; color: #b45309; white-space: nowrap; }
+.foot-note {
+  text-align: right;
+  font-size: 8.8pt;
+  color: #475569;
+  margin-top: 2mm;
+}
+
+/* Screen Toolbar */
+@media screen {
+  body { background: #cbd5e1; padding: 54px 0 32px 0; }
+  .sheet { margin: 0 auto 22px auto; box-shadow: 0 8px 24px rgba(15,23,42,0.2); border-radius: 4px; }
+  .viewer-bar {
+    position: fixed; top: 0; left: 0; right: 0; height: 44px;
+    background: #0f172a; color: #f8fafc; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 16px; z-index: 9999; font-size: 13px;
+  }
+  .viewer-bar .v-nav { display: flex; gap: 5px; }
+  .viewer-bar .v-nav a {
+    color: #e2e8f0; text-decoration: none; background: #1e293b; padding: 3px 8px;
+    border-radius: 4px; font-size: 11.5px; font-weight: 700;
+  }
+  .viewer-bar .v-nav a:hover { background: #c2410c; color: #fff; }
+  .viewer-bar .v-btn {
+    background: #ea580c; color: #fff; border: none; border-radius: 5px;
+    padding: 5px 12px; font-weight: 700; font-size: 12px; cursor: pointer;
+  }
+}
+@media print {
+  .viewer-bar { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; }
+  .sheet { margin: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+}
+</style>
+</head>
+<body>
+<div class="viewer-bar">
+      <div><b>Grade 3 Social Studies — Guam Edition Unit 2 Worksheets (p.33–48)</b></div>
+      <div class="v-nav"><a href="#ws-1">U2-1</a><a href="#ws-2">U2-2</a><a href="#ws-3">U2-3</a><a href="#ws-4">U2-4</a><a href="#ws-5">U2-5</a><a href="#ws-6">U2-6</a><a href="#ws-7">U2-7</a><a href="#ws-8">U2-8</a></div>
+      <button class="v-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+<section id="ws-1" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.33–34</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">1</span></div>
+      <div class="ws-titles">
+        <h1>Comparing 3 Supermarkets in Guam</h1>
+        <div class="ws-title-jp">3つのスーパーマーケットをくらべよう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Compare three supermarkets in Guam and explain how each store helps shoppers. <span class="goal-jp">（グアムの3つのスーパーをくらべて、それぞれのお店の工夫を見つけよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>supermarket</b> <span class="wb-kata">[スーパーマーケット]</span> <span class="wb-jp">スーパー</span></span><span class="wb-pill"><b>customer</b> <span class="wb-kata">[カスタマー]</span> <span class="wb-jp">お客さん</span></span><span class="wb-pill"><b>produce</b> <span class="wb-kata">[プロジュース]</span> <span class="wb-jp">野菜・くだもの</span></span><span class="wb-pill"><b>seafood</b> <span class="wb-kata">[シーフード]</span> <span class="wb-jp">魚介類</span></span><span class="wb-pill"><b>employment</b> <span class="wb-kata">[エンプロイメント]</span> <span class="wb-jp">雇用・仕事</span></span><span class="wb-pill"><b>eco-bag</b> <span class="wb-kata">[エコバッグ]</span> <span class="wb-jp">マイバッグ</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Compare 3 supermarkets in Guam! Fill in the table using Textbook p.33–34.</div><div class="q-jp">教科書p.33–34を見て、グアムの3つのスーパーの特徴を表にまとめましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:24%;">Store Name<br/><span class="th-jp">お店の名前</span></th>
+            <th style="width:28%;">Started / Locations<br/><span class="th-jp">歴史・場所</span></th>
+            <th style="width:48%;">Special Items &amp; Good Ideas<br/><span class="th-jp">とくちょう・お客さんへの工夫</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="height:19mm;">
+            <td><b>Pay-Less</b><br/><span class="jp-xs">ペイレス</span></td>
+            <td>Started in <b>1950</b>.<br/>____ stores on Guam.</td>
+            <td></td>
+          </tr>
+          <tr style="height:19mm;">
+            <td><b>Happy Mart</b><br/><span class="jp-xs">ハッピーマート</span></td>
+            <td>Barrigada &amp; large<br/>____________ store.</td>
+            <td></td>
+          </tr>
+          <tr style="height:19mm;">
+            <td><b>Village of Donki</b><br/><span class="jp-xs">ドンキ</span></td>
+            <td>Opened April 25, <b>2024</b>.<br/>About ____ new jobs!</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Speak & Write in English! Tell your partner about your family's favorite supermarket.</div><div class="q-jp">英語で話して書いてみよう！自分の家族がよく行くスーパーを友だちに紹介しましょう。</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">1. My family often shops at <span class="blank w-lg"></span>.</div>
+        <div class="jp-sub">わたしの家族はよく＿＿＿＿＿で買い物をします。</div>
+        <div class="sent-frame mt-6">2. We buy <span class="blank w-md"></span> and <span class="blank w-md"></span> there.</div>
+        <div class="jp-sub">そこで＿＿＿＿＿と＿＿＿＿＿を買います。</div>
+        <div class="sent-frame mt-6">3. I like this store because <span class="blank w-xl"></span>.</div>
+        <div class="jp-sub">このお店が好きな理由は＿＿＿＿＿だからです。</div>
+      </div>
+
+      <div class="tip-box tip-bird">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><span class="tip-name">Ko'ko' (Bird):</span> Ask your partner: 'Which supermarket do you visit most?' Write their store: _______________<div class="jp-sm">友だちに『どこのスーパーによく行く？』と英語で聞いて、お店の名前を書いてみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Why do Guam's supermarkets sell different kinds of food? <span class="jp-inline">（グアムのスーパーによって売っている品物がちがうのはなぜですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 1 / 8 &nbsp;|&nbsp; Textbook p.33–34</div>
+  </footer>
+</section>
+
+<section id="ws-2" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.35–36</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">2</span></div>
+      <div class="ws-titles">
+        <h1>Store Strategies & Inside the Backyard</h1>
+        <div class="ws-title-jp">お店の工夫とバックヤードたんけん</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Discover how supermarket workers prepare food and make shopping easy. <span class="goal-jp">（お店の売場やバックヤードの工夫を見つけて、英語で説明しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>backyard</b> <span class="wb-kata">[バックヤード]</span> <span class="wb-jp">お店のうら側</span></span><span class="wb-pill"><b>temperature control</b> <span class="wb-kata">[テンペラチャー・コントロール]</span> <span class="wb-jp">温度管理</span></span><span class="wb-pill"><b>price tag</b> <span class="wb-kata">[プライスタグ]</span> <span class="wb-jp">ねふだ</span></span><span class="wb-pill"><b>multilingual</b> <span class="wb-kata">[マルチリンガル]</span> <span class="wb-jp">多言語の</span></span><span class="wb-pill"><b>order</b> <span class="wb-kata">[オーダー]</span> <span class="wb-jp">注文・発注</span></span><span class="wb-pill"><b>fresh</b> <span class="wb-kata">[フレッシュ]</span> <span class="wb-jp">新鮮な</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Inside the Backyard! Match each job (A–D) to what workers do, then write WHY it helps shoppers.</div><div class="q-jp">バックヤードと売場の工夫！記号（A〜D）を選び、「なぜその工夫をするのか」を書きましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="card-ws">
+          <div class="card-top"><span class="letter-badge">A</span> <b>Cold Storage / 冷蔵庫・温度管理</b></div>
+          <div class="jp-sub">What workers do: Keep fish, meat, and milk cold.</div>
+          <div class="sent-frame mt-4">Why? To keep food <span class="blank w-md"></span> and safe.</div>
+        </div>
+        <div class="card-ws">
+          <div class="card-top"><span class="letter-badge">B</span> <b>Cut &amp; Pack / 切る・パックづめ</b></div>
+          <div class="jp-sub">What workers do: Cut fruit and pack small &amp; big trays.</div>
+          <div class="sent-frame mt-4">Why? So shoppers can <span class="blank w-md"></span> easily.</div>
+        </div>
+        <div class="card-ws">
+          <div class="card-top"><span class="letter-badge">C</span> <b>Order PC / パソコンで発注</b></div>
+          <div class="jp-sub">What workers do: Check how many items sold today.</div>
+          <div class="sent-frame mt-4">Why? So popular items don't <span class="blank w-md"></span>.</div>
+        </div>
+        <div class="card-ws">
+          <div class="card-top"><span class="letter-badge">D</span> <b>Multilingual Signs / 多言語の表示</b></div>
+          <div class="jp-sub">What workers do: Write signs in EN, JP, and Korean.</div>
+          <div class="sent-frame mt-4">Why? So <span class="blank w-md"></span> can read easily.</div>
+        </div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Look at a supermarket floor! Check (✓) 3 smart store ideas you saw in Textbook p.35–36.</div><div class="q-jp">教科書p.35–36を見て、お店の売場にある「すごい工夫」を3つ選んで ✓ をつけましょう。</div></div></div>
+      <div class="check-grid-2">
+        <div class="chk-card"><span class="chk"></span><b>Bright colors &amp; neat shelves</b><div class="jp-xs">明るい照明ときれいな陳列</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Big, clear price tags</b><div class="jp-xs">大きくて見やすい値札</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Cold cases for fresh food</b><div class="jp-xs">生鮮食品を冷やす冷蔵ケース</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Shuttle bus &amp; food hall</b><div class="jp-xs">シャトルバスやフードホール</div></div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">3</span><div class="q-titles"><div class="q-en">Write in English! Which worker's job surprised you most?</div><div class="q-jp">英語で書いてみよう！いちばんおどろいたお店の人の仕事はどれですか？</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">I was surprised that store workers <span class="blank w-xl"></span>.</div>
+        <div class="w-line" style="height:8.5mm;"></div>
+        <div class="jp-sub">お店の人が＿＿＿＿＿していることにおどろきました。</div>
+      </div>
+
+      <div class="tip-box tip-turtle">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><span class="tip-name">Kame (Turtle):</span> Useful English verbs: wash (あらう), cut (切る), pack (つめる), check (確かめる), help (助ける)!<div class="jp-sm">使える英語の動詞：wash, cut, pack, check, help を使って文を書いてみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What would happen if workers did not check temperatures or orders? <span class="jp-inline">（もし温度管理や発注をしなかったら、どうなると思いますか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 2 / 8 &nbsp;|&nbsp; Textbook p.35–36</div>
+  </footer>
+</section>
+
+<section id="ws-3" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.37–38</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">3</span></div>
+      <div class="ws-titles">
+        <h1>Where Does Our Food Come From?</h1>
+        <div class="ws-title-jp">グアム港と輸入（食べ物はどこから？）</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Trace how food arrives at the Port of Guam and travels to supermarkets. <span class="goal-jp">（食べ物がグアム港からスーパーへ届くまでの道のりを地図と図でたしかめよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>import</b> <span class="wb-kata">[インポート]</span> <span class="wb-jp">輸入（ゆにゅう）</span></span><span class="wb-pill"><b>Port of Guam</b> <span class="wb-kata">[ポート・オブ・グアム]</span> <span class="wb-jp">グアム港</span></span><span class="wb-pill"><b>container ship</b> <span class="wb-kata">[コンテナ・シップ]</span> <span class="wb-jp">コンテナ船</span></span><span class="wb-pill"><b>cargo truck</b> <span class="wb-kata">[カーゴ・トラック]</span> <span class="wb-jp">貨物トラック</span></span><span class="wb-pill"><b>Route 1</b> <span class="wb-kata">[ルート・ワン]</span> <span class="wb-jp">1号線</span></span><span class="wb-pill"><b>over 90%</b> <span class="wb-kata">[オーバー・ナインティ・パーセント]</span> <span class="wb-jp">90%以上</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Complete the 4-step Food Relay from overseas to our table!</div><div class="q-jp">海外から食卓まで！食べ物が届く4つのステップの空らんをうめましょう。</div></div></div>
+      <div class="flow-row">
+        <div class="flow-step">
+          <div class="fs-num">Step 1</div>
+          <div class="fs-title">Overseas Ship</div>
+          <div class="fs-blank"></div>
+          <div class="jp-xs">コンテナ船で運ぶ</div>
+        </div>
+        <div class="flow-arr">➜</div>
+        <div class="flow-step">
+          <div class="fs-num">Step 2</div>
+          <div class="fs-title">Port in Piti</div>
+          <div class="fs-blank"></div>
+          <div class="jp-xs">グアム港に到着</div>
+        </div>
+        <div class="flow-arr">➜</div>
+        <div class="flow-step">
+          <div class="fs-num">Step 3</div>
+          <div class="fs-title">On Route 1</div>
+          <div class="fs-blank"></div>
+          <div class="jp-xs">トラックで1号線へ</div>
+        </div>
+        <div class="flow-arr">➜</div>
+        <div class="flow-step">
+          <div class="fs-num">Step 4</div>
+          <div class="fs-title">Our Stores</div>
+          <div class="fs-blank"></div>
+          <div class="jp-xs">スーパーから食卓へ！</div>
+        </div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Guam Supply Map Activity! Write the names in boxes A, B, and C.</div><div class="q-jp">グアムの輸送マップ！地図のA・B・Cに当てはまる場所を英語で書きこみましょう。</div></div></div>
+      <div class="flex-row" style="align-items:stretch;">
+        <div class="guam-map-box" style="width:78mm; height:96mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <!-- Route 1 (Marine Corps Drive) locked path -->
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="242" y="138" width="66" height="20" rx="5" fill="#dc2626"/>
+  <text x="275" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Route 1</text>
+
+  <!-- Pin A: Port of Guam (Piti) at (78, 232) -->
+  <line x1="78" y1="232" x2="128" y2="296" stroke="#0369a1" stroke-width="2" stroke-dasharray="4,2"/>
+  <circle cx="78" cy="232" r="6.5" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+  <rect x="18" y="296" width="142" height="28" rx="6" fill="#ffffff" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="26" y="314" font-size="11.5" font-weight="800" fill="#0369a1">A.</text>
+
+  <!-- Pin B: Tamuning / Supermarkets at (200, 190) -->
+  <line x1="200" y1="190" x2="112" y2="124" stroke="#c2410c" stroke-width="2" stroke-dasharray="4,2"/>
+  <circle cx="200" cy="190" r="6.5" fill="#c2410c" stroke="#ffffff" stroke-width="2"/>
+  <rect x="14" y="96" width="144" height="28" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.8"/>
+  <text x="22" y="114" font-size="11.5" font-weight="800" fill="#c2410c">B.</text>
+
+  <!-- Pin C: A.B. Won Pat Airport at (216, 205) -->
+  <line x1="216" y1="205" x2="262" y2="232" stroke="#0f766e" stroke-width="2" stroke-dasharray="4,2"/>
+  <circle cx="216" cy="205" r="6.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+  <rect x="248" y="232" width="140" height="28" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="256" y="250" font-size="11.5" font-weight="800" fill="#0f766e">C.</text>
+
+  <!-- Pin D: Mangilao (Our School) at (264, 210) -->
+  <line x1="264" y1="210" x2="294" y2="188" stroke="#475569" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="264" cy="210" r="5.5" fill="#475569" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="282" y="176" width="106" height="24" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="335" y="192" text-anchor="middle" font-size="11" font-weight="800" fill="#1e293b">Mangilao (School)</text>
+
+  <!-- Compass -->
+  <g transform="translate(344, 444)">
+    <circle cx="0" cy="0" r="24" fill="#ffffff" fill-opacity="0.94" stroke="#0284c7" stroke-width="1.6"/>
+    <polygon points="0,-17 4.5,-2 0,-5 -4.5,-2" fill="#dc2626"/>
+    <polygon points="0,17 4.5,2 0,5 -4.5,2" fill="#64748b"/>
+    <text x="0" y="-27" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">N</text>
+    <text x="0" y="36" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">S</text>
+    <text x="30" y="4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">E</text>
+    <text x="-30" y="4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">W</text>
+  </g>
+</svg>
+        </div>
+        <div class="flex-1" style="display:flex; flex-direction:column; gap:3.5mm;">
+          <div class="frame-box">
+            <div class="box-sub-hdr">Map Choices / 地図のヒント</div>
+            <div class="chk-line">• <b>Port of Guam (Piti)</b> <span class="jp-xs">グアム港（ピティ）</span></div>
+            <div class="chk-line">• <b>Tamuning Supermarkets</b> <span class="jp-xs">タムニングのスーパー</span></div>
+            <div class="chk-line">• <b>Guam Airport</b> <span class="jp-xs">グアム国際空港</span></div>
+          </div>
+          <div class="frame-box flex-1">
+            <div class="box-sub-hdr">Speak &amp; Write in English! / 英語でまとめよう</div>
+            <div class="sent-frame">1. Over <span class="blank w-sm"></span>% of Guam's imports come through the <span class="blank w-lg"></span>.</div>
+            <div class="jp-sub">グアムの輸入品の90%以上はグアム港を通ります。</div>
+            <div class="sent-frame mt-6">2. Trucks carry food along <span class="blank w-md"></span> to supermarkets.</div>
+            <div class="jp-sub">トラックが1号線を通ってスーパーへ運びます。</div>
+            <div class="sent-frame mt-6">3. About 60% of cargo comes from the <span class="blank w-md"></span>.</div>
+            <div class="jp-sub">貨物の約60%はアメリカ本土から届きます。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-box tip-bird">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><span class="tip-name">Ko'ko' (Bird):</span> Trace the red line (Route 1) with your finger from Piti (A) up to Tamuning (B)!<div class="jp-sm">ピティ（A）からタムニング（B）まで、赤い1号線を指でなぞってみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Why is the Port of Guam so important for our island? <span class="jp-inline">（グアムのくらしにとって、なぜグアム港がとても大切なのですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 3 / 8 &nbsp;|&nbsp; Textbook p.37–38</div>
+  </footer>
+</section>
+
+<section id="ws-4" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.39–40</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">4</span></div>
+      <div class="ws-titles">
+        <h1>Food Imports from Asia & World Links</h1>
+        <div class="ws-title-jp">アジアからの食品輸入と海・空のつながり</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Read food import data from Asia and understand sea & air links. <span class="goal-jp">（アジアからの食品輸入のグラフを読み取り、海と空のつながりを知ろう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>country of origin</b> <span class="wb-kata">[カントリー・オブ・オリジン]</span> <span class="wb-jp">原産国</span></span><span class="wb-pill"><b>air freight</b> <span class="wb-kata">[エア・フレイト]</span> <span class="wb-jp">航空貨物・空輸</span></span><span class="wb-pill"><b>sea freight</b> <span class="wb-kata">[シー・フレイト]</span> <span class="wb-jp">海上輸送・船便</span></span><span class="wb-pill"><b>Asia</b> <span class="wb-kata">[エイジア]</span> <span class="wb-jp">アジア</span></span><span class="wb-pill"><b>typhoon</b> <span class="wb-kata">[タイフーン]</span> <span class="wb-jp">台風</span></span><span class="wb-pill"><b>stockpile</b> <span class="wb-kata">[ストックパイル]</span> <span class="wb-jp">備蓄（びちく）</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Read & Complete the 2024 Guam Food Imports Bar Chart (OEC Data, Total ~$66.3M).</div><div class="q-jp">グラフを完成させよう！2024年のアジアからの食品輸入額（約6,630万ドル）を見て、空らんをうめましょう。</div></div></div>
+      <div class="chart-panel">
+        <svg viewBox="0 0 640 165" width="100%" height="100%">
+          <!-- Grid lines -->
+          <line x1="120" y1="18" x2="120" y2="142" stroke="#334155" stroke-width="1.6"/>
+          <line x1="120" y1="142" x2="610" y2="142" stroke="#334155" stroke-width="1.6"/>
+          <line x1="270" y1="18" x2="270" y2="142" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+          <line x1="420" y1="18" x2="420" y2="142" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+          <line x1="570" y1="18" x2="570" y2="142" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+          <text x="120" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">$0M</text>
+          <text x="270" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">$5M</text>
+          <text x="420" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">$10M</text>
+          <text x="570" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">$15M</text>
+
+          <!-- #1 Japan: $15.0M -> width 450 -->
+          <text x="112" y="37" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f172a">1. Japan</text>
+          <rect x="120" y="23" width="450" height="19" rx="3" fill="#c2410c"/>
+          <text x="576" y="37" font-size="11.5" font-weight="800" fill="#c2410c">$15.0M</text>
+
+          <!-- #2 South Korea: $13.1M -> width 393 (student colors/fills label) -->
+          <text x="112" y="61" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f172a">2. South Korea</text>
+          <rect x="120" y="47" width="393" height="19" rx="3" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="5,3"/>
+          <text x="520" y="61" font-size="11" font-weight="700" fill="#64748b">Color &amp; write: $____M</text>
+
+          <!-- #3 Taiwan: $9.6M -> width 288 -->
+          <text x="112" y="85" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f172a">3. Taiwan</text>
+          <rect x="120" y="71" width="288" height="19" rx="3" fill="#0f766e"/>
+          <text x="415" y="85" font-size="11.5" font-weight="800" fill="#0f766e">$9.6M</text>
+
+          <!-- #4 Philippines: $9.5M -> width 285 -->
+          <text x="112" y="109" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f172a">4. Philippines</text>
+          <rect x="120" y="95" width="285" height="19" rx="3" fill="#0284c7"/>
+          <text x="412" y="109" font-size="11.5" font-weight="800" fill="#0284c7">$9.5M</text>
+
+          <!-- #5 Singapore: $5.7M -> width 171 (student colors/fills) -->
+          <text x="112" y="133" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f172a">5. Singapore</text>
+          <rect x="120" y="119" width="171" height="19" rx="3" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="5,3"/>
+          <text x="298" y="133" font-size="11" font-weight="700" fill="#64748b">Color &amp; write: $____M</text>
+        </svg>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Sea vs. Air Freight! Compare how food travels to Guam.</div><div class="q-jp">船便（コンテナ船）と空輸（飛行機）のちがいをくらべてみましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:26%;">Way of Travel / 運び方</th>
+            <th style="width:37%;">Good Point / よいところ</th>
+            <th style="width:37%;">Examples of Food / 運ぶもの</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="height:15mm;">
+            <td><b>Container Ship (Sea)</b><br/><span class="jp-xs">コンテナ船（海）</span></td>
+            <td>Carries a <b>huge amount</b> at once.</td>
+            <td></td>
+          </tr>
+          <tr style="height:15mm;">
+            <td><b>Airplane (Air Freight)</b><br/><span class="jp-xs">飛行機（空輸）</span></td>
+            <td>Very <b>fast</b>! Keeps food fresh.</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="q-hdr"><span class="q-num">3</span><div class="q-titles"><div class="q-en">Home Check & Typhoon Safety! Check food labels at home and write in English.</div><div class="q-jp">おうちの冷蔵庫や食品ラベルを調べよう！台風にそなえる理由も英語で書いてみよう。</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">1. The #1 Asian country for Guam's food imports is <span class="blank w-md"></span>.</div>
+        <div class="sent-frame mt-6">2. At home, I found <span class="blank w-md"></span> made in <span class="blank w-md"></span>.</div>
+        <div class="jp-sub">おうちで見つけた食品：＿＿＿＿＿（原産国：＿＿＿＿＿）</div>
+        <div class="sent-frame mt-6">3. Before a typhoon, families prepare water and food because <span class="blank w-lg"></span>.</div>
+      </div>
+
+      <div class="tip-box tip-turtle">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><span class="tip-name">Kame (Turtle):</span> When a big typhoon hits, ships cannot enter the Port of Guam for days! That's why we prepare early.<div class="jp-sm">大きな台風が来ると船がグアム港に入れなくなるよ。だから早めの備蓄が大切なんだ！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What food in your home came from the farthest place? <span class="jp-inline">（おうちの食べ物で、いちばん遠い国から来たものは何でしたか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 4 / 8 &nbsp;|&nbsp; Textbook p.39–40</div>
+  </footer>
+</section>
+
+<section id="ws-5" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.41–42</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">5</span></div>
+      <div class="ws-titles">
+        <h1>Tourism: Guam's Biggest Industry</h1>
+        <div class="ws-title-jp">グアム最大の産業・観光業を調べよう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Understand why tourism is Guam's biggest industry using real numbers. <span class="goal-jp">（グアム最大の産業である観光業のしくみと魅力をデータから知ろう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>tourism</b> <span class="wb-kata">[トゥーリズム]</span> <span class="wb-jp">観光業</span></span><span class="wb-pill"><b>visitor</b> <span class="wb-kata">[ビジター]</span> <span class="wb-jp">観光客・訪れる人</span></span><span class="wb-pill"><b>economic impact</b> <span class="wb-kata">[エコノミック・インパクト]</span> <span class="wb-jp">経済効果</span></span><span class="wb-pill"><b>resort</b> <span class="wb-kata">[リゾート]</span> <span class="wb-jp">リゾート・行楽地</span></span><span class="wb-pill"><b>Tumon Bay</b> <span class="wb-kata">[タモン・ベイ]</span> <span class="wb-jp">タモン湾</span></span><span class="wb-pill"><b>culture</b> <span class="wb-kata">[カルチャー]</span> <span class="wb-jp">文化</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Guam Tourism by the Numbers (GVB 2025)! Fill in the 4 Key Fact Cards from Textbook p.41–42.</div><div class="q-jp">数字で見るグアムの観光業！教科書p.41–42を見て、4つのデータカードを完成させましょう。</div></div></div>
+      <div class="grid-2">
+        <div class="kpi-card">
+          <div class="kpi-lbl">1. Yearly Visitors / 年間の観光客数</div>
+          <div class="kpi-val">About <span class="blank w-md"></span> people</div>
+          <div class="jp-xs">（ヒント：グアムの人口の約5倍！）</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-lbl">2. Top 2 Countries / 上位2か国の割合</div>
+          <div class="kpi-val">Korea + Japan = <span class="blank w-sm"></span>%</div>
+          <div class="jp-xs">（ヒント：80%以上をしめるよ！）</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-lbl">3. Economic Impact / 経済効果</div>
+          <div class="kpi-val">About $<span class="blank w-sm"></span> Billion</div>
+          <div class="jp-xs">（ヒント：16億ドル＝約2,400億円）</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-lbl">4. Tourism Jobs / 観光に関わる仕事</div>
+          <div class="kpi-val">About <span class="blank w-md"></span> jobs</div>
+          <div class="jp-xs">（ヒント：島のたくさんの人が働くよ！）</div>
+        </div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Why do visitors love Guam? Check (✓) all that apply and add 1 idea of your own!</div><div class="q-jp">観光客がグアムを大好きな理由に ✓ をつけ、自分の考えも1つ書き足しましょう。</div></div></div>
+      <div class="check-grid-2">
+        <div class="chk-card"><span class="chk"></span><b>Clear blue ocean &amp; Tumon Beach</b><div class="jp-xs">透明で青い海とタモンビーチ</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Short flight from Japan &amp; Korea (3.5–4 hrs)</b><div class="jp-xs">日本や韓国から飛行機で近い</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Warm tropical weather all year</b><div class="jp-xs">1年中あたたかい南国の気候</div></div>
+        <div class="chk-card"><span class="chk"></span><b>Chamorro culture &amp; shopping</b><div class="jp-xs">チャモロ文化やショッピング</div></div>
+      </div>
+      <div class="frame-box mt-4">
+        <div class="sent-frame">My own idea: Visitors also love Guam because <span class="blank w-xl"></span>.</div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">3</span><div class="q-titles"><div class="q-en">Be a Junior Guam Guide! Write 2 English sentences to welcome a visitor.</div><div class="q-jp">ジュニア・グアムガイドになろう！観光客を歓迎する英語メッセージを2文書いてみよう。</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">1. Welcome to Guam! Please visit <span class="blank w-lg"></span>.</div>
+        <div class="jp-sub">グアムへようこそ！ぜひ＿＿＿＿＿へ行ってみてください。</div>
+        <div class="sent-frame mt-6">2. You can enjoy <span class="blank w-xl"></span> there!</div>
+        <div class="jp-sub">そこで＿＿＿＿＿を楽しめますよ！</div>
+      </div>
+
+      <div class="tip-box tip-bird">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><span class="tip-name">Ko'ko' (Bird):</span> Try saying your guide message out loud with a big smile! 'Håfa Adai! Welcome to Guam!'<div class="jp-sm">笑顔で英語のガイドメッセージを声に出して言ってみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> How does tourism help people who live on Guam? <span class="jp-inline">（観光客がたくさん来ると、グアムに住む人たちにはどんなよいことがありますか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 5 / 8 &nbsp;|&nbsp; Textbook p.41–42</div>
+  </footer>
+</section>
+
+<section id="ws-6" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.43–44</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">6</span></div>
+      <div class="ws-titles">
+        <h1>Hotel Workers & Håfa Adai Hospitality</h1>
+        <div class="ws-title-jp">ホテルではたらく人の1日とおもてなし</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn how hotel workers care for guests 24 hours a day with Håfa Adai spirit. <span class="goal-jp">（ホテルで働く人の1日を知り、「ハファ・デイのおもてなし」を英語で体験しよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>hospitality</b> <span class="wb-kata">[ホスピタリティ]</span> <span class="wb-jp">おもてなし</span></span><span class="wb-pill"><b>Håfa Adai</b> <span class="wb-kata">[ハファ・デイ]</span> <span class="wb-jp">こんにちは（チャモロ語）</span></span><span class="wb-pill"><b>front desk</b> <span class="wb-kata">[フロント・デスク]</span> <span class="wb-jp">ホテルの受付</span></span><span class="wb-pill"><b>housekeeping</b> <span class="wb-kata">[ハウスキーピング]</span> <span class="wb-jp">客室の清掃</span></span><span class="wb-pill"><b>chef</b> <span class="wb-kata">[シェフ]</span> <span class="wb-jp">料理人</span></span><span class="wb-pill"><b>guest</b> <span class="wb-kata">[ゲスト]</span> <span class="wb-jp">宿泊客・お客さん</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">A Hotel Worker's Day! Write what hotel workers do in the morning, afternoon, and evening.</div><div class="q-jp">ホテルではたらく人の1日！朝・昼・夜にそれぞれどんな仕事をしているか書きましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:22%;">Time / 時間</th>
+            <th style="width:30%;">Who Works? / だれが働く？</th>
+            <th style="width:48%;">What Do They Do for Guests? / お客さんのための工夫</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="height:15.5mm;">
+            <td><b>Morning</b><br/><span class="jp-xs">朝（6:00–11:00）</span></td>
+            <td>Chef &amp; Restaurant Staff</td>
+            <td></td>
+          </tr>
+          <tr style="height:15.5mm;">
+            <td><b>Afternoon</b><br/><span class="jp-xs">昼（11:00–17:00）</span></td>
+            <td>Housekeeping &amp; Front Desk</td>
+            <td></td>
+          </tr>
+          <tr style="height:15.5mm;">
+            <td><b>Evening / Night</b><br/><span class="jp-xs">夜（17:00–24:00）</span></td>
+            <td>Security &amp; Night Staff</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">English Role-Play! Practice Håfa Adai Hospitality with a partner.</div><div class="q-jp">英語ロールプレイ！友だちと「フロント係」と「お客さん」になっておもてなし会話を練習しよう。</div></div></div>
+      <div class="roleplay-box">
+        <div class="rp-row">
+          <img src="assets/bird.png" class="rp-av" alt="Ko'ko'"/>
+          <div class="rp-bub rp-b1"><b>Staff (Ko'ko'):</b> "<b>Håfa Adai!</b> Welcome to our hotel! Can I <span class="blank w-sm"></span> you?" <span class="jp-xs">（お手伝いしましょうか？）</span></div>
+        </div>
+        <div class="rp-row">
+          <img src="assets/turtle.png" class="rp-av" alt="Kame"/>
+          <div class="rp-bub rp-b2"><b>Guest (Kame):</b> "Thank you! Where is the <span class="blank w-md"></span>?" <span class="jp-xs">（＿＿＿＿＿はどこですか？）</span></div>
+        </div>
+        <div class="rp-row">
+          <img src="assets/bird.png" class="rp-av" alt="Ko'ko'"/>
+          <div class="rp-bub rp-b1"><b>Staff (Ko'ko'):</b> "It is on the <span class="blank w-sm"></span> floor. Have a <span class="blank w-sm"></span> stay!" <span class="jp-xs">（楽しい滞在を！）</span></div>
+        </div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">3</span><div class="q-titles"><div class="q-en">What does 'Håfa Adai Spirit' mean to you? Write in English or Japanese.</div><div class="q-jp">「ハファ・デイの心（おもてなし）」とはどんな気持ちだと思いますか？</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">Håfa Adai hospitality means <span class="blank w-xl"></span>.</div>
+        <div class="w-line" style="height:8.5mm;"></div>
+      </div>
+
+      <div class="tip-box tip-turtle">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><span class="tip-name">Kame (Turtle):</span> Role-play word ideas: beach (ビーチ), pool (プール), restaurant (レストラン), first (1階), nice / wonderful (すてきな)!<div class="jp-sm">ロールプレイで使える単語：beach, pool, restaurant, first, nice, wonderful などを入れてみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> Which hotel job would you like to try? Why? <span class="jp-inline">（ホテルの仕事の中で、自分がやってみたい仕事はどれですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 6 / 8 &nbsp;|&nbsp; Textbook p.43–44</div>
+  </footer>
+</section>
+
+<section id="ws-7" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.45–46</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">7</span></div>
+      <div class="ws-titles">
+        <h1>Local Farmers & Morning / Night Markets</h1>
+        <div class="ws-title-jp">地元の農業と朝市・夜市を調べよう</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Learn about Guam's local farmers, markets, and why consuming locally matters. <span class="goal-jp">（グアムの農家や朝市・夜市を調べ、「地産地消」のよさを考えよう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>farmers market</b> <span class="wb-kata">[ファーマーズ・マーケット]</span> <span class="wb-jp">朝市・直売所</span></span><span class="wb-pill"><b>night market</b> <span class="wb-kata">[ナイト・マーケット]</span> <span class="wb-jp">夜市</span></span><span class="wb-pill"><b>local product</b> <span class="wb-kata">[ローカル・プロダクト]</span> <span class="wb-jp">地元の産物</span></span><span class="wb-pill"><b>consume locally</b> <span class="wb-kata">[コンシューム・ローカリー]</span> <span class="wb-jp">地産地消</span></span><span class="wb-pill"><b>farmer</b> <span class="wb-kata">[ファーマー]</span> <span class="wb-jp">農家</span></span><span class="wb-pill"><b>community</b> <span class="wb-kata">[コミュニティ]</span> <span class="wb-jp">地域・なかま</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">Compare Guam's 3 Famous Local Markets! Fill in the table using Textbook p.45–46.</div><div class="q-jp">グアムの3つの有名なマーケットをくらべよう！教科書p.45–46を見て表を完成させましょう。</div></div></div>
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:28%;">Market Name / マーケット名</th>
+            <th style="width:26%;">When &amp; Where? / いつ・どこ？</th>
+            <th style="width:46%;">What Can You Find There? / 売っているもの・特徴</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="height:15.5mm;">
+            <td><b>Dededo Flea Market</b><br/><span class="jp-xs">デデドの朝市</span></td>
+            <td>Sat &amp; Sun<br/>Early ________</td>
+            <td></td>
+          </tr>
+          <tr style="height:15.5mm;">
+            <td><b>Chamorro Village</b><br/><span class="jp-xs">チャモロビレッジ夜市</span></td>
+            <td>Wednesday evening<br/>in ____________</td>
+            <td></td>
+          </tr>
+          <tr style="height:15.5mm;">
+            <td><b>Mangilao Night Market</b><br/><span class="jp-xs">マンギラオ夜市</span></td>
+            <td>Thursday 5–8 PM<br/>near our ________</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Guam Local Produce Check! Circle or check (✓) foods grown on Guam that you have eaten!</div><div class="q-jp">グアムで育てられている農産物！食べたことがあるものに ✓ をつけましょう。</div></div></div>
+      <div class="produce-grid">
+        <div class="prod-item"><span class="chk"></span><b>Mango</b><div class="jp-xs">マンゴー</div></div>
+        <div class="prod-item"><span class="chk"></span><b>Papaya</b><div class="jp-xs">パパイヤ</div></div>
+        <div class="prod-item"><span class="chk"></span><b>Banana</b><div class="jp-xs">バナナ</div></div>
+        <div class="prod-item"><span class="chk"></span><b>Taro</b><div class="jp-xs">タロイモ</div></div>
+        <div class="prod-item"><span class="chk"></span><b>Calamansi</b><div class="jp-xs">カラマンシー</div></div>
+        <div class="prod-item"><span class="chk"></span><b>Coconut</b><div class="jp-xs">ココナッツ</div></div>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">3</span><div class="q-titles"><div class="q-en">Think about 'Consume Locally' (地産地消)! Why is buying local Guam food good?</div><div class="q-jp">「地産地消」について考えよう！グアムで作られた食べ物を買うと、どんなよいことがありますか？</div></div></div>
+      <div class="frame-box">
+        <div class="sent-frame">1. Buying local food is good because it is <span class="blank w-md"></span> and <span class="blank w-md"></span>.</div>
+        <div class="jp-sub">地元の食べ物を買うと、＿＿＿＿＿で＿＿＿＿＿だからよいです。</div>
+        <div class="sent-frame mt-6">2. It also supports Guam's <span class="blank w-md"></span> and reduces ship fuel!</div>
+        <div class="jp-sub">また、グアムの＿＿＿＿＿を応援することにもなります！</div>
+      </div>
+
+      <div class="tip-box tip-bird">
+          <img src="assets/bird.png" class="tip-av" alt="Ko'ko' (Bird)"/>
+          <div class="tip-txt"><span class="tip-name">Ko'ko' (Bird):</span> Have you been to Mangilao Night Market on Thursday? Tell a friend what food you like there!<div class="jp-sm">木曜日のマンギラオ夜市に行ったことはあるかな？好きな食べ物を友だちに話してみよう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/turtle.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What local Guam fruit or food would you recommend to a visitor? <span class="jp-inline">（グアムの地元フルーツや料理で、観光客におすすめしたいものは何ですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 7 / 8 &nbsp;|&nbsp; Textbook p.45–46</div>
+  </footer>
+</section>
+
+<section id="ws-8" class="sheet">
+  <header class="ws-header">
+    <div class="ws-meta-top">
+      <span class="unit-badge">Unit 2: Workers &amp; Our Life / はたらく人とわたしたちのくらし</span>
+      <span class="tb-ref">Textbook p.47–48</span>
+    </div>
+    <div class="ws-title-row">
+      <div class="ws-num-box"><span class="ws-tag">U2</span><span class="ws-n">8</span></div>
+      <div class="ws-titles">
+        <h1>How Jobs Connect & Job Encyclopedia</h1>
+        <div class="ws-title-jp">仕事どうしのつながりとおしごと大百科</div>
+      </div>
+      <div class="student-info">
+        <div class="si-row"><span>Date:</span><span class="si-line"></span></div>
+        <div class="si-row"><span>Name:</span><span class="si-line"></span></div>
+      </div>
+    </div>
+    <div class="goal-strip">
+      <b>Goal / めあて:</b> Connect all the jobs in Unit 2 and create a Guam Job Encyclopedia card. <span class="goal-jp">（第2単元で学んだ仕事どうしのつながりをまとめ、「おしごと大百科カード」を作ろう。）</span>
+    </div>
+  </header>
+
+  <main class="ws-body">
+    
+      <div class="wb-box">
+          <div class="wb-head"><span class="wb-badge">ENGLISH SUPPORT</span><span class="wb-lbl">Word Bank / 英語サポート単語帳（読み方・意味）</span></div>
+          <div class="wb-list"><span class="wb-pill"><b>connect</b> <span class="wb-kata">[コネクト]</span> <span class="wb-jp">つながる</span></span><span class="wb-pill"><b>support</b> <span class="wb-kata">[サポート]</span> <span class="wb-jp">支える</span></span><span class="wb-pill"><b>worker</b> <span class="wb-kata">[ワーカー]</span> <span class="wb-jp">はたらく人</span></span><span class="wb-pill"><b>daily life</b> <span class="wb-kata">[デイリー・ライフ]</span> <span class="wb-jp">毎日のくらし</span></span><span class="wb-pill"><b>thank you</b> <span class="wb-kata">[サンキュー]</span> <span class="wb-jp">ありがとう</span></span><span class="wb-pill"><b>Si Yu'os Ma'åse'</b> <span class="wb-kata">[シ・ジュス・マアセ]</span> <span class="wb-jp">ありがとう（チャモロ語）</span></span></div>
+        </div>
+
+      <div class="q-hdr"><span class="q-num">1</span><div class="q-titles"><div class="q-en">How Do Jobs Connect? Fill in the 4 boxes around 'Our Daily Life' and draw arrows!</div><div class="q-jp">仕事どうしのつながり！真ん中の「私たちのくらし」を支える4つの仕事を書き、つながりを線でむすぼう。</div></div></div>
+      <div class="web-box">
+        <svg viewBox="0 0 640 128" width="100%" height="100%">
+          <!-- Connecting lines -->
+          <line x1="175" y1="30" x2="255" y2="54" stroke="#0284c7" stroke-width="2.4"/>
+          <line x1="465" y1="30" x2="385" y2="54" stroke="#c2410c" stroke-width="2.4"/>
+          <line x1="175" y1="98" x2="255" y2="74" stroke="#15803d" stroke-width="2.4"/>
+          <line x1="465" y1="98" x2="385" y2="74" stroke="#7e22ce" stroke-width="2.4"/>
+          <line x1="175" y1="30" x2="465" y2="30" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+          <line x1="175" y1="98" x2="465" y2="98" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+
+          <!-- 4 Outer Blank Boxes -->
+          <rect x="14" y="10" width="166" height="40" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
+          <text x="24" y="25" font-size="10" font-weight="800" fill="#0369a1">1. Sea &amp; Air (海・空)</text>
+          <line x1="24" y1="42" x2="168" y2="42" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <rect x="460" y="10" width="166" height="40" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8"/>
+          <text x="470" y="25" font-size="10" font-weight="800" fill="#c2410c">2. Shops (お店)</text>
+          <line x1="470" y1="42" x2="614" y2="42" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <rect x="14" y="78" width="166" height="40" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+          <text x="24" y="93" font-size="10" font-weight="800" fill="#15803d">3. Local Food (地元)</text>
+          <line x1="24" y1="110" x2="168" y2="110" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <rect x="460" y="78" width="166" height="40" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.8"/>
+          <text x="470" y="93" font-size="10" font-weight="800" fill="#7e22ce">4. Visitors (観光)</text>
+          <line x1="470" y1="110" x2="614" y2="110" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <!-- Center Node -->
+          <rect x="248" y="42" width="144" height="44" rx="10" fill="#c2410c"/>
+          <text x="320" y="61" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">Our Daily Life</text>
+          <text x="320" y="77" text-anchor="middle" font-size="10" fill="#ffedd5">わたしたちのくらし</text>
+        </svg>
+      </div>
+
+      <div class="q-hdr"><span class="q-num">2</span><div class="q-titles"><div class="q-en">Make Your 'Guam Job Encyclopedia Card'! Choose ONE job in Guam, draw, and write in English.</div><div class="q-jp">「グアムおしごと大百科カード」を作ろう！グアムの仕事を1つ選んで、絵と英語で紹介しよう。</div></div></div>
+      <div class="ency-card">
+        <div class="ency-bar">MY GUAM JOB ENCYCLOPEDIA CARD &nbsp;/&nbsp; わたしのグアムおしごとカード</div>
+        <div class="ency-body">
+          <div class="ency-draw">
+            <div class="box-hint">Draw the worker here!<br/>はたらく人の絵をかこう</div>
+          </div>
+          <div class="ency-form">
+            <div class="sent-frame"><b>1. Job Name:</b> <span class="blank w-lg"></span></div>
+            <div class="sent-frame mt-5"><b>2. Place / Village:</b> <span class="blank w-lg"></span></div>
+            <div class="sent-frame mt-5"><b>3. What they do:</b> They <span class="blank w-lg"></span></div>
+            <div class="w-line" style="height:8mm;"></div>
+            <div class="sent-frame mt-5"><b>4. Smart idea:</b> They <span class="blank w-lg"></span></div>
+            <div class="w-line" style="height:8mm;"></div>
+            <div class="sent-frame mt-5"><b>5. Thank-You Message:</b> Thank you for <span class="blank w-md"></span>!</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-box tip-turtle">
+          <img src="assets/turtle.png" class="tip-av" alt="Kame (Turtle)"/>
+          <div class="tip-txt"><span class="tip-name">Kame (Turtle):</span> Si Yu'os Ma'åse' (Thank you) to all workers in Guam! Share your Job Card with your class!<div class="jp-sm">グアムではたらくすべての人に『Si Yu'os Ma'åse'（ありがとう）』！クラスのみんなとカードを見せ合おう！</div></div>
+        </div>
+    
+  </main>
+
+  <footer class="ws-footer">
+    <div class="refl-box">
+      <img src="assets/bird.png" class="refl-av" alt="mascot"/>
+      <div class="refl-main">
+        <div class="refl-top">
+          <span><b>Today's Reflection / 今日のふりかえり:</b> What is the biggest thing you learned in Unit 2? <span class="jp-inline">（第2単元「はたらく人とわたしたちのくらし」でいちばん心に残ったことは何ですか？）</span></span>
+          <span class="stars">Self-Check: ☆ ☆ ☆</span>
+        </div>
+        <div class="w-line" style="height:8mm;"></div>
+      </div>
+    </div>
+    <div class="foot-note">Grade 3 Social Studies — Guam Edition (Japanese School of Guam) &nbsp;|&nbsp; Unit 2 Worksheet 8 / 8 &nbsp;|&nbsp; Textbook p.47–48</div>
+  </footer>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,2614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Optional for Google Sites raw HTML embed: uncomment and set your GitHub Pages URL -->
+<!-- <base href="https://YOUR-USERNAME.github.io/YOUR-REPO/"> -->
+
+<meta charset="utf-8"/>
+<title>Grade 3 Social Studies — Guam Edition Unit 1: Our Island Guam (p.1–30)</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans', 'DejaVu Sans', Arial, sans-serif;
+  color: #1e293b;
+  background: #e2e8f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.spread {
+  width: 297mm;
+  height: 210mm;
+  display: flex;
+  background: #ffffff;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.spread:last-child { page-break-after: auto; break-after: auto; }
+.page {
+  width: 148.5mm;
+  height: 210mm;
+  padding: 6mm 8.5mm 10.5mm 8.5mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.page-left {
+  border-right: 1px solid #cbd5e1;
+  background: linear-gradient(to left, #f1f5f9 0%, #ffffff 3.5%);
+}
+.page-right {
+  background: linear-gradient(to right, #f1f5f9 0%, #ffffff 3.5%);
+}
+.running-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3mm;
+  font-size: 7.4pt;
+}
+.unit-pill {
+  background: #0d9488;
+  color: #fff;
+  padding: 1.5px 7px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.u2 .unit-pill { background: #0284c7; }
+.unit-pill-soft {
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.u2 .unit-pill-soft {
+  background: #f0f9ff;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+.jp-ref, .sub-tag { color: #64748b; font-size: 7.1pt; }
+
+.lesson-hdr {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3mm;
+  border-bottom: 2.2px solid #0d9488;
+  padding-bottom: 1.8mm;
+}
+.u2 .lesson-hdr { border-bottom-color: #0284c7; }
+.lesson-num {
+  background: #0d9488;
+  color: #fff;
+  font-weight: 800;
+  font-size: 11pt;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.u2 .lesson-num { background: #0284c7; }
+.lesson-hdr h1 {
+  font-size: 12.8pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.15;
+}
+.page-body { flex: 1; display: flex; flex-direction: column; }
+.left-fill { justify-content: flex-start; }
+.page-num {
+  position: absolute;
+  bottom: 3.8mm;
+  font-size: 8.5pt;
+  font-weight: 800;
+  color: #475569;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1px 8px;
+}
+.left-num { left: 8.5mm; }
+.right-num { right: 8.5mm; }
+
+.goal-box {
+  background: #f0fdfa;
+  border-left: 4px solid #0d9488;
+  padding: 4.5px 8px;
+  border-radius: 0 6px 6px 0;
+  font-size: 8.5pt;
+  line-height: 1.32;
+  margin-bottom: 2.8mm;
+}
+.u2-goal { background: #f0f9ff; border-left-color: #0284c7; }
+.sm-p { font-size: 7.9pt; line-height: 1.33; color: #334155; }
+
+.section-bar {
+  background: #ccfbf1;
+  color: #115e59;
+  font-weight: 800;
+  font-size: 8.8pt;
+  padding: 2.5px 8px;
+  border-radius: 5px;
+  margin-bottom: 2.8mm;
+}
+.u2-bar { background: #e0f2fe; color: #075985; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.2mm; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.8mm; }
+.mt-6 { margin-top: 2.4mm; }
+.even-gap { margin-top: 3.2mm; }
+.flex-row { display: flex; gap: 3.2mm; align-items: stretch; }
+.flex-1 { flex: 1; }
+
+.photo-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.ph-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+.ph-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph-badge {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: rgba(15, 23, 42, 0.78);
+  color: #fff;
+  font-size: 6.8pt;
+  font-weight: 700;
+  padding: 1.5px 5.5px;
+  border-radius: 4px;
+}
+.ph-cap {
+  padding: 3.5px 6px;
+  font-size: 7.5pt;
+  line-height: 1.28;
+  color: #334155;
+  background: #f8fafc;
+}
+
+/* Avatars & Speech Bubbles */
+.stack-sm { display: flex; flex-direction: column; gap: 2.2mm; }
+.bubble-row { display: flex; align-items: center; gap: 6px; }
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1.8px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.22);
+  background: #e0f2fe;
+}
+.av-kid { width: 32px; height: 32px; }
+.av-mascot { width: 36px; height: 36px; border-color: #0ea5e9; }
+.av-mascot-lg { width: 40px; height: 40px; border-color: #0284c7; }
+
+.bubble {
+  flex: 1;
+  padding: 4.5px 8px;
+  border-radius: 9px;
+  font-size: 8pt;
+  line-height: 1.32;
+  border: 1.2px solid #cbd5e1;
+}
+.b-blue { background: #eff6ff; border-color: #93c5fd; }
+.b-green { background: #f0fdf4; border-color: #86efac; }
+.b-amber { background: #fffbeb; border-color: #fcd34d; }
+.b-coral { background: #fff1f2; border-color: #fda4af; }
+.b-teal { background: #ecfeff; border-color: #22d3ee; }
+.b-mascot { border-width: 1.5px; }
+.spk { font-weight: 800; color: #0f172a; }
+
+.mascot-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5.5px 8px;
+  border-radius: 8px;
+  font-size: 7.9pt;
+  line-height: 1.34;
+}
+.m-activity { background: #fefce8; border: 1.5px dashed #eab308; }
+.m-bridge { background: #eff6ff; border: 1.5px solid #3b82f6; color: #1e3a8a; }
+.m-warn { background: #fef2f2; border: 1.3px solid #fca5a5; color: #7f1d1d; }
+.m-body { flex: 1; }
+
+.box-soft {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+.box-title { font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+.five-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  margin-top: 2px;
+}
+.five-item {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 3.5px 2.5px;
+  text-align: center;
+  font-size: 6.8pt;
+  line-height: 1.2;
+}
+.kw-bar {
+  margin-top: auto;
+  padding-top: 1.8mm;
+  padding-right: 12mm;
+  font-size: 7.3pt;
+  color: #475569;
+  border-top: 1px dotted #cbd5e1;
+}
+
+.svg-frame {
+  border: 1.2px solid #94a3b8;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.compass-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px;
+}
+.course-card { border-radius: 6px; padding: 4.5px 8px; font-size: 7.9pt; line-height: 1.3; }
+.c-red { background: #fef2f2; border-left: 4px solid #dc2626; }
+.c-blue { background: #eff6ff; border-left: 4px solid #2563eb; }
+.check-list { padding-left: 14px; font-size: 7.9pt; line-height: 1.38; }
+.check-list li { margin-bottom: 1.5px; }
+
+.tb-table { width: 100%; border-collapse: collapse; font-size: 7.8pt; line-height: 1.28; }
+.tb-table th, .tb-table td {
+  border: 1px solid #cbd5e1;
+  padding: 3.5px 5.5px;
+  text-align: left;
+  vertical-align: top;
+}
+.tb-table th { background: #f1f5f9; font-weight: 800; color: #0f172a; }
+.spacious-tb { font-size: 8.3pt; line-height: 1.38; }
+.spacious-tb th, .spacious-tb td { padding: 6px 7px; }
+.compact-tb { font-size: 7.5pt; }
+.compact-tb th, .compact-tb td { padding: 3px 4.5px; }
+
+.sym-list { display: flex; flex-direction: column; gap: 1.9mm; }
+.even-sym { gap: 2.6mm; }
+.sym-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 3px 6.5px;
+  font-size: 7.8pt;
+  line-height: 1.22;
+}
+.sym-spacious { padding: 5.5px 8px; font-size: 8.3pt; line-height: 1.3; }
+.sym-icon {
+  width: 30px;
+  height: 30px;
+  background: #fff;
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.sym-desc { color: #475569; font-size: 7.4pt; }
+
+/* STRICTLY PRESERVED MAP DIMENSIONS FOR pp. 27, 29, 31, 33 */
+
+/* LARGE LOCKED-COORDINATE GUAM MAP */
+.svg-map-frame {
+  width: 100%;
+  background: #e0f2fe;
+  border: 1.4px solid #7dd3fc;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.svg-map-frame svg { width: 100%; height: 100%; max-height: 100%; display: block; }
+.map-lg { width: 82mm; flex-shrink: 0; }
+
+.map-overlay-box {
+  position: relative;
+  width: 100%;
+  background: #e0f2fe;
+  border: 1.2px solid #7dd3fc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.sm-map { height: 112mm; }
+.map-side { width: 55mm; flex-shrink: 0; }
+.guam-map-img { max-height: 94%; max-width: 94%; object-fit: contain; display: block; }
+.map-pin {
+  position: absolute;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid #0284c7;
+  color: #0f172a;
+  font-size: 7pt;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.pin-hi { background: #fef08a; border-color: #ca8a04; color: #713f12; }
+.map-compass { position: absolute; bottom: 4px; right: 4px; }
+.zone-badge {
+  position: absolute;
+  font-size: 6.5pt;
+  font-weight: 800;
+  line-height: 1.15;
+  padding: 2px 4px;
+  border-radius: 4px;
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.2);
+}
+.z-north { background: #fef9c3; color: #854d0e; }
+.z-south { background: #fed7aa; color: #9a3412; }
+.z-river { background: #bae6fd; color: #075985; }
+.z-home { background: #e0e7ff; color: #3730a3; }
+.z-shop { background: #fce7f3; color: #9d174d; }
+.z-port { background: #cffafe; color: #155e75; }
+.z-farm { background: #dcfce7; color: #166534; }
+.z-road { background: #fef3c7; color: #b45309; }
+.z-air { background: #dbeafe; color: #1e40af; }
+
+.timeline-box { display: flex; flex-direction: column; gap: 2mm; }
+.tl-step {
+  background: #fffbeb;
+  border-left: 4px solid #d97706;
+  padding: 4px 7px;
+  border-radius: 0 5px 5px 0;
+  font-size: 7.7pt;
+  line-height: 1.28;
+}
+
+.summary-cards { display: flex; flex-direction: column; gap: 2.3mm; }
+.even-summary {
+  flex: 1;
+  justify-content: space-between;
+  gap: 3.5mm;
+  padding-bottom: 2mm;
+}
+.sum-c {
+  padding: 8.5px 10px;
+  border-radius: 7px;
+  font-size: 8.5pt;
+  line-height: 1.38;
+  border-left: 4.5px solid #0284c7;
+  background: #f8fafc;
+}
+.sc-1 { border-left-color: #d97706; background: #fffbeb; }
+.sc-2 { border-left-color: #16a34a; background: #f0fdf4; }
+.sc-3 { border-left-color: #0284c7; background: #f0f9ff; }
+.sc-4 { border-left-color: #7c3aed; background: #f5f3ff; }
+.sc-5 { border-left-color: #dc2626; background: #fef2f2; }
+
+.step-list { display: flex; flex-direction: column; gap: 2.5mm; }
+.even-steps { gap: 4mm; }
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 8.4pt;
+  line-height: 1.36;
+}
+.step-n {
+  background: #0284c7;
+  color: #fff;
+  font-weight: 800;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 8.8pt;
+}
+.sketch-box {
+  background: #f8fafc;
+  border: 1.5px dashed #94a3b8;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 8.2pt;
+  line-height: 1.85;
+  color: #334155;
+}
+
+.poster-card {
+  border-radius: 8px;
+  padding: 5.5px;
+  border: 2px solid #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.p-green { background: #f0fdf4; border-color: #22c55e; }
+.p-blue { background: #f0f9ff; border-color: #0ea5e9; }
+.poster-hdr { font-size: 8.5pt; font-weight: 800; text-align: center; color: #0f172a; line-height: 1.2; }
+.poster-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.poster-imgs img { width: 100%; height: 34mm; object-fit: cover; border-radius: 4px; border: 1px solid #cbd5e1; }
+.poster-txt { font-size: 7.4pt; line-height: 1.3; color: #1e293b; }
+.poster-foot { font-size: 6.9pt; font-weight: 700; text-align: right; color: #475569; margin-top: auto; }
+
+/* Balanced bottom textbook modules */
+.notebook-card {
+  background: #fffdf5;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 5.5px 8px;
+}
+.nb-hdr {
+  font-size: 7.8pt;
+  font-weight: 800;
+  color: #0f766e;
+  margin-bottom: 4px;
+  border-bottom: 1px dashed #cbd5e1;
+  padding-bottom: 2px;
+}
+.u2 .nb-hdr { color: #0369a1; }
+.nb-grid { display: flex; gap: 7px; align-items: stretch; }
+.nb-draw {
+  width: 34mm;
+  min-height: 22mm;
+  border: 1.3px dashed #94a3b8;
+  border-radius: 5px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 6.9pt;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+.nb-lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 7.5pt;
+  line-height: 1.65;
+  color: #334155;
+}
+.memo-box {
+  font-size: 7.4pt;
+  line-height: 1.48;
+  color: #334155;
+}
+.memo-row { margin-bottom: 1.5px; }
+.dir-pills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.dp {
+  border-radius: 6px;
+  padding: 4px 3px;
+  text-align: center;
+  font-size: 6.9pt;
+  line-height: 1.25;
+  border: 1px solid #cbd5e1;
+}
+.dp-n { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.dp-s { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+.dp-e { background: #ecfeff; border-color: #67e8f9; color: #155e75; }
+.dp-w { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+.mini-quiz {
+  background: #f0f9ff;
+  border: 1.2px solid #7dd3fc;
+  border-radius: 6px;
+  padding: 4.5px 7px;
+  font-size: 7.5pt;
+  line-height: 1.35;
+  color: #0c4a6e;
+}
+.bring-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 2px; }
+.bring-item {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 3.5px 4px;
+  text-align: center;
+  font-size: 6.9pt;
+  line-height: 1.25;
+  color: #334155;
+}
+.steps-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5px; margin-top: 2px; }
+.st3 {
+  background: #ffffff;
+  border: 1px solid #bae6fd;
+  border-radius: 5px;
+  padding: 4px 5px;
+  text-align: center;
+  font-size: 7.1pt;
+  line-height: 1.26;
+  color: #1e293b;
+}
+.practice-cell {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 3px;
+  text-align: center;
+  font-size: 6.7pt;
+  font-weight: 700;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.draw-sq {
+  width: 14mm;
+  height: 11mm;
+  border: 1.2px dashed #94a3b8;
+  border-radius: 4px;
+  background: #f8fafc;
+}
+.credits-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 4px 6.5px;
+  font-size: 6.4pt;
+  line-height: 1.28;
+  color: #475569;
+}
+
+/* === Scoped Opener Spread CSS === */
+.spread.u1-opener-scope {
+  width: 297mm;
+  height: 210mm;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 6.5mm 9.5mm 6.5mm 9.5mm;
+  background: linear-gradient(118deg, #075985 0%, #0284c7 46%, #0d9488 80%, #0f766e 100%);
+}
+.u1-opener-scope /* Subtle decorative tropical sun / wave glows */
+.bg-glow-1 {
+  position: absolute;
+  width: 150mm;
+  height: 150mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(125,211,252,0.22) 0%, rgba(125,211,252,0) 70%);
+  top: -45mm;
+  left: -25mm;
+  pointer-events: none;
+}
+.u1-opener-scope .bg-glow-2 {
+  position: absolute;
+  width: 165mm;
+  height: 165mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(94,234,212,0.22) 0%, rgba(94,234,212,0) 70%);
+  bottom: -55mm;
+  right: -25mm;
+  pointer-events: none;
+}
+.u1-opener-scope /* Subtle textbook center gutter shadow */
+.center-fold {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 12mm;
+  transform: translateX(-50%);
+  background: linear-gradient(to right,
+    rgba(15,23,42,0) 0%,
+    rgba(15,23,42,0.12) 45%,
+    rgba(15,23,42,0.22) 50%,
+    rgba(15,23,42,0.12) 55%,
+    rgba(15,23,42,0) 100%);
+  pointer-events: none;
+  z-index: 20;
+}
+.u1-opener-scope /* Top running header */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 3.5mm;
+}
+.u1-opener-scope .top-pill {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.38);
+  color: #ffffff;
+  font-size: 9pt;
+  font-weight: 700;
+  padding: 2.5px 11px;
+  border-radius: 14px;
+  letter-spacing: 0.2px;
+}
+.u1-opener-scope /* Hero Row: Unit Title (left) + Big Question (right) */
+.hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10mm;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 4.5mm;
+}
+.u1-opener-scope .unit-title-block {
+  display: flex;
+  align-items: center;
+  gap: 4.5mm;
+  width: 132mm;
+}
+.u1-opener-scope .unit-badge-lg {
+  background: linear-gradient(145deg, #0d9488 0%, #0f766e 100%);
+  border: 2.5px solid #ffffff;
+  border-radius: 12px;
+  width: 24mm;
+  height: 24mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 5px 14px rgba(15,23,42,0.32);
+  flex-shrink: 0;
+  line-height: 1;
+}
+.u1-opener-scope .ub-lbl { font-size: 8.8pt; font-weight: 800; letter-spacing: 1px; opacity: 0.95; }
+.u1-opener-scope .ub-num { font-size: 24pt; font-weight: 900; margin-top: 1px; }
+.u1-opener-scope .title-text h1 {
+  font-size: 25.5pt;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.08;
+  text-shadow: 0 2px 8px rgba(15,23,42,0.35);
+}
+.u1-opener-scope .title-jp {
+  font-size: 11.5pt;
+  font-weight: 800;
+  color: #fef08a;
+  margin-top: 2mm;
+  text-shadow: 0 1px 4px rgba(15,23,42,0.35);
+}
+.u1-opener-scope /* Big Question Ribbon (Right Side) */
+.bq-card {
+  width: 124mm;
+  background: rgba(255,255,255,0.96);
+  border-radius: 11px;
+  border-left: 5px solid #0d9488;
+  padding: 3.5mm 5mm;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.25);
+}
+.u1-opener-scope .bq-tag {
+  display: inline-block;
+  background: #0d9488;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 800;
+  padding: 1.5px 8px;
+  border-radius: 10px;
+  margin-bottom: 1.8mm;
+  letter-spacing: 0.4px;
+}
+.u1-opener-scope .bq-en {
+  font-size: 11.2pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.28;
+}
+.u1-opener-scope .bq-jp {
+  font-size: 9pt;
+  color: #334155;
+  margin-top: 1.2mm;
+  line-height: 1.3;
+}
+.u1-opener-scope /* Middle Panoramic Photo Strip (4 Iconic Cards across the spread) */
+.photo-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5.5mm;
+  position: relative;
+  z-index: 12;
+  margin-bottom: 4.5mm;
+}
+.u1-opener-scope .photo-connector {
+  position: absolute;
+  top: 50%;
+  left: 6%;
+  right: 6%;
+  height: 3px;
+  background: linear-gradient(to right, #38bdf8, #5eead4, #facc15, #38bdf8);
+  z-index: 1;
+  opacity: 0.85;
+}
+.u1-opener-scope .p-card {
+  background: #ffffff;
+  border-radius: 11px;
+  padding: 2.5mm 2.5mm 3mm 2.5mm;
+  box-shadow: 0 8px 20px rgba(15,23,42,0.28);
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+}
+.u1-opener-scope .p-card.rot-l { transform: rotate(-0.8deg); }
+.u1-opener-scope .p-card.rot-r { transform: rotate(0.8deg); }
+.u1-opener-scope .p-img-wrap {
+  width: 100%;
+  height: 54mm;
+  border-radius: 7px;
+  overflow: hidden;
+  position: relative;
+  background: #e2e8f0;
+  margin-bottom: 2.4mm;
+}
+.u1-opener-scope .p-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.u1-opener-scope .p-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  color: #ffffff;
+  font-size: 8.8pt;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(15,23,42,0.3);
+}
+.u1-opener-scope .b1 { background: #0284c7; }
+.u1-opener-scope .b2 { background: #0d9488; }
+.u1-opener-scope .b3 { background: #ea580c; }
+.u1-opener-scope .b4 { background: #7c3aed; }
+.u1-opener-scope .p-title {
+  font-size: 10.6pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.2;
+}
+.u1-opener-scope .p-jp {
+  font-size: 8.8pt;
+  font-weight: 700;
+  color: #0f766e;
+  margin-top: 1px;
+  margin-bottom: 1.5mm;
+}
+.u1-opener-scope .p-desc {
+  font-size: 9.2pt;
+  color: #334155;
+  line-height: 1.3;
+}
+.u1-opener-scope /* Bottom Interactive Row: Dialogue (Left) + Learning Roadmap & Talk Time (Right) */
+.bottom-row {
+  display: flex;
+  gap: 12mm;
+  position: relative;
+  z-index: 12;
+  flex: 1;
+}
+.u1-opener-scope .dialogue-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 11px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.2mm;
+}
+.u1-opener-scope .d-row {
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+}
+.u1-opener-scope .d-av {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 5px rgba(15,23,42,0.22);
+  flex-shrink: 0;
+  background: #e0f2fe;
+}
+.u1-opener-scope .d-bub {
+  flex: 1;
+  padding: 4.5px 9px;
+  border-radius: 9px;
+  font-size: 9.6pt;
+  line-height: 1.3;
+  border: 1.3px solid #cbd5e1;
+}
+.u1-opener-scope .db-bird { background: #fffbeb; border-color: #f59e0b; }
+.u1-opener-scope .db-turtle { background: #f0f9ff; border-color: #38bdf8; }
+.u1-opener-scope .db-kid { background: #f0fdfa; border-color: #2dd4bf; }
+.u1-opener-scope .spk { font-weight: 800; color: #0f172a; }
+.u1-opener-scope .roadmap-panel {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  border-radius: 11px;
+  padding: 3.5mm 4.5mm;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.u1-opener-scope .rm-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+}
+.u1-opener-scope .rm-title {
+  font-size: 10.4pt;
+  font-weight: 900;
+  color: #0369a1;
+}
+.u1-opener-scope .rm-jp { font-size: 9pt; color: #475569; font-weight: 700; }
+.u1-opener-scope .rm-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+  margin-bottom: 2.5mm;
+}
+.u1-opener-scope .rm-step {
+  background: #f0f9ff;
+  border: 1.3px solid #7dd3fc;
+  border-radius: 8px;
+  padding: 3mm 2mm;
+  text-align: center;
+}
+.u1-opener-scope .rs-num {
+  font-size: 8.6pt;
+  font-weight: 900;
+  color: #0284c7;
+  margin-bottom: 1mm;
+}
+.u1-opener-scope .rs-en {
+  font-size: 9.2pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+}
+.u1-opener-scope .rs-jp {
+  font-size: 8.5pt;
+  color: #475569;
+  margin-top: 1mm;
+}
+.u1-opener-scope .talk-strip {
+  background: #0f766e;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 2.5mm 3.8mm;
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+  font-size: 9.5pt;
+  line-height: 1.28;
+}
+.u1-opener-scope .talk-pill {
+  background: #facc15;
+  color: #0f172a;
+  font-size: 8.4pt;
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.u1-opener-scope /* Footer page numbers */
+.foot-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2.5mm;
+  position: relative;
+  z-index: 15;
+}
+.u1-opener-scope .pnum {
+  background: rgba(255,255,255,0.92);
+  color: #0f172a;
+  font-size: 9.2pt;
+  font-weight: 900;
+  padding: 1.5px 9px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(15,23,42,0.2);
+}
+.u1-opener-scope .foot-mid {
+  color: rgba(255,255,255,0.9);
+  font-size: 8.8pt;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+</style>
+</head>
+<body>
+
+<section id="spread-opener" class="spread u1-opener-scope">
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+  <div class="center-fold"></div>
+
+  <!-- Top Running Bar -->
+  <div class="top-bar">
+    <span class="top-pill">Grade 3 Social Studies — Guam Edition &nbsp;|&nbsp; Our Island Guam</span>
+    <span class="top-pill">Unit 1 Opener (p.1–2)</span>
+  </div>
+
+  <!-- Hero Title + Big Question -->
+  <div class="hero-row">
+    <div class="unit-title-block">
+      <div class="unit-badge-lg">
+        <span class="ub-lbl">UNIT</span>
+        <span class="ub-num">1</span>
+      </div>
+      <div class="title-text">
+        <h1>Our Island Guam</h1>
+        <div class="title-jp">Exploring Our School &amp; Our Island Home</div>
+      </div>
+    </div>
+
+    <div class="bq-card">
+      <div class="bq-tag">BIG QUESTION</div>
+      <div class="bq-en">What is the area around our school and our island Guam like?</div>
+      <div class="bq-jp">Explore land, roads, public places, and history across Guam!</div>
+    </div>
+  </div>
+
+  <!-- 4 Iconic Real-Photo Cards Spanning Across Center Fold -->
+  <div class="photo-strip">
+    <div class="photo-connector"></div>
+
+    <div class="p-card rot-l">
+      <div class="p-img-wrap">
+        <img src="assets/uog_mangilao.jpg" alt="Mangilao & UOG"/>
+        <span class="p-badge b1">1. Around School</span>
+      </div>
+      <div class="p-title">Mangilao &amp; School</div>
+      <div class="p-jp">Around Mangilao</div>
+      <div class="p-desc">Explore roads, homes, parks, and UOG around our school!</div>
+    </div>
+
+    <div class="p-card rot-r">
+      <div class="p-img-wrap">
+        <img src="assets/two_lovers_point.jpg" alt="Two Lovers Point"/>
+        <span class="p-badge b2">2. Land &amp; Nature</span>
+      </div>
+      <div class="p-title">Cliffs, Hills &amp; Sea</div>
+      <div class="p-jp">Highlands &amp; Coast</div>
+      <div class="p-desc">High northern cliffs, green southern hills, and blue ocean!</div>
+    </div>
+
+    <div class="p-card rot-l">
+      <div class="p-img-wrap">
+        <img src="assets/marine_corps_drive.jpg" alt="Marine Corps Drive"/>
+        <span class="p-badge b3">3. Traffic</span>
+      </div>
+      <div class="p-title">Route 1 &amp; Links</div>
+      <div class="p-jp">Marine Corps Drive</div>
+      <div class="p-desc">Main roads, buses, airport, and port connect all 19 villages!</div>
+    </div>
+
+    <div class="p-card rot-r">
+      <div class="p-img-wrap">
+        <img src="assets/latte_stone_park.jpg" alt="Latte Stone Park"/>
+        <span class="p-badge b4">4. Heritage</span>
+      </div>
+      <div class="p-title">Public &amp; Old Places</div>
+      <div class="p-jp">Culture &amp; Heritage</div>
+      <div class="p-desc">Libraries, museums, and ancient Chamorro Latte Stones!</div>
+    </div>
+  </div>
+
+  <!-- Bottom Interactive Dialogue + Roadmap -->
+  <div class="bottom-row">
+    <div class="dialogue-panel">
+      <div class="d-row">
+        <img src="assets/bird.png" class="d-av" alt="Ko'ko'"/>
+        <div class="d-bub db-bird"><span class="spk">Ko'ko' (Bird):</span> Håfa Adai! Welcome to Grade 3 Social Studies! What is your favorite place in Guam?</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/turtle.png" class="d-av" alt="Kame"/>
+        <div class="d-bub db-turtle"><span class="spk">Kame (Turtle):</span> First, let's explore around our school. Then let's discover all 19 villages of Guam!</div>
+      </div>
+      <div class="d-row">
+        <img src="assets/leo_smile.png" class="d-av" alt="Leo"/>
+        <div class="d-bub db-kid"><span class="spk">Leo:</span> I want to learn how to read maps and make a cool Guam PR poster!</div>
+      </div>
+    </div>
+
+    <div class="roadmap-panel">
+      <div>
+        <div class="rm-hdr">
+          <span class="rm-title">Unit 1 Learning Journey</span>
+          <span class="rm-jp">4 Steps to Explore Guam</span>
+        </div>
+        <div class="rm-steps">
+          <div class="rm-step">
+            <div class="rs-num">Step 1</div>
+            <div class="rs-en">Around School</div>
+            <div class="rs-jp">Mangilao Walk</div>
+          </div>
+          <div class="rm-step">
+            <div class="rs-num">Step 2</div>
+            <div class="rs-en">Maps &amp; Symbols</div>
+            <div class="rs-jp">Maps &amp; Symbols</div>
+          </div>
+          <div class="rm-step">
+            <div class="rs-num">Step 3</div>
+            <div class="rs-en">Land &amp; Traffic</div>
+            <div class="rs-jp">Land &amp; Roads</div>
+          </div>
+          <div class="rm-step">
+            <div class="rs-num">Step 4</div>
+            <div class="rs-en">Guam PR Poster</div>
+            <div class="rs-jp">Promote Guam</div>
+          </div>
+        </div>
+      </div>
+      <div class="talk-strip">
+        <span class="talk-pill">TALK TIME</span>
+        <div><b>Point to a photo and say in English:</b> "I know this place! It is ______. I like it because ______."</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Page Numbers -->
+  <div class="foot-bar">
+    <span class="pnum">1</span>
+    <span class="foot-mid">Japanese School of Guam &nbsp;•&nbsp; Grade 3 Social Studies (Unit 1 Opener)</span>
+    <span class="pnum">2</span>
+  </div>
+</section>
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 1 • Favorite Places (p.3–4)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">1</span>
+      <h1>Our Favorite Places</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Talk about our favorite places in Guam and find out what is special about them.</div>
+      <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> Håfa Adai! Welcome to Grade 3 Social Studies! Our school is in <b>Mangilao, Guam</b>. Let's explore together!</div>
+        </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/tumon_bay.jpg" alt="Tumon Bay: Clear blue ocean and sandy beach."/><span class="ph-badge">Nature</span></div>
+      <div class="ph-cap">Tumon Bay: Clear blue ocean and sandy beach.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/uog_mangilao.jpg" alt="University of Guam (Mangilao): Near our school!"/><span class="ph-badge">Education</span></div>
+      <div class="ph-cap">University of Guam (Mangilao): Near our school!</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/guam_museum.jpg" alt="Guam Museum (Hagåtña): Learn Guam's history."/><span class="ph-badge">Public Place</span></div>
+      <div class="ph-cap">Guam Museum (Hagåtña): Learn Guam's history.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/two_lovers_point.jpg" alt="Two Lovers Point: A high cliff over the sea."/><span class="ph-badge">Landform</span></div>
+      <div class="ph-cap">Two Lovers Point: A high cliff over the sea.</div>
+    </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Look Closely!"/>
+          <div class="m-body"><b>Kame's Look Closely!</b> Look at the four photos above. Which place have you visited? What did you see or hear there?</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">3</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Our Favorite Places</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">What Do Our Friends Say?</div>
+      <div class="stack-sm">
+        <div class="bubble-row">
+          <img src="assets/hana_laugh.png" class="avatar av-kid" alt="Hana"/>
+          <div class="bubble b-blue"><span class="spk">Hana:</span> I love <b>Tumon Bay</b>! There are many tall hotels and shops near the beach.</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/ken.png" class="avatar av-kid" alt="Ken"/>
+          <div class="bubble b-amber"><span class="spk">Ken:</span> I like <b>Mangilao</b> near our school. Big Route 10 has many cars and buses!</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/mina.png" class="avatar av-kid" alt="Mina"/>
+          <div class="bubble b-green"><span class="spk">Mina:</span> I want to visit the <b>Guam Museum</b> in Hagåtña to see old things from long ago.</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/leo_wow.png" class="avatar av-kid" alt="Leo"/>
+          <div class="bubble b-coral"><span class="spk">Leo:</span> Look at <b>Two Lovers Point</b>! Why is the north cliff flat and high?</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Five Things We Will Look For in Grade 3</div>
+        <div class="five-grid">
+          <div class="five-item"><b>1. Land</b><br/>Hills, flat land, rivers</div>
+          <div class="five-item"><b>2. Land Use</b><br/>Homes, shops, farms</div>
+          <div class="five-item"><b>3. Traffic</b><br/>Roads, buses, port, airport</div>
+          <div class="five-item"><b>4. Public Places</b><br/>Offices, libraries, hospitals</div>
+          <div class="five-item"><b>5. Old Buildings</b><br/>Historic sites &amp; stones</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Let's Share!"/>
+          <div class="m-body"><b>Kame's Let's Share!</b> Tell your partner: <i>"My favorite place is ________. I like it because ________."</i></div>
+        </div>
+      </div>
+      <div class="notebook-card mt-6">
+        <div class="nb-hdr">My Favorite Place in Guam (Try Writing &amp; Drawing!)</div>
+        <div class="nb-grid">
+          <div class="nb-draw">Draw a quick<br/>picture here!</div>
+          <div class="nb-lines">
+            <div><b>Place Name:</b> _______________________</div>
+            <div><b>Where is it?</b> _______________________</div>
+            <div><b>Why I like it:</b> _____________________</div>
+            <div>___________________________________</div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Hint:"/>
+          <div class="m-body"><b>Ko'ko's Hint:</b> Which of the 5 topics above matches your favorite place? Circle one: <b>1. Land &nbsp; 2. Land Use &nbsp; 3. Traffic &nbsp; 4. Public Places &nbsp; 5. Old Buildings</b></div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> Guam, Mangilao, favorite place, ocean, cliff, museum</div>
+    
+    </div>
+    <div class="page-num right-num">4</div>
+  </div>
+</section>
+
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 2 • Compass & Directions (p.5–6)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">2</span>
+      <h1>Looking Around Our School from a High Place</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Look in four directions from a high place and see what is around our school.</div>
+      <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> When we look from a high place, we can see roads, buildings, trees, and the blue ocean!</div>
+        </div>
+      <div class="mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:74mm;"><img src="assets/tumon_hotels.jpg" alt="Looking from a high place in Guam: We can see tall buildings, green trees, and the blue sea."/><span class="ph-badge">High View</span></div>
+      <div class="ph-cap">Looking from a high place in Guam: We can see tall buildings, green trees, and the blue sea.</div>
+    </div>
+      </div>
+      <div class="flex-row mt-6">
+        <div class="compass-box"><svg viewBox="0 0 90 90" width="76" height="76">
+  <circle cx="45" cy="45" r="38" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="45,10 51,45 45,39 39,45" fill="#dc2626"/>
+  <polygon points="45,80 51,45 45,51 39,45" fill="#64748b"/>
+  <polygon points="80,45 45,39 51,45 45,51" fill="#94a3b8"/>
+  <polygon points="10,45 45,39 39,45 45,51" fill="#94a3b8"/>
+  <text x="45" y="10" dy="-1" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="45" y="89" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">S</text>
+  <text x="86" y="49" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">E</text>
+  <text x="4" y="49" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">W</text>
+</svg></div>
+        <div class="box-soft flex-1" style="display:flex;flex-direction:column;justify-content:center;padding:7px 9px;">
+          <div class="box-title" style="font-size:8.8pt;">Learning Point: Four Directions</div>
+          <p class="sm-p" style="font-size:8pt;">Use a <b>compass</b> to find <b>North (N)</b>, <b>South (S)</b>, <b>East (E)</b>, and <b>West (W)</b>. On most maps, <b>North</b> is always at the top!</p>
+        </div>
+      </div>
+      <div class="dir-pills mt-6">
+        <div class="dp dp-n"><b>North (N)</b><br/>Top of map</div>
+        <div class="dp dp-s"><b>South (S)</b><br/>Bottom of map</div>
+        <div class="dp dp-e"><b>East (E)</b><br/>Right (Ocean)</div>
+        <div class="dp dp-w"><b>West (W)</b><br/>Left (Route 10)</div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Compass Check:"/>
+          <div class="m-body"><b>Ko'ko's Compass Check:</b> Stand up in your classroom! Use a compass and point to <b>North, South, East,</b> and <b>West</b>.</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">5</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Looking Around Our School from a High Place</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Map Around Japanese School of Guam (Mangilao)</div>
+      <div class="svg-frame" style="height:68mm;">
+        <svg viewBox="0 0 420 220" width="100%" height="100%">
+          <rect x="0" y="0" width="420" height="220" fill="#f0fdf4"/>
+          <path d="M355,0 Q340,70 360,130 Q375,180 350,220 L420,220 L420,0 Z" fill="#bae6fd"/>
+          <text x="388" y="110" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">Pacific</text>
+          <text x="388" y="125" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">Ocean</text>
+          <path d="M120,0 L105,220" stroke="#f59e0b" stroke-width="11" fill="none"/>
+          <path d="M120,0 L105,220" stroke="#fef3c7" stroke-width="2" stroke-dasharray="6,5" fill="none"/>
+          <text x="86" y="45" font-size="10" font-weight="800" fill="#b45309">Route 10</text>
+          <path d="M114,88 L300,88 L325,25" stroke="#fb923c" stroke-width="7" fill="none"/>
+          <text x="235" y="80" font-size="9.5" font-weight="700" fill="#c2410c">Route 15</text>
+          <rect x="170" y="96" width="66" height="36" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+          <text x="203" y="112" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Our School</text>
+          <text x="203" y="124" font-size="8" fill="#dbeafe" text-anchor="middle">(Mangilao)</text>
+          <rect x="35" y="68" width="58" height="24" rx="4" fill="#fff" stroke="#64748b"/>
+          <text x="64" y="83" font-size="8.5" font-weight="700" fill="#334155" text-anchor="middle">Shops</text>
+          <rect x="26" y="138" width="68" height="28" rx="4" fill="#fef2f2" stroke="#dc2626"/>
+          <text x="60" y="150" font-size="8.5" font-weight="700" fill="#991b1b" text-anchor="middle">Santa Teresita</text>
+          <text x="60" y="160" font-size="8" fill="#991b1b" text-anchor="middle">Church</text>
+          <rect x="260" y="136" width="74" height="30" rx="4" fill="#eff6ff" stroke="#2563eb"/>
+          <text x="297" y="149" font-size="8.5" font-weight="700" fill="#1e40af" text-anchor="middle">University of</text>
+          <text x="297" y="160" font-size="8.5" font-weight="700" fill="#1e40af" text-anchor="middle">Guam (UOG)</text>
+          <rect x="155" y="20" width="76" height="24" rx="4" fill="#fff" stroke="#16a34a"/>
+          <text x="193" y="35" font-size="8.5" font-weight="700" fill="#166534" text-anchor="middle">Homes &amp; Trees</text>
+          <rect x="155" y="174" width="84" height="24" rx="4" fill="#fff" stroke="#0f766e"/>
+          <text x="197" y="189" font-size="8.5" font-weight="700" fill="#115e59" text-anchor="middle">Mayor's Office</text>
+          <circle cx="32" cy="24" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.5"/>
+          <text x="32" y="28" font-size="11" font-weight="800" fill="#dc2626" text-anchor="middle">N ↑</text>
+        </svg>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+          <img src="assets/yuki.png" class="avatar av-kid" alt="Yuki"/>
+          <div class="bubble b-green"><span class="spk">Yuki:</span> To the <b>West</b>, there is busy Route 10, shops, and Santa Teresita Church!</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/sora.png" class="avatar av-kid" alt="Sora"/>
+          <div class="bubble b-blue"><span class="spk">Sora:</span> To the <b>East</b>, we see the University of Guam and the Pacific Ocean!</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Question:"/>
+          <div class="m-body"><b>Ko'ko's Question:</b> Look at the map! What can you find to the North and South of our school?</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Check Around Our School (4 Directions)</div>
+        <table class="tb-table compact-tb">
+          <thead><tr><th style="width:24%;">Direction</th><th>What We Can See</th></tr></thead>
+          <tbody>
+            <tr><td><b>North (N)</b></td><td>Quiet homes and green tropical trees</td></tr>
+            <tr><td><b>South (S)</b></td><td>Mangilao Mayor's Office</td></tr>
+            <tr><td><b>East (E)</b></td><td>University of Guam (UOG) &amp; Pacific Ocean</td></tr>
+            <tr><td><b>West (W)</b></td><td>Route 10, shops &amp; Santa Teresita Church</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mini-quiz mt-6">
+        <b>Quick Compass Quiz:</b> &nbsp;1) Which way is the Pacific Ocean? <b>( East / West )</b> &nbsp; 2) Which way is Route 10? <b>( East / West )</b>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> North, South, East, West, compass, direction</div>
+    
+    </div>
+    <div class="page-num right-num">6</div>
+  </div>
+</section>
+
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 3 • School Exploration (p.7–8)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">3</span>
+      <h1>Exploring Around Our School</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Make a plan to explore around our school and check what to look for.</div>
+      <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> Let's walk outside in <b>two courses</b> so we can compare different parts of Mangilao!</div>
+        </div>
+      <div class="course-card c-red even-gap" style="padding:7px 10px;font-size:8.4pt;">
+        <b>Course A: Main Road Course (West — Route 10)</b><br/>
+        Walk along Route 10. Look at the busy road, shops, Santa Teresita Church, and the Mayor's Office.
+      </div>
+      <div class="course-card c-blue even-gap" style="padding:7px 10px;font-size:8.4pt;">
+        <b>Course B: Village &amp; Campus Course (East — UOG)</b><br/>
+        Walk toward the quiet homes, green trees, University of Guam (UOG), and the ocean side.
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:52mm;"><img src="assets/marine_corps_drive.jpg" alt="A wide main road in Guam with many cars."/><span class="ph-badge">Course A</span></div>
+      <div class="ph-cap">A wide main road in Guam with many cars.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:52mm;"><img src="assets/uog_mangilao.jpg" alt="University of Guam (UOG) in Mangilao."/><span class="ph-badge">Course B</span></div>
+      <div class="ph-cap">University of Guam (UOG) in Mangilao.</div>
+    </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">What to Bring on Our Field Trip</div>
+        <div class="bring-grid">
+          <div class="bring-item"><b>1. Blank Map</b><br/>&amp; clipboard</div>
+          <div class="bring-item"><b>2. Pencils</b><br/>Red &amp; blue</div>
+          <div class="bring-item"><b>3. Hat &amp; Water</b><br/>For Guam sun</div>
+          <div class="bring-item"><b>4. Tablet</b><br/>Or camera</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">7</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Exploring Around Our School</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">What Should We Look For?</div>
+      <div class="box-soft">
+        <ul class="check-list">
+          <li><b>Land:</b> Is the ground flat or hilly? Are there many trees?</li>
+          <li><b>Buildings:</b> Are there houses, shops, schools, or churches?</li>
+          <li><b>Roads &amp; Traffic:</b> Are the roads wide or narrow? Many cars?</li>
+          <li><b>Public Places:</b> Where are the Mayor's Office or post office?</li>
+        </ul>
+      </div>
+      <div class="grid-2 mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:42mm;"><img src="assets/guam_houses_village.jpg" alt="A village Mayor's Office and parking area."/><span class="ph-badge">Public Place</span></div>
+      <div class="ph-cap">A village Mayor's Office and parking area.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:42mm;"><img src="assets/guam_farm_tropical.jpg" alt="Green tropical trees near the coast."/><span class="ph-badge">Nature</span></div>
+      <div class="ph-cap">Green tropical trees near the coast.</div>
+    </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-warn">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Safety Rules:"/>
+          <div class="m-body"><b>Kame's Safety Rules:</b> 1. Stay with your group. 2. Watch for cars! 3. Drink water &amp; wear a hat in the Guam sun! 4. Take notes.</div>
+        </div>
+      </div>
+      <div class="notebook-card mt-6">
+        <div class="nb-hdr">Sample Field Trip Memo (How to Take Good Notes)</div>
+        <div class="memo-box">
+          <div class="memo-row"><b>Course:</b> Course A (West — Route 10) &nbsp;|&nbsp; <b>Weather:</b> Sunny</div>
+          <div class="memo-row">• <b>Roads:</b> Route 10 is very wide! Many cars, trucks, and buses pass by.</div>
+          <div class="memo-row">• <b>Buildings:</b> I saw shops, a big church (Santa Teresita), and the Mayor's Office!</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Ready Check:"/>
+          <div class="m-body"><b>Ko'ko's Ready Check:</b> ☐ I know my course (A or B) &nbsp; ☐ I have water &amp; a hat &nbsp; ☐ I am ready to write notes!</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> explore, course, main road, quiet, safety, notes</div>
+    
+    </div>
+    <div class="page-num right-num">8</div>
+  </div>
+</section>
+
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 4 • Blank Map Skills (p.9–10)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">4</span>
+      <h1>Writing What We Found on a Blank Map</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Put what we saw on a blank map so everyone can understand it easily.</div>
+      <div class="section-bar">Student's Field Map (Notes &amp; Drawings)</div>
+      <div class="svg-frame" style="height:88mm;">
+        <svg viewBox="0 0 400 250" width="100%" height="100%">
+          <rect x="0" y="0" width="400" height="250" fill="#fffbeb"/>
+          <path d="M115,0 L98,250" stroke="#fca5a5" stroke-width="14" fill="none"/>
+          <path d="M110,115 L350,115" stroke="#93c5fd" stroke-width="9" fill="none"/>
+          <rect x="166" y="96" width="66" height="36" rx="6" fill="#2563eb"/>
+          <text x="199" y="118" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">School</text>
+          <rect x="10" y="18" width="90" height="44" rx="5" fill="#fef08a" stroke="#ca8a04" stroke-width="1.3"/>
+          <text x="18" y="36" font-size="9.5" font-weight="700" fill="#713f12">Many cars!</text>
+          <text x="18" y="51" font-size="8.5" fill="#713f12">Wide Route 10</text>
+          <rect x="10" y="156" width="90" height="46" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="1.3"/>
+          <text x="18" y="174" font-size="9.5" font-weight="700" fill="#7f1d1d">Big Church</text>
+          <text x="18" y="189" font-size="8.5" fill="#7f1d1d">Santa Teresita</text>
+          <rect x="255" y="20" width="130" height="46" rx="5" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+          <text x="263" y="38" font-size="9.5" font-weight="700" fill="#14532d">Quiet houses</text>
+          <text x="263" y="53" font-size="8.5" fill="#14532d">Many palm trees</text>
+          <rect x="255" y="156" width="130" height="48" rx="5" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.3"/>
+          <text x="263" y="175" font-size="9.5" font-weight="700" fill="#1e3a8a">UOG Campus</text>
+          <text x="263" y="190" font-size="8.5" fill="#1e3a8a">Big university!</text>
+        </svg>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+          <img src="assets/ken.png" class="avatar av-kid" alt="Ken"/>
+          <div class="bubble b-amber"><span class="spk">Ken:</span> We used sticky notes and colors! Red is Course A, and Blue is Course B.</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/hana.png" class="avatar av-kid" alt="Hana"/>
+          <div class="bubble b-blue"><span class="spk">Hana:</span> It is easy to remember what we saw when we draw on the map!</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">3 Steps to Make Your Blank Map</div>
+        <div class="steps-3">
+          <div class="st3"><b>Step 1</b><br/>Mark our school in the center</div>
+          <div class="st3"><b>Step 2</b><br/>Color Route 10 &amp; Route 15</div>
+          <div class="st3"><b>Step 3</b><br/>Add sticky notes &amp; drawings</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">9</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Writing What We Found on a Blank Map</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">Teacher's Map (Using Map Symbols)</div>
+      <div class="svg-frame" style="height:74mm;">
+        <svg viewBox="0 0 400 220" width="100%" height="100%">
+          <rect x="0" y="0" width="400" height="220" fill="#f8fafc"/>
+          <path d="M350,0 L350,220 L400,220 L400,0 Z" fill="#bae6fd"/>
+          <path d="M115,0 L100,220" stroke="#f59e0b" stroke-width="9" fill="none"/>
+          <path d="M110,100 L335,100" stroke="#94a3b8" stroke-width="5" fill="none"/>
+          <circle cx="195" cy="100" r="14" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+          <text x="195" y="106" font-size="14" font-weight="800" fill="#1e293b" text-anchor="middle">文</text>
+          <text x="195" y="126" font-size="8.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">Our School</text>
+          <circle cx="65" cy="152" r="13" fill="#fff" stroke="#dc2626" stroke-width="1.8"/>
+          <text x="65" y="158" font-size="15" font-weight="800" fill="#1e293b" text-anchor="middle">✝</text>
+          <text x="65" y="176" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">Church</text>
+          <circle cx="165" cy="175" r="13" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+          <text x="165" y="180" font-size="14" font-weight="800" fill="#1e293b" text-anchor="middle">◎</text>
+          <text x="165" y="199" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">Mayor's Office</text>
+          <circle cx="68" cy="56" r="13" fill="#fff" stroke="#dc2626" stroke-width="1.8"/>
+          <text x="68" y="61" font-size="13" font-weight="800" fill="#dc2626" text-anchor="middle">〒</text>
+          <text x="68" y="80" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">Post Office</text>
+          <circle cx="295" cy="148" r="14" fill="#fff" stroke="#2563eb" stroke-width="1.8"/>
+          <text x="295" y="154" font-size="14" font-weight="800" fill="#1e293b" text-anchor="middle">文</text>
+          <text x="295" y="173" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">UOG</text>
+          <text x="275" y="48" font-size="14" fill="#15803d" text-anchor="middle">🌲 🌲 🌲</text>
+          <text x="275" y="64" font-size="8" font-weight="700" fill="#166534" text-anchor="middle">Green Trees</text>
+        </svg>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Look at the small marks on the Teacher's Map! They are called <b>map symbols</b>. Anyone can read them quickly!</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Compare both maps! Which one fits more places cleanly?</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Compare the Two Maps!</div>
+        <table class="tb-table compact-tb">
+          <thead><tr><th>Point</th><th>Student's Field Map</th><th>Teacher's Map (Symbols)</th></tr></thead>
+          <tbody>
+            <tr><td><b>Good Point</b></td><td>Shows feelings &amp; details with notes</td><td>Clean, neat, and fits many places</td></tr>
+            <tr><td><b>Who Can Read?</b></td><td>Great for our own class notes</td><td>Anyone in the world can read quickly!</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mini-quiz mt-6">
+        <b>Find on the Teacher's Map:</b> &nbsp;School = <b>文</b> &nbsp;|&nbsp; Post Office = <b>〒</b> &nbsp;|&nbsp; Mayor's Office = <b>◎</b> &nbsp;|&nbsp; Church = <b>✝</b>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> blank map, map symbol, sticky note, compare</div>
+    
+    </div>
+    <div class="page-num right-num">10</div>
+  </div>
+</section>
+
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 5 • Around Our School (p.11–12)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">5</span>
+      <h1>Summarizing Around Our School</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Compare the two courses and summarize what the area around our school is like.</div>
+      <div class="section-bar">Comparing Course A and Course B</div>
+      <table class="tb-table spacious-tb">
+        <thead>
+          <tr><th style="width:22%;">Topic</th><th style="width:39%;">Course A (West: Route 10)</th><th style="width:39%;">Course B (East: UOG)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Land</b></td><td>Flat land along the highway</td><td>Green trees and cliffs near the sea</td></tr>
+          <tr><td><b>Buildings</b></td><td>Shops, stores, and church</td><td>Houses and university buildings</td></tr>
+          <tr><td><b>Traffic</b></td><td>Wide road with many cars &amp; buses</td><td>Quiet streets with fewer cars</td></tr>
+          <tr><td><b>Public Places</b></td><td>Mayor's Office, Post Office</td><td>University of Guam (UOG)</td></tr>
+        </tbody>
+      </table>
+      <div class="grid-2 mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:33mm;"><img src="assets/guam_houses_village.jpg" alt="West side: Village office &amp; busy Route 10."/><span class="ph-badge">Course A</span></div>
+      <div class="ph-cap">West side: Village office &amp; busy Route 10.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:33mm;"><img src="assets/uog_mangilao.jpg" alt="East side: University of Guam (UOG)."/><span class="ph-badge">Course B</span></div>
+      <div class="ph-cap">East side: University of Guam (UOG).</div>
+    </div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+          <img src="assets/hana_laugh.png" class="avatar av-kid" alt="Hana"/>
+          <div class="bubble b-blue"><span class="spk">Hana:</span> Even around one school, the <b>West side</b> is busy and the <b>East side</b> is quiet and green!</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/leo.png" class="avatar av-kid" alt="Leo"/>
+          <div class="bubble b-coral"><span class="spk">Leo:</span> Mangilao has our school, UOG, and GCC. No wonder it is called the <b>Village of Education</b>!</div>
+        </div>
+      </div>
+      <div class="notebook-card mt-6">
+        <div class="nb-hdr">My Discovery Around Our School</div>
+        <div class="memo-box">
+          <div class="memo-row">One difference I found between West and East: __________________________________</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">11</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Summarizing Around Our School</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar">From Our School to All of Guam!</div>
+      <div class="photo-card">
+      <div class="ph-wrap" style="height:60mm;"><img src="assets/guam_aerial.jpg" alt="Looking across Tumon Bay toward northern Guam. What is the rest of our island like?"/><span class="ph-badge">Whole Island View</span></div>
+      <div class="ph-cap">Looking across Tumon Bay toward northern Guam. What is the rest of our island like?</div>
+    </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Our Summary of Mangilao</div>
+        <p class="sm-p">Around our school in <b>Mangilao</b>, busy shops and offices are along <b>Route 10</b>. Quiet homes, schools, and the <b>University of Guam</b> are on the east side.</p>
+      </div>
+      <div class="steps-3 mt-6">
+        <div class="st3"><b>Education</b><br/>Our school, UOG &amp; GCC</div>
+        <div class="st3"><b>Main Road</b><br/>Busy Route 10 &amp; Route 15</div>
+        <div class="st3"><b>Community</b><br/>Thursday Night Market</div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Big Question:"/>
+          <div class="m-body"><b>Kame's Big Question:</b> Are other villages in Guam just like Mangilao, or are they very different?</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Next Step:"/>
+          <div class="m-body"><b>Ko'ko's Next Step:</b> Before we fly across all of Guam, let's learn more useful <b>map symbols</b> on the next page!</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> compare, busy, quiet, village, education</div>
+    
+    </div>
+    <div class="page-num right-num">12</div>
+  </div>
+</section>
+
+<section class="spread u1">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 1: Around Our School</span>
+      <span class="jp-ref">Lesson 6 • Map Symbols (p.13–14)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">6</span>
+      <h1>Various Map Symbols</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box"><b>Goal:</b> Learn useful map symbols and how their shapes were made.</div>
+      <div class="sym-list even-sym"><div class="sym-row sym-spacious"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><text x="18" y="27" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">文</text></svg></div><div><b>School</b><br/><span class="sym-desc">Looks like the kanji 文 (learning).</span></div></div>
+<div class="sym-row sym-spacious"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><circle cx="18" cy="18" r="12" fill="none" stroke="#1e293b" stroke-width="2.5"/><circle cx="18" cy="18" r="6" fill="none" stroke="#1e293b" stroke-width="2.5"/></svg></div><div><b>Village / City Office</b><br/><span class="sym-desc">Two circles show a central meeting place.</span></div></div>
+<div class="sym-row sym-spacious"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><text x="18" y="27" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">〒</text></svg></div><div><b>Post Office</b><br/><span class="sym-desc">The mark 〒 stands for mail and post.</span></div></div>
+<div class="sym-row sym-spacious"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="8" y1="8" x2="28" y2="28" stroke="#1e293b" stroke-width="3"/><line x1="28" y1="8" x2="8" y2="28" stroke="#1e293b" stroke-width="3"/></svg></div><div><b>Police Station</b><br/><span class="sym-desc">Crossed sticks show keeping people safe.</span></div></div>
+<div class="sym-row sym-spacious"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="18" y1="18" x2="18" y2="30" stroke="#dc2626" stroke-width="3"/><line x1="18" y1="18" x2="8" y2="8" stroke="#dc2626" stroke-width="3"/><line x1="18" y1="18" x2="28" y2="8" stroke="#dc2626" stroke-width="3"/></svg></div><div><b>Fire Station</b><br/><span class="sym-desc">Looks like an old fire-fighting tool (sasumata).</span></div></div></div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/guam_school_post.jpg" alt="Hagåtña Post Office (〒)"/><span class="ph-badge">Post Office</span></div>
+      <div class="ph-cap">Hagåtña Post Office (〒)</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:46mm;"><img src="assets/guam_fire_police.jpg" alt="Firefighters in Guam (Y)"/><span class="ph-badge">Fire Dept</span></div>
+      <div class="ph-cap">Firefighters in Guam (Y)</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">13</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Various Map Symbols</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="sym-list"><div class="sym-row"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><polygon points="18,4 30,11 30,27 18,32 6,27 6,11" fill="#fff" stroke="#1e293b" stroke-width="2.2"/><line x1="18" y1="11" x2="18" y2="25" stroke="#dc2626" stroke-width="3.2"/><line x1="11" y1="18" x2="25" y2="18" stroke="#dc2626" stroke-width="3.2"/></svg></div><div><b>Hospital</b><br/><span class="sym-desc">A cross inside a shield shows medical help.</span></div></div>
+<div class="sym-row"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><line x1="18" y1="6" x2="18" y2="30" stroke="#1e293b" stroke-width="3"/><line x1="10" y1="14" x2="26" y2="14" stroke="#1e293b" stroke-width="3"/></svg></div><div><b>Church</b><br/><span class="sym-desc">A cross marks a church like Santa Teresita.</span></div></div>
+<div class="sym-row"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><rect x="7" y="9" width="22" height="18" rx="2" fill="none" stroke="#1e293b" stroke-width="2.4"/><line x1="18" y1="9" x2="18" y2="27" stroke="#1e293b" stroke-width="2"/></svg></div><div><b>Library</b><br/><span class="sym-desc">Looks like an open book for reading.</span></div></div>
+<div class="sym-row"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><circle cx="18" cy="9" r="3.2" fill="none" stroke="#0369a1" stroke-width="2.4"/><line x1="18" y1="12" x2="18" y2="29" stroke="#0369a1" stroke-width="2.6"/><line x1="11" y1="17" x2="25" y2="17" stroke="#0369a1" stroke-width="2.4"/><path d="M9,23 Q18,33 27,23" fill="none" stroke="#0369a1" stroke-width="2.6"/></svg></div><div><b>Port / Harbor</b><br/><span class="sym-desc">An anchor shows where big ships stop.</span></div></div>
+<div class="sym-row"><div class="sym-icon"><svg viewBox="0 0 36 36" width="26" height="26"><path d="M18,5 L21,15 L31,19 L31,22 L21,20 L21,27 L25,30 L25,32 L18,30 L11,32 L11,30 L15,27 L15,20 L5,22 L5,19 L15,15 Z" fill="#0369a1"/></svg></div><div><b>Airport</b><br/><span class="sym-desc">An airplane shows where planes take off.</span></div></div></div>
+      <div class="grid-2 mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:36mm;"><img src="assets/guam_hospital.jpg" alt="Guam Memorial Hospital (✚)"/><span class="ph-badge">Hospital</span></div>
+      <div class="ph-cap">Guam Memorial Hospital (✚)</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:36mm;"><img src="assets/cathedral_hagatna.jpg" alt="Cathedral-Basilica in Hagåtña (✝)"/><span class="ph-badge">Church</span></div>
+      <div class="ph-cap">Cathedral-Basilica in Hagåtña (✝)</div>
+    </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Symbol Quiz!"/>
+          <div class="m-body"><b>Kame's Symbol Quiz!</b> Which symbol matches: (1) Guam Airport  (2) Port of Guam  (3) Nieves M. Flores Library?</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Let's Practice Drawing Map Symbols!</div>
+        <div class="bring-grid">
+          <div class="practice-cell"><span>School (文)</span><div class="draw-sq"></div></div>
+          <div class="practice-cell"><span>Post Office (〒)</span><div class="draw-sq"></div></div>
+          <div class="practice-cell"><span>Hospital (✚)</span><div class="draw-sq"></div></div>
+          <div class="practice-cell"><span>Airport (✈)</span><div class="draw-sq"></div></div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> symbol, post office, hospital, port, airport</div>
+    
+    </div>
+    <div class="page-num right-num">14</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 7 • Photos & Maps of Guam (p.15–16)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">7</span>
+      <h1>Looking at Photos and Maps of Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Unit 2 Question:</b> What kinds of places are in Guam, and what are they like?</div>
+      <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> Guam has <b>19 villages</b> and about <b>154,000 people</b>! Let's look at real photos from all over our island!</div>
+        </div>
+      <div class="grid-3 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/two_lovers_point.jpg" alt="North: High cliff"/><span class="ph-badge">North</span></div>
+      <div class="ph-cap">North: High cliff</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/tumon_bay.jpg" alt="West: Tumon Bay"/><span class="ph-badge">West</span></div>
+      <div class="ph-cap">West: Tumon Bay</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/guam_congress.jpg" alt="Capital: Hagåtña"/><span class="ph-badge">Central</span></div>
+      <div class="ph-cap">Capital: Hagåtña</div>
+    </div>
+      </div>
+      <div class="grid-3 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/uog_mangilao.jpg" alt="East: Mangilao"/><span class="ph-badge">East</span></div>
+      <div class="ph-cap">East: Mangilao</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/mt_lamlam.jpg" alt="South: Mt. Lamlam"/><span class="ph-badge">South</span></div>
+      <div class="ph-cap">South: Mt. Lamlam</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:44mm;"><img src="assets/cocos_island.jpg" alt="South: Umatac Bay"/><span class="ph-badge">South</span></div>
+      <div class="ph-cap">South: Umatac Bay</div>
+    </div>
+      </div>
+      <div class="mt-6">
+        <div class="bubble-row">
+          <img src="assets/mina.png" class="avatar av-kid" alt="Mina"/>
+          <div class="bubble b-green"><span class="spk">Mina:</span> North Guam and South Guam look so different! Let's check why.</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Guam at a Glance (Island Facts)</div>
+        <div class="bring-grid">
+          <div class="bring-item"><b>Area</b><br/>~549 km²</div>
+          <div class="bring-item"><b>Villages</b><br/>19 Villages</div>
+          <div class="bring-item"><b>Population</b><br/>~154,000</div>
+          <div class="bring-item"><b>Capital</b><br/>Hagåtña</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">15</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Looking at Photos and Maps of Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">19 Villages of Guam &amp; Eight Directions</div>
+      <div class="svg-map-frame" style="height:114mm; width:96mm; margin:0 auto;">
+        <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <line x1="320" y1="110" x2="326" y2="58" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="320" cy="110" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="326" y="48" width="62" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="357.0" y="61.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Yigo</text><line x1="255" y1="115" x2="204" y2="82" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="255" cy="115" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="128" y="72" width="76" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="166.0" y="85.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Dededo</text><line x1="200" y1="190" x2="112" y2="148" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="200" cy="190" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="26" y="138" width="86" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="69.0" y="151.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Tamuning</text><line x1="264" y1="210" x2="286" y2="198" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="5.4" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="286" y="188" width="102" height="20" rx="5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="337.0" y="201.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">Mangilao ★</text><line x1="164" y1="215" x2="102" y2="194" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="184" width="86" height="20" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="59.0" y="197.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f766e">Hagåtña</text><line x1="78" y1="232" x2="48.0" y2="282" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="78" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="272" width="68" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="48.0" y="285.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Piti</text><line x1="156" y1="336" x2="224" y2="332" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="156" cy="336" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="224" y="322" width="86" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="267.0" y="335.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Talofofo</text><line x1="152" y1="416" x2="206" y2="406" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="206" y="396" width="86" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="249.0" y="409.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Inalåhan</text><line x1="64" y1="411" x2="53.0" y2="438" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="64" cy="411" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="428" width="86" height="20" rx="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="53.0" y="441.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Humåtak</text><g transform="translate(336,442)">
+  <circle cx="0" cy="0" r="28" fill="#ffffff" fill-opacity="0.93" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="0" y1="-20" x2="0" y2="20" stroke="#94a3b8" stroke-width="1.1"/>
+  <line x1="-20" y1="0" x2="20" y2="0" stroke="#94a3b8" stroke-width="1.1"/>
+  <line x1="-14" y1="-14" x2="14" y2="14" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="-14" y1="14" x2="14" y2="-14" stroke="#cbd5e1" stroke-width="1"/>
+  <polygon points="0,-21 4.5,-2 0,-5 -4.5,-2" fill="#dc2626"/>
+  <polygon points="0,21 4.5,2 0,5 -4.5,2" fill="#64748b"/>
+  <text x="0" y="-31" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">N</text>
+  <text x="0" y="39" text-anchor="middle" font-size="10" font-weight="800" fill="#334155">S</text>
+  <text x="34" y="3.5" text-anchor="middle" font-size="10" font-weight="800" fill="#334155">E</text>
+  <text x="-34" y="3.5" text-anchor="middle" font-size="10" font-weight="800" fill="#334155">W</text>
+  <text x="23" y="-20" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0369a1">NE</text>
+  <text x="-23" y="-20" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0369a1">NW</text>
+  <text x="23" y="27" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0369a1">SE</text>
+  <text x="-23" y="27" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0369a1">SW</text>
+</g>
+</svg>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Tip — Eight Directions:"/>
+          <div class="m-body"><b>Kame's Tip — Eight Directions:</b> Between N, S, E, W, we add <b>NE</b>, <b>NW</b>, <b>SE</b>, and <b>SW</b>! Which direction is Hagåtña from Mangilao?</div>
+        </div>
+      </div>
+      <div class="mini-quiz mt-6">
+        <b>Try Eight Directions!</b> &nbsp;1) <b>Yigo</b> is to the <b>( NE / SW )</b> of Mangilao. &nbsp; 2) <b>Humåtak</b> is to the <b>( NW / SW )</b> of Mangilao.
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> island, 19 villages, capital, Hagåtña, eight directions</div>
+    
+    </div>
+    <div class="page-num right-num">16</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 8 • Landforms & Height (p.17–18)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">8</span>
+      <h1>Landforms and Height of Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Compare the landforms and height of northern Guam and southern Guam.</div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/two_lovers_point.jpg" alt="North Guam: Flat coral limestone plateau with tall sea cliffs."/><span class="ph-badge">North (Flat)</span></div>
+      <div class="ph-cap">North Guam: Flat coral limestone plateau with tall sea cliffs.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/mt_lamlam.jpg" alt="South Guam: Mt. Lamlam (406 m), Guam's highest mountain!"/><span class="ph-badge">South (High)</span></div>
+      <div class="ph-cap">South Guam: Mt. Lamlam (406 m), Guam's highest mountain!</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/southern_guam_hills.jpg" alt="South Guam: Rolling hills, red soil, and green valleys."/><span class="ph-badge">Hills &amp; Valley</span></div>
+      <div class="ph-cap">South Guam: Rolling hills, red soil, and green valleys.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/talofofo_falls.jpg" alt="Talofofo River &amp; Falls: Many rivers flow in southern Guam."/><span class="ph-badge">River &amp; Falls</span></div>
+      <div class="ph-cap">Talofofo River &amp; Falls: Many rivers flow in southern Guam.</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">17</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Landforms and Height of Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Height and Landforms Map of Guam</div>
+      <div class="flex-row">
+        <div class="svg-map-frame map-lg" style="height:108mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="290" cy="128" rx="68" ry="62" fill="#fde047" fill-opacity="0.34" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="4,3"/><ellipse cx="118" cy="368" rx="64" ry="86" fill="#fb923c" fill-opacity="0.34" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4,3"/><path d="M 96,368 Q 132,356 156,342 Q 172,334 185,335" fill="none" stroke="#0284c7" stroke-width="3.6" stroke-linecap="round"/><polygon points="80,359 71,375 89,375" fill="#dc2626" stroke="#ffffff" stroke-width="1.4"/><line x1="290" y1="128" x2="164" y2="72" stroke="#a16207" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="290" cy="128" r="4.8" fill="#a16207" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="30" y="62" width="134" height="20" rx="5" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="97.0" y="75.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#a16207">Flat Limestone Plateau</text><line x1="216" y1="160" x2="142" y2="134" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="216" cy="160" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="124" width="126" height="20" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="79.0" y="137.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">Two Lovers Cliff</text><line x1="180" y1="336" x2="212" y2="324" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="180" cy="336" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="212" y="314" width="118" height="20" rx="5" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="271.0" y="327.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0284c7">Talofofo River</text><line x1="80" y1="371" x2="180" y2="406" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="80" cy="371" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="180" y="396" width="140" height="20" rx="5" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="250.0" y="409.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#dc2626">Mt. Lamlam (406 m)</text><line x1="48" y1="481" x2="116" y2="478" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="48" cy="481" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="116" y="468" width="108" height="20" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="170.0" y="481.8" text-anchor="middle" font-size="10.0" font-weight="800" fill="#0f766e">Cocos Island</text>
+</svg>
+        </div>
+        <div class="flex-1">
+          <table class="tb-table compact-tb">
+            <thead><tr><th>Area</th><th>Land &amp; Water</th></tr></thead>
+            <tbody>
+              <tr><td><b>North</b></td><td>Flat coral plateau. Few rivers—rain goes underground!</td></tr>
+              <tr><td><b>South</b></td><td>Volcanic hills &amp; Mt. Lamlam (406 m). Many rivers &amp; waterfalls.</td></tr>
+            </tbody>
+          </table>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row">
+          <img src="assets/leo_wow.png" class="avatar av-kid" alt="Leo"/>
+          <div class="bubble b-coral"><span class="spk">Leo:</span> Why are there no rivers in North Guam?</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Limestone has tiny holes! Rain sinks underground to make Guam's drinking water!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> In the South, red soil holds water, so rivers like Talofofo flow to the sea!</div>
+        </div>
+          </div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Think &amp; Check: North vs. South Landforms</div>
+        <p class="sm-p">If you wanted to build a big shopping mall or airport, which area is easier—<b>flat North Guam</b> or <b>mountainous South Guam</b>? Why?</p>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Fact:"/>
+          <div class="m-body"><b>Kame's Fact:</b> Guam is about <b>48 km</b> long from North to South. You can drive around the whole island in one day!</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> landform, flat plateau, limestone, mountain, Mt. Lamlam, river</div>
+    
+    </div>
+    <div class="page-num right-num">18</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 9 • How Land Is Used (p.19–20)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">9</span>
+      <h1>How Land Is Used in Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Find out how people use land in different parts of Guam.</div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/ypao_beach.jpg" alt="Tumon &amp; Tamuning: Tall hotels, shops, and restaurants for visitors."/><span class="ph-badge">Hotels &amp; Shops</span></div>
+      <div class="ph-cap">Tumon &amp; Tamuning: Tall hotels, shops, and restaurants for visitors.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/guam_houses_village.jpg" alt="Dededo &amp; Mangilao: Many homes, schools, and village offices."/><span class="ph-badge">Homes</span></div>
+      <div class="ph-cap">Dededo &amp; Mangilao: Many homes, schools, and village offices.</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/guam_farm_tropical.jpg" alt="Yigo &amp; South Guam: Farms, fruit trees (mango, papaya, coconut), and nature."/><span class="ph-badge">Farms &amp; Nature</span></div>
+      <div class="ph-cap">Yigo &amp; South Guam: Farms, fruit trees (mango, papaya, coconut), and nature.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/port_of_guam.jpg" alt="Piti (Apra Harbor): Port and warehouses for big cargo ships."/><span class="ph-badge">Port Area</span></div>
+      <div class="ph-cap">Piti (Apra Harbor): Port and warehouses for big cargo ships.</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">19</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">How Land Is Used in Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Land Use Map of Guam</div>
+      <div class="flex-row">
+        <div class="svg-map-frame map-lg" style="height:108mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="272" cy="128" rx="64" ry="52" fill="#93c5fd" fill-opacity="0.32" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4,3"/><ellipse cx="122" cy="376" rx="58" ry="74" fill="#86efac" fill-opacity="0.34" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,3"/><line x1="255" y1="115" x2="156" y2="72" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="255" cy="115" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="22" y="62" width="134" height="20" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="89.0" y="75.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1d4ed8">Homes (Dededo)</text><line x1="200" y1="184" x2="154" y2="144" stroke="#be123c" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="200" cy="184" r="4.8" fill="#be123c" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="134" width="140" height="20" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="84.0" y="147.8" text-anchor="middle" font-size="10.0" font-weight="800" fill="#be123c">Hotels &amp; Shops (Tumon)</text><line x1="264" y1="210" x2="322.0" y2="242" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="256" y="232" width="132" height="20" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="322.0" y="245.8" text-anchor="middle" font-size="10.0" font-weight="800" fill="#0f766e">Schools (Mangilao)</text><line x1="78" y1="232" x2="70.0" y2="286" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="78" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="276" width="112" height="20" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="70.0" y="289.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">Port (Piti)</text><line x1="152" y1="416" x2="198" y2="406" stroke="#15803d" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="198" y="396" width="152" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="274.0" y="409.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#15803d">Farms &amp; Nature (South)</text>
+</svg>
+        </div>
+        <div class="flex-1">
+          <div class="box-soft">
+            <div class="box-title">Where Do People Live?</div>
+            <p class="sm-p">Most people live in the <b>flat North and Central</b> areas! <b>Dededo</b> is the biggest village (~<b>45,000 people</b>).</p>
+          </div>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row">
+          <img src="assets/hana.png" class="avatar av-kid" alt="Hana"/>
+          <div class="bubble b-blue"><span class="spk">Hana:</span> Hotels and shops are near Tumon beach where visitors stay.</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/ken.png" class="avatar av-kid" alt="Ken"/>
+          <div class="bubble b-amber"><span class="spk">Ken:</span> Farms and green forests are in Yigo and the South!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> People use flat land for homes and shops, and green hills for nature!</div>
+        </div>
+          </div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Top 4 Villages by Population (2020 Census)</div>
+        <div class="bring-grid">
+          <div class="bring-item"><b>1. Dededo</b><br/>~44,900</div>
+          <div class="bring-item"><b>2. Yigo</b><br/>~19,300</div>
+          <div class="bring-item"><b>3. Tamuning</b><br/>~18,500</div>
+          <div class="bring-item"><b>4. Mangilao</b><br/>~13,500</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Check:"/>
+          <div class="m-body"><b>Ko'ko's Check:</b> Notice that the top 4 villages are all in <b>North and Central Guam</b> where the land is flat!</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> land use, hotel, residential, farm, port, Dededo, Tumon</div>
+    
+    </div>
+    <div class="page-num right-num">20</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 10 • Transportation (p.21–22)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">10</span>
+      <h1>Transportation in Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Learn how roads, ships, and airplanes connect Guam inside and with the world.</div>
+      <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Guam has <b>no trains</b>! People travel by car and bus, and ships &amp; planes connect us to Japan and the world.</div>
+        </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/marine_corps_drive.jpg" alt="Route 1 (Marine Corps Drive): Guam's busiest main road."/><span class="ph-badge">Main Road</span></div>
+      <div class="ph-cap">Route 1 (Marine Corps Drive): Guam's busiest main road.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/inalahan_village.jpg" alt="Route 4: Scenic coastal road around Southern Guam."/><span class="ph-badge">South Road</span></div>
+      <div class="ph-cap">Route 4: Scenic coastal road around Southern Guam.</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/guam_airport.jpg" alt="A.B. Won Pat Guam International Airport (Tamuning)."/><span class="ph-badge">Airport ✈</span></div>
+      <div class="ph-cap">A.B. Won Pat Guam International Airport (Tamuning).</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/port_of_guam.jpg" alt="Port of Guam (Piti): Over 90% of goods arrive by ship!"/><span class="ph-badge">Port ⚓</span></div>
+      <div class="ph-cap">Port of Guam (Piti): Over 90% of goods arrive by ship!</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">21</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Transportation in Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Main Roads, Airport &amp; Port Map</div>
+      <div class="flex-row">
+        <div class="svg-map-frame map-lg" style="height:108mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_noborder_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M 164,215 L 188,270 L 176,336 L 168,416 L 112,461 L 68,411 L 64,340" fill="none" stroke="#2563eb" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 220,210 L 236,220 L 192,260" fill="none" stroke="#ea580c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 324,110 L 296,175 L 272,205 L 240,225" fill="none" stroke="#16a34a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><line x1="252" y1="130" x2="144" y2="86" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="252" cy="130" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="26" y="76" width="118" height="20" rx="5" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="85.0" y="89.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">Route 1 (Main)</text><line x1="310" y1="145" x2="340.0" y2="58" stroke="#15803d" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="310" cy="145" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="294" y="48" width="92" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="340.0" y="61.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">Route 15</text><line x1="216" y1="205" x2="262" y2="192" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="216" cy="205" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="262" y="182" width="120" height="20" rx="5" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="322.0" y="195.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0284c7">✈ Airport</text><line x1="228" y1="224" x2="248" y2="260" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="228" cy="224" r="4.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="248" y="250" width="100" height="20" rx="5" fill="#fffbeb" stroke="#ea580c" stroke-width="1.5"/>
+<text x="298.0" y="263.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ea580c">Route 10</text><line x1="78" y1="232" x2="71.0" y2="296" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="78" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="286" width="114" height="20" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="71.0" y="299.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">⚓ Port (Piti)</text><line x1="168" y1="416" x2="212" y2="408" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="168" cy="416" r="4.8" fill="#2563eb" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="212" y="398" width="124" height="20" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="274.0" y="411.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2563eb">Route 4 (South)</text>
+</svg>
+        </div>
+        <div class="flex-1">
+          <table class="tb-table compact-tb">
+            <thead><tr><th>Way</th><th>How It Helps Guam</th></tr></thead>
+            <tbody>
+              <tr><td><b>Roads &amp; Buses</b></td><td>Routes 1, 4, 10, 15 connect all 19 villages.</td></tr>
+              <tr><td><b>Airport ✈</b></td><td>Visitors from Japan, Korea &amp; US fly here.</td></tr>
+              <tr><td><b>Port ⚓</b></td><td>Cargo ships bring food, cars &amp; clothes.</td></tr>
+            </tbody>
+          </table>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row">
+          <img src="assets/sora.png" class="avatar av-kid" alt="Sora"/>
+          <div class="bubble b-blue"><span class="spk">Sora:</span> Over 90% of our food and goods come by ship! The Port of Guam is super important!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-amber b-mascot"><span class="spk">Ko'ko' (Bird):</span> Big roads connect the Airport and Port to every village!</div>
+        </div>
+          </div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">How Do Food &amp; Goods Reach Our Homes?</div>
+        <div class="steps-3">
+          <div class="st3"><b>1. Ship / Plane</b><br/>Arrives at Port or Airport</div>
+          <div class="st3"><b>2. Big Trucks</b><br/>Drive on Route 1 &amp; 10</div>
+          <div class="st3"><b>3. Stores &amp; Homes</b><br/>Reaches all 19 villages!</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame's Think:"/>
+          <div class="m-body"><b>Kame's Think:</b> What would happen if big roads like <b>Route 1</b> were closed after a typhoon?</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> transportation, Route 1, Route 4, Route 10, airport, port, cargo ship</div>
+    
+    </div>
+    <div class="page-num right-num">22</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 11 • Public Facilities (p.23–24)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">11</span>
+      <h1>Public Facilities in Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Find where public facilities are in Guam and learn how they help everyone.</div>
+      <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> <b>Public facilities</b> are places for everyone! Many main ones are in Guam's capital, <b>Hagåtña</b>.</div>
+        </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/guam_congress.jpg" alt="Governor's Complex (Adelup): Leaders work for Guam."/><span class="ph-badge">Government</span></div>
+      <div class="ph-cap">Governor's Complex (Adelup): Leaders work for Guam.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/guam_museum.jpg" alt="Guam Museum (Hagåtña): Opened 2016. CHamoru history."/><span class="ph-badge">Museum</span></div>
+      <div class="ph-cap">Guam Museum (Hagåtña): Opened 2016. CHamoru history.</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/guam_library.jpg" alt="Nieves M. Flores Memorial Library (Hagåtña, 1949)."/><span class="ph-badge">Library</span></div>
+      <div class="ph-cap">Nieves M. Flores Memorial Library (Hagåtña, 1949).</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:50mm;"><img src="assets/guam_hospital.jpg" alt="Guam Memorial Hospital (Tamuning): Open 24 hours."/><span class="ph-badge">Hospital</span></div>
+      <div class="ph-cap">Guam Memorial Hospital (Tamuning): Open 24 hours.</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">23</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Public Facilities in Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Where Are Public Facilities Located?</div>
+      <div class="flex-row">
+        <div class="svg-map-frame map-lg" style="height:108mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <line x1="192" y1="200" x2="160" y2="118" stroke="#be123c" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="192" cy="200" r="4.8" fill="#be123c" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="108" width="144" height="20" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="88.0" y="121.8" text-anchor="middle" font-size="9.6" font-weight="800" fill="#be123c">✚ GMH Hospital (Tamuning)</text><line x1="144" y1="215" x2="79.0" y2="178" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="144" cy="215" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="168" width="134" height="20" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="79.0" y="181.8" text-anchor="middle" font-size="9.8" font-weight="800" fill="#1d4ed8">◎ Governor's Complex</text><line x1="166" y1="218" x2="160" y2="286" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="166" cy="218" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="12" y="276" width="148" height="20" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="86.0" y="289.8" text-anchor="middle" font-size="9.4" font-weight="800" fill="#0f766e">◎ Museum &amp; Library (Hagåtña)</text><line x1="264" y1="210" x2="314.0" y2="242" stroke="#15803d" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="264" cy="210" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="240" y="232" width="148" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="314.0" y="245.8" text-anchor="middle" font-size="9.4" font-weight="800" fill="#15803d">◎ Mayor's Office (Mangilao)</text><line x1="255" y1="115" x2="300.0" y2="68" stroke="#15803d" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="255" cy="115" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="224" y="58" width="152" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="300.0" y="71.8" text-anchor="middle" font-size="9.5" font-weight="800" fill="#15803d">◎ Dededo Mayor's Office</text><line x1="152" y1="416" x2="194" y2="406" stroke="#15803d" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="152" cy="416" r="4.8" fill="#15803d" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="194" y="396" width="166" height="20" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="277.0" y="409.8" text-anchor="middle" font-size="9.4" font-weight="800" fill="#15803d">◎ Inalåhan Mayor's Office</text>
+</svg>
+        </div>
+        <div class="flex-1">
+          <div class="box-soft">
+            <div class="box-title">Library Worker's Message</div>
+            <p class="sm-p"><i>"Our main library in Hagåtña and 5 village branches lend books for free. Anyone is welcome!"</i></p>
+          </div>
+          <div class="stack-sm mt-6">
+            <div class="bubble-row">
+          <img src="assets/mina.png" class="avatar av-kid" alt="Mina"/>
+          <div class="bubble b-green"><span class="spk">Mina:</span> Big facilities are in central Hagåtña so people from North and South can visit!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Every one of Guam's 19 villages also has its own <b>Mayor's Office</b> to help local families!</div>
+        </div>
+          </div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">How Public Facilities Help Us Every Day</div>
+        <div class="steps-3">
+          <div class="st3"><b>Learn</b><br/>Schools, Museum &amp; Library</div>
+          <div class="st3"><b>Stay Safe</b><br/>Hospital, Fire &amp; Police</div>
+          <div class="st3"><b>Village Life</b><br/>19 Village Mayor's Offices</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Question:"/>
+          <div class="m-body"><b>Ko'ko's Question:</b> Which public facility in Guam have you visited with your family or school?</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> public facility, capital, museum, library, hospital, Mayor's Office</div>
+    
+    </div>
+    <div class="page-num right-num">24</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 12 • Historic Sites (p.25–26)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">12</span>
+      <h1>Old Buildings and Historic Sites in Guam</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Discover old buildings and historic sites that tell Guam's long history.</div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/latte_stone_park.jpg" alt="Latte Stone Park (Hagåtña): Ancient CHamoru stone pillars."/><span class="ph-badge">Ancient CHamoru</span></div>
+      <div class="ph-cap">Latte Stone Park (Hagåtña): Ancient CHamoru stone pillars.</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/plaza_de_espana.jpg" alt="Plaza de España (Hagåtña): Old stone walls &amp; arches."/><span class="ph-badge">Spanish Era</span></div>
+      <div class="ph-cap">Plaza de España (Hagåtña): Old stone walls &amp; arches.</div>
+    </div>
+      </div>
+      <div class="grid-2 even-gap">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/cathedral_hagatna.jpg" alt="Dulce Nombre de Maria Cathedral-Basilica (Hagåtña)."/><span class="ph-badge">Historic Church</span></div>
+      <div class="ph-cap">Dulce Nombre de Maria Cathedral-Basilica (Hagåtña).</div>
+    </div>
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:58mm;"><img src="assets/fort_soledad.jpg" alt="Fort Nuestra Señora de la Soledad (Humåtak): Old sea fort."/><span class="ph-badge">Old Fort</span></div>
+      <div class="ph-cap">Fort Nuestra Señora de la Soledad (Humåtak): Old sea fort.</div>
+    </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">25</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Old Buildings and Historic Sites in Guam</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Guam's History Timeline &amp; Places</div>
+      <div class="timeline-box">
+        <div class="tl-step"><b>1. Ancient CHamoru Era (1,000+ years ago):</b> People built strong houses on <b>Latte Stones</b> (haligi &amp; tasa).</div>
+        <div class="tl-step"><b>2. Spanish Era (1600s–1800s):</b> <b>Plaza de España</b> and stone forts like <b>Fort Soledad</b> were built.</div>
+        <div class="tl-step"><b>3. Today:</b> Villages like <b>Inalåhan</b> and <b>Humåtak</b> keep CHamoru culture alive!</div>
+      </div>
+      <div class="mt-6">
+        <div class="photo-card">
+      <div class="ph-wrap" style="height:37mm;"><img src="assets/inalahan_village.jpg" alt="Inalåhan Historic Village (South Guam): Traditional CHamoru culture."/><span class="ph-badge">Historic Village</span></div>
+      <div class="ph-cap">Inalåhan Historic Village (South Guam): Traditional CHamoru culture.</div>
+    </div>
+      </div>
+      <div class="stack-sm mt-6">
+        <div class="bubble-row">
+          <img src="assets/leo_smile.png" class="avatar av-kid" alt="Leo"/>
+          <div class="bubble b-coral"><span class="spk">Leo:</span> Many historic sites are in <b>Hagåtña</b> and the <b>Southern villages</b>!</div>
+        </div>
+        <div class="bubble-row">
+          <img src="assets/turtle.png" class="avatar av-mascot" alt="Kame (Turtle)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Kame (Turtle):</span> Old stones and buildings are treasures that teach us about people long ago!</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Where Are Guam's Historic Sites?</div>
+        <table class="tb-table compact-tb">
+          <thead><tr><th style="width:32%;">Area</th><th>Famous Historic Sites</th></tr></thead>
+          <tbody>
+            <tr><td><b>Central (Hagåtña)</b></td><td>Latte Stone Park, Plaza de España, Cathedral-Basilica</td></tr>
+            <tr><td><b>South (Humåtak &amp; Inalåhan)</b></td><td>Fort Nuestra Señora de la Soledad, Inalåhan Historic Village</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's Question:"/>
+          <div class="m-body"><b>Ko'ko's Question:</b> Why do people in Guam work hard to protect old buildings and Latte Stones?</div>
+        </div>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> historic site, Latte Stone, CHamoru, Plaza de España, fort, tradition</div>
+    
+    </div>
+    <div class="page-num right-num">26</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 13 • Summary of Guam (p.27–28)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">13</span>
+      <h1>Summarizing What Guam Is Like</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Put all five topics together to summarize what Guam is like!</div>
+      <div class="summary-cards even-summary">
+        <div class="sum-c sc-1"><b>1. Land &amp; Height</b><br/>North is a flat limestone plateau with few rivers. South has volcanic mountains (Mt. Lamlam, 406 m), red soil, and many rivers and waterfalls.</div>
+        <div class="sum-c sc-2"><b>2. How Land Is Used</b><br/>Tall hotels &amp; shops are in Tumon; most homes are in flat Dededo &amp; North Guam; farms, fruit trees, &amp; green nature spread across the South.</div>
+        <div class="sum-c sc-3"><b>3. Transportation</b><br/>Routes 1, 4, 10, and 15 connect all 19 villages by car &amp; bus. Guam International Airport &amp; the Port of Guam connect Guam to the world.</div>
+        <div class="sum-c sc-4"><b>4. Public Facilities</b><br/>The Guam Museum, main library, and government offices are in central Hagåtña. Every village also has its own Mayor's Office to help families.</div>
+        <div class="sum-c sc-5"><b>5. Old Buildings &amp; History</b><br/>Latte Stones, Plaza de España, Dulce Nombre de Maria Cathedral-Basilica, Fort Soledad, and Inalåhan share Guam's long CHamoru history.</div>
+      </div>
+      <div class="notebook-card mt-6">
+        <div class="nb-hdr">My Favorite Discovery in Unit 1 &amp; 2</div>
+        <div class="memo-box">
+          <div class="memo-row">The most interesting fact I learned about Guam is: _____________________________</div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">27</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Summarizing What Guam Is Like</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Our Complete Summary Map of Guam</div>
+      <div class="flex-row">
+        <div class="svg-map-frame map-lg" style="height:108mm;">
+          <svg viewBox="0 0 400 501" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="400" height="501" fill="#e0f2fe"/>
+  <image href="assets/guam_map_borders_clean.png" x="0" y="0" width="400" height="501" preserveAspectRatio="none"/>
+  <ellipse cx="290" cy="128" rx="64" ry="56" fill="#fde047" fill-opacity="0.28"/><ellipse cx="118" cy="368" rx="60" ry="78" fill="#fb923c" fill-opacity="0.28"/><path d="M 292,65 L 252,130 L 204,190 L 164,215 L 92,235 L 76,290" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/><polygon points="80,359 71,375 89,375" fill="#dc2626" stroke="#ffffff" stroke-width="1.3"/><line x1="260" y1="118" x2="162" y2="68" stroke="#a16207" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="260" cy="118" r="4.8" fill="#a16207" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="16" y="58" width="146" height="20" rx="5" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="89.0" y="71.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#a16207">North: Flat &amp; Homes</text><line x1="200" y1="184" x2="148" y2="138" stroke="#be123c" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="200" cy="184" r="4.8" fill="#be123c" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="128" width="134" height="20" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="81.0" y="141.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#be123c">Tumon: Hotels</text><line x1="216" y1="205" x2="250" y2="188" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="216" cy="205" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="250" y="178" width="134" height="20" rx="5" fill="#eff6ff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="317.0" y="191.8" text-anchor="middle" font-size="10.0" font-weight="800" fill="#0284c7">✈ Airport &amp; Mangilao</text><line x1="164" y1="215" x2="158" y2="184" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="164" cy="215" r="4.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="10" y="174" width="148" height="20" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="84.0" y="187.8" text-anchor="middle" font-size="9.6" font-weight="800" fill="#1d4ed8">Hagåtña: Public &amp; History</text><line x1="78" y1="232" x2="68.0" y2="296" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="78" cy="232" r="4.8" fill="#0369a1" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="14" y="286" width="108" height="20" rx="5" fill="#eff6ff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="68.0" y="299.8" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0369a1">⚓ Port (Piti)</text><line x1="80" y1="371" x2="188" y2="398" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="80" cy="371" r="4.8" fill="#c2410c" stroke="#ffffff" stroke-width="1.6"/>
+<rect x="188" y="388" width="164" height="20" rx="5" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="270.0" y="401.8" text-anchor="middle" font-size="9.8" font-weight="800" fill="#c2410c">South: Mt. Lamlam &amp; Forts</text>
+</svg>
+        </div>
+        <div class="flex-1">
+          <div class="stack-sm">
+            <div class="bubble-row">
+          <img src="assets/hana_laugh.png" class="avatar av-kid" alt="Hana"/>
+          <div class="bubble b-blue"><span class="spk">Hana:</span> Now I see why most homes and shops are in the <b>flat North</b>!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/ken.png" class="avatar av-kid" alt="Ken"/>
+          <div class="bubble b-amber"><span class="spk">Ken:</span> Roads, the airport, and the port all work together!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/yuki.png" class="avatar av-kid" alt="Yuki"/>
+          <div class="bubble b-green"><span class="spk">Yuki:</span> Hagåtña is in the middle of Guam—great for the museum &amp; library!</div>
+        </div>
+            <div class="bubble-row">
+          <img src="assets/bird.png" class="avatar av-mascot" alt="Ko'ko' (Bird)"/>
+          <div class="bubble b-teal b-mascot"><span class="spk">Ko'ko' (Bird):</span> Great job, everyone! You learned all five big points about Guam!</div>
+        </div>
+          </div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Quick Review: Three Regions of Guam</div>
+        <table class="tb-table compact-tb">
+          <thead><tr><th>Region</th><th>Land &amp; Main Features</th></tr></thead>
+          <tbody>
+            <tr><td><b>North</b></td><td>Flat limestone plateau; most homes (Dededo, Yigo) &amp; big stores</td></tr>
+            <tr><td><b>Central</b></td><td>Hagåtña (capital &amp; history), Tumon (hotels), Airport, Port &amp; Mangilao</td></tr>
+            <tr><td><b>South</b></td><td>Mt. Lamlam (406 m), rivers, waterfalls, farms &amp; historic villages</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="kw-bar"><b>Key Words:</b> summary, North, Central, South, connect, history</div>
+    
+    </div>
+    <div class="page-num right-num">28</div>
+  </div>
+</section>
+
+<section class="spread u2">
+  <div class="page page-left">
+    <div class="running-top">
+      <span class="unit-pill">Unit 2: Exploring All of Guam</span>
+      <span class="jp-ref">Lesson 14 • Promote Guam! (p.29–30)</span>
+    </div>
+    <div class="lesson-hdr">
+      <span class="lesson-num">14</span>
+      <h1>Let's Promote Guam! (Making a Poster)</h1>
+    </div>
+    <div class="page-body left-fill">
+      
+      <div class="goal-box u2-goal"><b>Goal:</b> Make a poster to introduce the best things about Guam to others!</div>
+      <div class="section-bar u2-bar">How to Make a Great Guam Poster</div>
+      <div class="step-list even-steps">
+        <div class="step-item"><span class="step-n">1</span><div><b>Choose Your Theme</b><br/>Pick one focus: Nature &amp; History, Fun &amp; Living, or Our Village Mangilao!</div></div>
+        <div class="step-item"><span class="step-n">2</span><div><b>Write a Catchy Title</b><br/>Use big, clear letters so people want to read it right away.</div></div>
+        <div class="step-item"><span class="step-n">3</span><div><b>Add Photos &amp; a Map</b><br/>Show real places in Guam and mark where they are on a blank map!</div></div>
+        <div class="step-item"><span class="step-n">4</span><div><b>Share with Your Class</b><br/>Read your poster in a clear voice and listen to your friends' ideas.</div></div>
+      </div>
+      <div class="even-gap">
+        <div class="mascot-box m-activity">
+          <img src="assets/bird.png" class="avatar av-mascot-lg" alt="Ko'ko's English Phrases:"/>
+          <div class="m-body"><b>Ko'ko's English Phrases:</b> • <i>"Welcome to Guam!"</i> &nbsp; • <i>"You can see ______ in ______."</i><br/>• <i>"My favorite place is ______ because ______."</i></div>
+        </div>
+      </div>
+      <div class="notebook-card mt-6">
+        <div class="nb-hdr">My Poster Plan Sheet (Sketch Your Ideas!)</div>
+        <div class="memo-box">
+          <div class="memo-row"><b>Theme:</b> ______________________ &nbsp; <b>Catchy Title:</b> ______________________</div>
+          <div class="nb-grid" style="margin-top:4px;">
+            <div class="nb-draw" style="min-height:24mm;">Sketch your<br/>photos or map!</div>
+            <div class="nb-lines">
+              <div><b>Place 1:</b> ________________________</div>
+              <div><b>Place 2:</b> ________________________</div>
+              <div><b>My Message:</b> ____________________</div>
+              <div>________________________________</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+    <div class="page-num left-num">29</div>
+  </div>
+  <div class="page page-right">
+    <div class="running-top right-top">
+      <span class="sub-tag">Grade 3 Social Studies — Guam Edition</span>
+      <span class="unit-pill-soft">Let's Promote Guam! (Making a Poster)</span>
+    </div>
+    <div class="page-body">
+      
+      <div class="section-bar u2-bar">Student Poster Examples</div>
+      <div class="grid-2">
+        <div class="poster-card p-green">
+          <div class="poster-hdr">Come See Guam's Nature &amp; History!</div>
+          <div class="poster-imgs">
+            <img src="assets/mt_lamlam.jpg" alt="Mt Lamlam"/>
+            <img src="assets/latte_stone_park.jpg" alt="Latte Stones"/>
+          </div>
+          <p class="poster-txt"><b>Climb Mt. Lamlam (406 m)</b> in South Guam! Visit <b>Latte Stone Park</b> and <b>Fort Soledad</b> to learn Guam's ancient CHamoru history!</p>
+          <div class="poster-foot">By Leo &amp; Mina (Grade 3)</div>
+        </div>
+        <div class="poster-card p-blue">
+          <div class="poster-hdr">Guam Is a Fun &amp; Easy Island!</div>
+          <div class="poster-imgs">
+            <img src="assets/tumon_bay.jpg" alt="Tumon Bay"/>
+            <img src="assets/guam_library.jpg" alt="Guam Library"/>
+          </div>
+          <p class="poster-txt">Fly to <b>Guam Airport</b> and swim at <b>Tumon Bay</b>! Enjoy shops, nice roads, and visit the <b>Guam Museum</b> and <b>Library</b> in Hagåtña!</p>
+          <div class="poster-foot">By Hana &amp; Ken (Grade 3)</div>
+        </div>
+      </div>
+      <div class="box-soft mt-6">
+        <div class="box-title">Poster &amp; Presentation Checklist</div>
+        <div class="bring-grid" style="grid-template-columns:1fr 1fr;">
+          <div class="bring-item" style="text-align:left;">☐ Big, clear title &amp; neat letters</div>
+          <div class="bring-item" style="text-align:left;">☐ Real Guam places + map location</div>
+          <div class="bring-item" style="text-align:left;">☐ Simple, friendly English sentences</div>
+          <div class="bring-item" style="text-align:left;">☐ Speak clearly &amp; listen to friends</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <div class="mascot-box m-bridge">
+          <img src="assets/turtle.png" class="avatar av-mascot-lg" alt="Kame &amp; Ko'ko':"/>
+          <div class="m-body"><b>Kame &amp; Ko'ko':</b> Si Yu'os Ma'åse' for studying with us! We can't wait to see your wonderful Guam posters!</div>
+        </div>
+      </div>
+      <div class="credits-box mt-6">
+        <b>Photo &amp; Map Credits:</b> Real Guam photos from <b>Wikimedia Commons</b> (Public Domain / CC0 / CC BY / CC BY-SA). Blank Guam maps: Tsunagu Blank Map (freemap.jp GU001). Character &amp; JIAG/Guam School mascots provided by school staff.
+      </div>
+    
+    </div>
+    <div class="page-num right-num">30</div>
+  </div>
+</section>
+
+</body>
+</html>
